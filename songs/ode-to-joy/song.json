@@ -1,0 +1,31 @@
+{
+  "title": "Ode to Joy",
+  "by": "Ludwig van Beethoven (melody); Henry van Dyke (English words)",
+  "credit": "Uses the theme from Beethoven’s Ninth Symphony and the first two verses of van Dyke’s 1907 Hymn of Joy.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Read the hymn’s history and text at Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/54966"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Ludwig van Beethoven",
+      "year": 1824,
+      "writer": "Ludwig van Beethoven (tune, Symphony No. 9, 1824), Henry van Dyke (words \"Hymn of Joy\", 1907)",
+      "tags": "classical, hymn, picking",
+      "licence": "public-domain",
+      "first_note": "E",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    },
+    "playback": {
+      "pick": "up8"
+    }
+  }
+}

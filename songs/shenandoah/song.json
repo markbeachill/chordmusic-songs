@@ -1,0 +1,26 @@
+{
+  "title": "Shenandoah",
+  "by": "Traditional North American folk song",
+  "credit": "The Library of Congress traces the song to an 1882 print publication. This is the ChordMusic starter arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Library of Congress, Shenandoah",
+      "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/articles-about-songs/shenandoah/"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Traditional",
+      "writer": "Traditional (American)",
+      "tags": "american folk, sea shanty, ballad",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

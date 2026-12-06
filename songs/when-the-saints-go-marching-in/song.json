@@ -1,0 +1,25 @@
+{
+  "title": "When the Saints Go Marching In",
+  "by": "Traditional African American spiritual",
+  "credit": "Uses selected verses from the traditional spiritual in the ChordMusic beginner arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Hymnary, traditional words and variants",
+      "url": "https://hymnary.org/text/o_when_the_saints_go_marching_in"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Traditional African American spiritual",
+      "tags": "beginner, spiritual, singalong, three chords",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

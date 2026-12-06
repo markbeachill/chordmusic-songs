@@ -1,0 +1,26 @@
+{
+  "title": "Auld Lang Syne",
+  "by": "Robert Burns (words); traditional Scottish tune",
+  "credit": "Words from the 1887 edition of The Poetical Works of Robert Burns. The chart uses the traditional Scottish tune and the ChordMusic beginner arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Read the 1887 text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Robert Burns / traditional Scottish",
+      "writer": "Robert Burns (words), traditional Scottish tune",
+      "tags": "beginner, scottish, farewell, three chords",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

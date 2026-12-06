@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+[N.C.:1]A{3/4}[Dm7:6]las my love, you [C:6]do me wrong,
+To [Bb:6]cast me off dis[A7:6]courteously.
+And [Dm7:6]I have loved you [C:6]oh so long de[Bb:3]lighting
+[A7:3]in your [Dm:6]company.
+
+[[Chorus]]
+[F:6]Greensleeves was [C:3]my de[Am7:3]light,
+[Dm7:6]Greensleeves my [A7:6]heart of gold.
+[F:6]Greensleeves was my [C:3]heart of [Am7:3]joy,
+And [Bb:3]who but my [A7:3]lady [Dm:6]Greensleeves.
+--END MUSIC--

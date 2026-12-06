@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 92}
+[C:4]Twinkle, Twinkle, [F:2]little [C:2]star,
+[G7:2]How I [C:2]wonder [G:2]what you [C:2]are!
+[C:2]Up a[G7:2]bove the [C:2]world so [G:2]high,
+[C:2]Like a [G7:2]di'mond [C:2]in the [G:2]sky.
+[C:4]Twinkle, Twinkle, [F:2]little [C:2]star,
+[G7:2]How I [C:2]wonder [G:2]what you [C:2]are!
+--END MUSIC--

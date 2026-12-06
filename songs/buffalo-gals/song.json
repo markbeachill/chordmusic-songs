@@ -1,0 +1,25 @@
+{
+  "title": "Buffalo Gals",
+  "by": "Traditional American",
+  "credit": "Published variants date to the 1840s. This is ChordMusic’s beginner chart with a selected traditional verse and chorus.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Library of Congress, Buffalo Gals revisited",
+      "url": "https://blogs.loc.gov/folklife/2020/08/buffalo-gals-revisited-2/"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Traditional American",
+      "tags": "beginner, folk, two chords",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

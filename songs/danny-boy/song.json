@@ -1,0 +1,27 @@
+{
+  "title": "Danny Boy",
+  "by": "Frederic E. Weatherly (words); traditional Londonderry Air",
+  "credit": "The 1913 sheet-music edition credits Weatherly. The tune is the traditional Londonderry Air.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Download the 1913 sheet music from Mississippi State University",
+      "url": "https://scholarsjunction.msstate.edu/cht-sheet-music/12024/"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Frederic Weatherly",
+      "year": 1913,
+      "writer": "Frederic Weatherly (words, 1913), tune \"Londonderry Air\" (traditional)",
+      "tags": "irish ballad, slow",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

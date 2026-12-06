@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light dark; --ink: light-dark(#172735, #e7eef6); --muted: light-dark(#445665, #aebdca); --line: light-dark(#cbd8e2, #415769); --blue: light-dark(#13568b, #91caff); --page: light-dark(#fafcfe, #141e27); --panel: light-dark(#fff, #1b2a36); }
+html { font: 16px/1.55 system-ui, sans-serif; background: var(--page); color: var(--ink); }
+body { margin: 0; }
+a { color: var(--blue); text-underline-offset: .16em; }
+a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+header, footer { border-block: 1px solid var(--line); }
+header div, main, footer div { max-width: 63rem; padding-inline: 1.25rem; margin-inline: auto; }
+header div, footer div { padding-block: .9rem; }
+header a { font-weight: 650; }
+main { padding-block: 2.3rem 3.5rem; }
+h1, h2 { line-height: 1.22; margin-top: 0; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.25rem; }
+section { margin-top: 2.25rem; }
+.lead, .muted { color: var(--muted); }
+label { display: block; font-weight: 600; margin-bottom: .4rem; }
+input, select { font: inherit; color: inherit; padding: .5rem .65rem; border: 1px solid var(--line); border-radius: .25rem; background: var(--panel); }
+input { width: min(100%, 30rem); }
+ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.catalogue li { border-bottom: 1px solid var(--line); padding: .82rem 0; }
+.song-title { font-weight: 650; }
+.row, .actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
+.row > span { margin-left: auto; color: var(--muted); }
+.actions a { display: inline-block; border: 1px solid var(--line); padding: .45rem .7rem; border-radius: .3rem; }
+.sheet { background: var(--panel); border: 1px solid var(--line); padding: 1rem; overflow: auto; }
+.sheet .chord { color: light-dark(#9f252a, #ffadb1); }
+.diagram-grid { display: flex; flex-wrap: wrap; gap: .8rem; background: var(--panel); padding: .7rem; }
+.diagram-grid svg { width: 80px; height: auto; color: var(--ink); }
+.diagram-grid figure { margin: 0; text-align: center; }
+.credit { max-width: 75ch; }
+[hidden] { display: none !important; }
+@media (max-width: 36rem) { .row > span { margin-left: 0; flex-basis: 100%; } main { padding-top: 1.7rem; } }

@@ -1,0 +1,31 @@
+{
+  "title": "Brahms' Lullaby",
+  "by": "Johannes Brahms (melody); traditional English translation",
+  "credit": "The melody is Wiegenlied, Op. 49 No. 4, published in 1868. The English words are a traditional translation. The linked edition documents the original score.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Download the score on IMSLP",
+      "url": "https://imslp.org/wiki/Wiegenlied_(Brahms,_Johannes)"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Johannes Brahms",
+      "year": 1868,
+      "writer": "Johannes Brahms (tune, \"Wiegenlied\", Op. 49 No. 4, 1868), traditional English words",
+      "tags": "classical, lullaby, waltz, picking",
+      "licence": "public-domain",
+      "first_note": "E",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    },
+    "playback": {
+      "pick": "up8"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "House of the Rising Sun",
+  "by": "Traditional American folk song",
+  "credit": "Georgia Turner’s 1937 performance documents a traditional variant. This chart uses traditional material in the ChordMusic arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Alan Lomax Kentucky Recordings, Georgia Turner",
+      "url": "https://lomaxky.omeka.net/items/show/518"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "Am",
+      "artist": "Traditional",
+      "writer": "Traditional",
+      "tags": "folk, blues, minor",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

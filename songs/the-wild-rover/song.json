@@ -1,0 +1,26 @@
+{
+  "title": "The Wild Rover",
+  "by": "Traditional folk song",
+  "credit": "A traditional variant is preserved in the broadside and folk-song tradition. This is the ChordMusic starter arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Vaughan Williams Memorial Library, Roud index search",
+      "url": "https://archives.vwml.org/search/advanced/index.aspx?field=Title&search=The%20Wild%20Rover"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Traditional",
+      "writer": "Traditional (Irish)",
+      "tags": "irish folk, singalong, waltz, pub song",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

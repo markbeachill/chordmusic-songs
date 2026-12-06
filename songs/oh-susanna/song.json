@@ -1,0 +1,27 @@
+{
+  "title": "Oh! Susanna",
+  "by": "Stephen Foster",
+  "credit": "Published in 1848. The ChordMusic beginner arrangement uses the opening and dream verses.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Library of Congress, historical score and download",
+      "url": "https://www.loc.gov/item/2023800745/"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Stephen Foster",
+      "year": 1848,
+      "writer": "Stephen Foster",
+      "tags": "beginner, folk, three chords",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

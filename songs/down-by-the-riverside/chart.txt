@@ -1,0 +1,32 @@
+--START MUSIC--
+{tempo: 104}
+{time: 4/4}
+{DDDD}
+[[Verse 1]]
+Gonna [Cx4]lay down my sword and shield, down by the riverside,
+[G7x2]Down by the riverside, [Cx2]down by the riverside;
+Gonna [Cx4]lay down my sword and shield, down by the riverside,
+I ain't gonna [G7x2]study war no [Cx2]more.
+
+[[Chorus]]
+I ain't gonna [Fx2]study war no more,
+I ain't gonna [Cx2]study war no more,
+I ain't gonna [G7]study war no [C]more.
+I ain't gonna [Fx2]study war no more,
+I ain't gonna [Cx2]study war no more,
+I ain't gonna [G7]study war no [C]more.
+
+[[Verse 2]]
+Gonna [Cx4]lay down my burden, down by the riverside,
+[G7x2]Down by the riverside, [Cx2]down by the riverside;
+Gonna [Cx4]lay down my burden, down by the riverside,
+I ain't gonna [G7x2]study war no [Cx2]more.
+
+[[Chorus]]
+I ain't gonna [Fx2]study war no more,
+I ain't gonna [Cx2]study war no more,
+I ain't gonna [G7]study war no [C]more.
+I ain't gonna [Fx2]study war no more,
+I ain't gonna [Cx2]study war no more,
+I ain't gonna [G7]study war no [C]more.
+--END MUSIC--

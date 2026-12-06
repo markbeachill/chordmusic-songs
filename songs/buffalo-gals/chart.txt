@@ -1,0 +1,22 @@
+--START MUSIC--
+{tempo: 100}
+{time: 4/4}
+{DDDD}
+[[Verse]]
+[Cx2]As I was walking down the street,
+[G7]Down the street, [C]down the street,
+[Cx2]A handsome gal I chanced to meet,
+Oh, [G7]she was fair to [C]view.
+
+[[Chorus]]
+[Cx2]Buffalo gals, can't you come out tonight,
+[G7]Can't you come out tonight, [C]can't you come out tonight?
+[Cx2]Buffalo gals, can't you come out tonight,
+And [G7]dance by the light of the [C]moon?
+
+[[Chorus again]]
+[Cx2]Buffalo gals, can't you come out tonight,
+[G7]Can't you come out tonight, [C]can't you come out tonight?
+[Cx2]Buffalo gals, can't you come out tonight,
+And [G7]dance by the light of the [C]moon?
+--END MUSIC--

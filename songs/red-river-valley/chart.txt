@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 96}
+[N.C.:2]From this {4/4}[D:12]valley they say you are going.
+[D:4]We will [D:8]miss your bright eyes and sweet [A7:8]smile.
+For they [D:4]say you are [D7:4]taking the [G:6]sunshine
+[G#dim:2]That has [A7:8]brightened our pathways a [D:8]while.
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+[N.C.:1]My {3/4}[G:3]Bonnie lies [C:3]over the [G:6]ocean,
+My [G:3]Bonnie lies [A7:3]over the [D7:6]sea.
+My [G:3]Bonnie lies [C:3]over the [G:6]ocean,
+Oh, [C:3]bring back my [D7:3]Bonnie to [G:6]me.
+
+[[Chorus]]
+[G:3]Bring [G7:3]back, [C:3]bring [A7:3]back,
+[D7:6]Bring back my Bonnie to [G:6]me, to me,
+[G:3]Bring [G7:3]back, [C:3]bring [A7:3]back,
+Oh, [D7:6]bring back my Bonnie to [G:5]me.
+--END MUSIC--

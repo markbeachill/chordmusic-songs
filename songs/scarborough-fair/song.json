@@ -1,0 +1,27 @@
+{
+  "title": "Scarborough Fair",
+  "by": "Traditional English ballad",
+  "credit": "A traditional version is documented in Frank Kidson’s Traditional Tunes (1891). The ChordMusic chart uses traditional words and tune.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Frank Kidson’s Traditional Tunes, catalogue and text",
+      "url": "https://mainlynorfolk.info/folk/books/traditionaltunes.html"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "Am",
+      "artist": "Traditional",
+      "writer": "Traditional (English)",
+      "tags": "english folk, ballad, waltz, minor",
+      "licence": "public-domain",
+      "first_note": "A",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

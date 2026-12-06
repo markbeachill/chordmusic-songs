@@ -1,0 +1,25 @@
+{
+  "title": "Drunken Sailor",
+  "by": "Traditional sea shanty; words collected by Richard Runciman Terry",
+  "credit": "Verses 1–3 of no. 14 in The Shanty Book, Part I (1921), edited by Richard Runciman Terry. The accompaniment is the ChordMusic beginner arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Read or download The Shanty Book at Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20774"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "Am",
+      "artist": "Traditional sea shanty",
+      "tags": "beginner, shanty, two chords, minor",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

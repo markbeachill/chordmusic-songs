@@ -1,0 +1,32 @@
+{
+  "title": "Amazing Grace",
+  "by": "John Newton (words); traditional American tune New Britain",
+  "credit": "Newton’s hymn was published in 1779. The Library of Congress documents its later pairing with New Britain.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Library of Congress, Amazing Grace collection",
+      "url": "https://www.loc.gov/collections/amazing-grace/"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "John Newton",
+      "year": 1779,
+      "writer": "John Newton (words, 1779), tune \"New Britain\" (1829)",
+      "tags": "hymn, gospel, waltz",
+      "licence": "public-domain",
+      "first_note": "G",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    },
+    "diagrams": {
+      "enable": true,
+      "placement": "song_start"
+    }
+  }
+}

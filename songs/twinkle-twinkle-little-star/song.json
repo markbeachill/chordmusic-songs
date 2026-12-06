@@ -1,0 +1,42 @@
+{
+  "title": "Twinkle, Twinkle, Little Star",
+  "by": "Jane Taylor (words); traditional French tune",
+  "credit": "Taylor’s poem The Star appeared in 1806. The melody is a French traditional air published in the eighteenth century. The anthology writes out the return to the opening lines.",
+  "arrangement": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). MusicXML released under CC0 1.0. ChordMusic adapted the layout and supplied a practice tempo.",
+  "links": [
+    {
+      "label": "Download original MusicXML from UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/api/access/datafile/3758"
+    },
+    {
+      "label": "UVA Dataverse file record for TWINKLE, TWINKLE, LITTLE STAR.xml",
+      "url": "https://dataverse.lib.virginia.edu/file.xhtml?fileId=3758&version=1.1"
+    },
+    {
+      "label": "Published anthology, full score and introduction",
+      "url": "https://doi.org/10.32881/book2"
+    },
+    {
+      "label": "University of Virginia Dataverse dataset and CC0 dedication",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "University of Toronto, The Star",
+      "url": "https://rpo.library.utoronto.ca/content/star"
+    }
+  ],
+  "sourceFile": "TWINKLE, TWINKLE, LITTLE STAR.xml",
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "writer": "Jane Taylor",
+      "licence": "public-domain",
+      "first_note": "C",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

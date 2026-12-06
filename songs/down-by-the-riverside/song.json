@@ -1,0 +1,25 @@
+{
+  "title": "Down by the Riverside",
+  "by": "Traditional African American spiritual",
+  "credit": "The traditional spiritual is documented in early twentieth-century song collections. The accompaniment is ChordMusic’s beginner arrangement.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Hymnary, text and attribution",
+      "url": "https://hymnary.org/text/gonna_lay_down_my_sword_and_shield"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "C",
+      "artist": "Traditional African American spiritual",
+      "tags": "beginner, spiritual, three chords",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}

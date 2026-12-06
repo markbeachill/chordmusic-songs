@@ -1,0 +1,27 @@
+{
+  "title": "Nobody's Fault but Mine",
+  "by": "Traditional spiritual; recorded by Blind Willie Johnson",
+  "credit": "Blind Willie Johnson recorded the traditional song in 1927. The related Smithsonian Folkways notes identify the recording.",
+  "arrangement": "ChordMusic starter arrangement.",
+  "links": [
+    {
+      "label": "Smithsonian Folkways, session and recording notes",
+      "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW03585.pdf#page=5"
+    }
+  ],
+  "settings": {
+    "song": {
+      "transpose": 0,
+      "key": "Am",
+      "artist": "Blind Willie Johnson",
+      "year": 1927,
+      "writer": "Traditional spiritual, as recorded by Blind Willie Johnson (1927)",
+      "tags": "gospel blues, spiritual, minor",
+      "licence": "public-domain",
+      "settings_format": 2
+    },
+    "versions": {
+      "list": ""
+    }
+  }
+}
