@@ -162,6 +162,7 @@ function sheetWithVerses(song) {
 }
 
 const CHORDMUSIC_APP = 'https://markbeachill.github.io/chordmusic/app/';
+const SONGBOOK_SITE = 'https://markbeachill.github.io/chordmusic-songs/';
 
 function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
@@ -253,9 +254,9 @@ function publishSong(song, group, app, output) {
     + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + '</p>' : '';
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
-    + '<a href="' + CHORDMUSIC_APP + '">Open ChordMusic</a>'
+    + '<a href="' + CHORDMUSIC_APP + '#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip">Play in ChordMusic</a>'
     + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
-    + '<p class="muted">In ChordMusic choose Import songs and open the ZIP. ChordMusic plays this song with the beats, strum and tempo in the chart.</p>'
+    + '<p class="muted">' + 'Play in ChordMusic opens the web player with this song (needs ChordMusic 5.18 or later on the website). The desktop and phone apps play it too, with the beats, strum and tempo in the chart: choose Import songs and open the ZIP.</p>'
     + '<section><div class="sheet-head"><h2>Chord sheet</h2>'
     + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
