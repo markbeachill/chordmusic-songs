@@ -80,6 +80,10 @@ hear the wind [G:9]blow.
                 self.assertIsNone(strummer.draft("america"))
                 self.assertEqual((songs / "america-strummer" / "chart.txt").read_text(encoding="utf-8"), "reviewed")
                 self.assertEqual(strummer.candidates(), [])
+            meta["songId"] = "america-starter"
+            (songs / "america" / "song.json").write_text(json.dumps(meta), encoding="utf-8")
+            with patch.object(strummer, "SONGS", songs), self.assertRaises(ValueError):
+                strummer.draft("america", force=True)
 
 
 if __name__ == "__main__":

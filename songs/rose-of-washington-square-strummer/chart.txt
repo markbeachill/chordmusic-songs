@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{swing D-DU-UDU}
+
+[Bbx2]Rose of Washington [F7x2]Square, I'm withering
+[F7x2]there, in basement [Bbx2]air. I'm fading.
+[D7x2]Pose, in plain or [Gmx2]fancy clothes; they say my
+[C7x2]Roman nose, it seems to [F7x2]please artistic people.
+[Bbx2]Beaux, I've plenty of [F7x2]those with second hand
+[F7x2]clothes and nice long [F#dim]hair. [Gm]I've got those
+[C7x2]Broadway vampires lashed to a mast. I've [Bb]got no future, but [G7]oh, what a past. I'm
+[C7]Rose [F7]of Washington [Bbx2]Square.
+--END MUSIC--

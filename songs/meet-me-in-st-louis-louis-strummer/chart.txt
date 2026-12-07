@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[Cx4]Meet me in St. Louis, Louis,
+[Fx2]Meet me at the [C]fair. [G7]
+[Cx4]Don't tell me the lights are shining
+[D7x2]any place but [G7x2]there, We will
+[E7x2]dance the Hoochee [A7x2]Koochee, I will
+[D7x2]be your tootsie [G7x2]wootsie, If you will
+[Cx4]meet me in St. Louis, Louis,
+[D7]Meet me [G7]at the [Cx2]fair.
+--END MUSIC--

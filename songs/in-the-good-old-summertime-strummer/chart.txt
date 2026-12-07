@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[N.C.:1]In the {3/4}[Bbx3]good old summertime, [Bb7]In the
+[Ebx2]good old summer[Bbx2]time,
+[Bb:8]Strolling through the sha[D7:1]dy [Gm]lanes,
+[C7x2]With your baby [F7x2]mine; You
+[Bbx3]hold her hand and she holds [Bb7]yours, And
+[Ebx2]that's a very good [Bbx2]sign That
+[Bb:8]she's your tootsey woot[D7:1]sey [Gm]in the
+[C7]good old [F7]summer [Bb:5]time.
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{swing D-DU-UDU}
+
+[N.C.:3]In sunny {4/4}[Bb7]Roseland, [Eb7]where summer breezes are [Abx2]playing,
+[Ab7x2]Where the honey bees are a-[Dbx2]Maying,
+[Gb7x2]There all the roses are [Ab]sway[F7]ing,
+[Bb7x2]Dancing while the meadow brook [Eb7x2]flows. The moon, when
+[Bb7]shining, [Eb7]Is more than ever de[Abx2]signing,
+[Ab7x2]For 'tis ever then I am [Dbx2]pining,
+[Gb7x2]Pining to be sweetly re[Ab]clin[F7]ing Somewhere in
+[Bb7]Roseland, [Eb7]Beside a beautiful [Abx2]Rose.
+--END MUSIC--
