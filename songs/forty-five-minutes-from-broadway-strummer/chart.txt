@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[N.C.:2]Only {3/4}[Bb]forty-five [Gm]minutes from [C7x2]Broadway,
+[F7x2]think of the change it [Bbx2]brings; For the
+[G7]short time it [C]takes, what a [G7]diff'rence it [C]makes In the
+[Gm]ways of the [C7]people and [F7x2]things.
+[Bb]Oh, what a [Gm]fine bunch of [C7x2]rubens,
+[F7x2]Oh, what a jay atmos[Bbx2]phere; They have
+[G7]whiskers like [C]hay, and im[G7]agine Broad[C7]way only
+[Bb]forty-five [C7:2]minutes [F7:1]from [Bb:4]here.
+--END MUSIC--

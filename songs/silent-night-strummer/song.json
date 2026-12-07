@@ -1,0 +1,32 @@
+{
+  "title": "Silent Night",
+  "by": "Gruber/Mohr & Young",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: SILENT NIGHT.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and verses 2–3.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=SILENT+NIGHT"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–3: English words by J. Freeman Young and others, Hymnary.org (public domain)",
+      "url": "https://hymnary.org/text/silent_night_holy_night_all_is_calm_all"
+    }
+  ],
+  "sourceFile": "SILENT NIGHT.xml",
+  "settings": {
+    "song": {
+      "writer": "Gruber/Mohr & Young",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "silent-night",
+  "main": true
+}

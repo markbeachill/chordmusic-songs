@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 96}
+{D-DU-UDU}
+
+[N.C.:2]There are {4/4}[Eb7x4]smiles that make us happy, There are
+[Abx4]smiles that make us blue, There are
+[C7x2]smiles that steal away the [Fmx2]teardrops, As the
+[Bb7x2]sunbeams steal away the [Eb]dew. [Eb7]There are
+[Ab7x4]smiles that have a tender meaning, That the
+[Dbx4]eyes of love alone may see, And the
+[Ddimx2]smiles that fill my life with [Abx2]sunshine, Are the
+[Bbm]smiles that you [Eb7]give to [Abx2]me.
+--END MUSIC--
