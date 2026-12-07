@@ -1,0 +1,5 @@
+--START MUSIC--
+{time: 2/4}
+[D:4]Go tell Aunt Rhody, [A7:2]Go tell Aunt [D:2]Rhody,
+[D:4]Go tell Aunt Rhody the [A7:2]old grey goose is [D:2]dead.
+--END MUSIC--

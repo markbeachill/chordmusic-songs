@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]In the {3/4}[G:12]shade of the old apple tree, Where the
+[G:3]love in your [D7:3]eyes I could [G:6]see, When the
+[D7:2]voice that [G#dim:1]I [D7:3]heard, like the [G:6]song of the bird, Seemed to
+[A7:6]whisper sweet music to [D7:6]me. I could
+[G:12]hear the dull buzz of the bee, In the
+[G:3]blossoms as [D7:3]you said to [G:6]me, "With a
+[D7:2]heart that [G#dim:1]is [D7:3]true, I'll be [G7:3]waiting for [C:2]you [C/E:0.5]In [Eb7b5:0.5]the
+[G/D:1]shade [E7:2]of the [A7:2.5]old ap[D7:0.5]ple [G:5]tree."
+--END MUSIC--

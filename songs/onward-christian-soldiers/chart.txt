@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[F:8]Onward Christian soldiers, [C7:4]marching as to [F:4]war,
+[F:4]With the cross of [C7sus4:2]Je[C7:2]sus [G7:4]going on be[C:4]fore!
+[C7:4]Christ, the royal [F:4]Master, [F7:4]leads against the [Bb:4]foe;
+[Bb:1]For[F/A:1]ward [Gm7:1]in[F/A:1]to [Bb:1]bat[F/A:1][Gm7:1]tle, [F/A:1][Bb:1]see [F#dim:1]his [Gm:1]ban[Bm7b5:1]ner [C7:4]go!
+[F:2]Onward [Dm:2]Christian [Gm7:2]sol[C7:2]diers, [Gm7:2]marching [C7:2]as to [F:4]war,
+[F:2]With the [Gm7:2]cross of [F/A:4]Jesus [Bb:1]go[Bm7b5:1]ing [C7:2]on be[F:4]fore!
+--END MUSIC--

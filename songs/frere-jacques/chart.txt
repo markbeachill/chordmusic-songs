@@ -1,0 +1,6 @@
+--START MUSIC--
+{time: 4/4}
+[F:1]Frèr[C7:1]e [F:2]Jacques, [F:1]Frèr[C7:1]e [F:2]Jacques, [F:1]Dor[C7:1]mez [F:2]vous? [F:1]Dor[C7:1]mez [F:2]vous?
+[F:1]Sonnez [C7:1]les ma[F:2]tines! [F:1]Sonnez [C7:1]les ma[F:2]tines! [F:1]Ding, [C7:1]dang, [F:2]dong.
+[F:1]Ding, [C7:1]dang, [F:2]dong.
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+[D:4]I think that I shall never [Em7/D:4]see [Em7b5/D:4]A poem lovely as a [D:2]tree. [D7:2]
+[G:2]A tree whose [G#dim:2]hungry mouth is [D/A:2]prest [Bm7:2][Bbaug:4]Against the earth's sweet flowing
+[E7:4]breast; A tree that [D/A:4]looks at God all [E7:4]day, And lifts her
+[A7:4]leafy arms to [D:8]pray; [D:4]A tree that may in summer
+[Em7/D:4]wear [Em7b5/D:4]A nest of robins in her [D:2]hair; [D7:2][G:2]Upon whose [G#dim:2]bosom snow has
+[D/A:2]lain; [Bm7:2][D/C:4]Who intimately lives with [G/B:2]rain. [Gm/Bb:2]Poems are
+[D/A:2]made by [G#dim:2]fools like [D/A:4]me, But only [Em7:2]God can [A7:2]make a [D:4]tree.
+--END MUSIC--

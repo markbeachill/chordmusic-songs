@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[Bb:9]Let me call you "Sweetheart," [C#dim:2]I'm [Bb/D:1]in
+[Eb:3]love [G7/D:3]with [C7:6]you.
+[F7:2]Let [Bdim:1]me [F7/C:3]hear you [F7:3]whisper [F7/C:2]that [A/C#:1]you
+[Bdim:3]love [F7/C:3]me [F7:6]too.
+[Bb:9]Keep the lovelight glowing [C#dim:2]in [Bb/D:1]your
+[Eb:3]eyes [G7/D:3]so [C:6]true.
+[Cm/Eb:3]Let me [A7/E:3]call you [Bb7:3]"Sweetheart," [Eb:1]I'm [Adim:1][Bdim:1]in
+[C7:3]love [F7:3]with [Bb:6]you.
+--END MUSIC--

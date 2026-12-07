@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:3]Though April {4/4}[Am7:4]Showers [D7:2]may [C#7/D:1]come [D7:1]your [Gmaj7:4]way, [G6:2]They [C#7/G#:1]bring [G#dim:1]the
+[Am:2]flow[F/A:2]ers [D7:2]that [C#7/D:1]bloom [D7:1]in [Gmaj7:4]May. [G6:2]So [F7:2]if it's
+[E7:4]raining, [Bm7b5:2]have [Eaug:1]no [E7:1]re[Am:8]grets, Because it
+[Em7:4]isn't raining [A9:4]rain, you know, It's [D7:1]rain[C#/D:1]ing [Am7/D:1]vi[Ddim:1]o[D7:4]lets. And where you
+[Am7:4]see clouds [D7:2]up [C#7/D:1]on [D7:1]the [Gmaj7:4]hills, [G6:2]You [Gaug:1]soon [G6:1]will
+[Bm7b5/F:4]see crowds [E7:2]of [F7:1]daf[E7:1]fo[Am:2]dils. [F/A:2][Am6:2]So [D#7/A#:1]keep [E7/B:1]on
+[Cmaj7:1]look[C6:1]ing [Cmaj7:1]for [C6:1]a [Am7b5:5]bluebird, And list[G/D:2]'ning for [Em7:1]his [A9:4]song, When
+[D7/A:2]ever [Bbdim:2]April [D7/A:2]Showers [Am7/D:1]come [D13b9:1]a[G:5]long.
+--END MUSIC--

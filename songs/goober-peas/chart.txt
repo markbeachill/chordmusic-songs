@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[C:4]Sittin' by the roadside [F:2]on a summer's [C:6]day, Chattin' with my messmates
+[F:2]passin' time a[G:2]way, [C:4]Lyin' in the shadow [G7:2]underneath the [C:2]trees,
+[C:2]Goodness, how de[F:1]licious [D7:1][C/G:1]eating [G7:1]goober [C:2]peas! [C:2]Peas! Peas! [F:2]Peas! Peas!
+[G7:2]eating goober [C:3]peas! Goodness, [E7:1]how de[F:1]licious [F#dim:1][C/G:1]eating [G7:1]goober [C:2]peas!
+--END MUSIC--

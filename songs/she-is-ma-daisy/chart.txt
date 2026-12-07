@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1.5]She is ma {2/4}[D:8]Daisy! ma bonnie Daisy
+[D:4]She's as [A7:4]sweet as sugar candy, And she's
+[D:4]very fond of Sandy, And I'm [D:4]weary
+[D:7]for ma dearie. [A7:1]I would
+[D:1]rather [Ddim:1]lose ma [D:2]whip than lose ma [E7:1]Dai[A7:1][D:2]sy!
+--END MUSIC--

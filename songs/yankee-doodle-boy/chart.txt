@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/2}
+[G:4]I'm a Yankee Doodle [A:2]Dan[A7:2]dy, A
+[D7:4]Yankee Doodle, do or [G:4]die. A
+[E7:4]real live nephew of my [Am:1]Un[E7:1]cle [Am:2]Sam's,
+[A7:4]Born on the Fourth of Ju[D7:4]ly. I've
+[G:4]got a Yankee Doodle [A:2]sweet[A7:2]heart.
+[D7:4]She's my Yankee Doodle [G:4]joy.
+[G:3]Yankee Doodle came to [D7:1]London [G:4]just to ride the ponies.
+[A7:2]I am the [D7:2]Yankee Doodle [G:4]boy.
+--END MUSIC--

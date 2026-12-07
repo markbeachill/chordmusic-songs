@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[Bb:4]Far above Cay[Eb:2]uga's [Eb/Bb:1]wa[Bb:1]ters, [F7:8]With its waves of blue,
+[Bb:4]Stands our noble [Eb:2]Alma [Eb/Bb:1]Ma[Bb:1]ter, [F7:4]Glorious to [Bb:4]view.
+[Bb:2]Lift the [F7:2]chorus, [Gm:2]speed it [D:2]onward, [Eb:2]Loud her [Bb:2]praises [F7:4]tell;
+[Bb:4]Hail to thee, our [Eb:2]Alma [Eb/Bb:1]Ma[Bb:1]ter! [F7:1]Hail, [Bb/F:1]all [F7:2]hail, Cor[Bb:4]nell!
+--END MUSIC--

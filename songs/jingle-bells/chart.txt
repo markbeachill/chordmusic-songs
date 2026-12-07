@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[G:5]Dashing through the snow In a onehorse [G7:1]open [C:2]sleigh,
+[Am7:2]O'er the fields we [D7:4]go, Laughing all the [G:1.5]way. [D7:0.5]
+[G:5]Bells on bobtail ring, Making [B7:1]spirits [C:1.5]bright, [E7:0.5]What
+[Am7:2]fun it is to [D7:2]laugh and sing a [Am7:1]sleighing [D7:1]song to[G:2]night.
+[G:5]Jingle bells! Jingle bells! Jingle [C:0.75]all [Cm:0.25]the [G:2]way!
+[C:2]Oh, what fun it [G:1]is to [E7:1]ride in a [A7:2]onehorse open [D7:2]sleigh!
+[G:5]Jingle bells! Jingle bells! Jingle [C:0.75]all [Cm:0.25]the [G:2]way!
+[C:2]Oh, what fun it [G:1]is to [E7:1]ride in a [Am7:1]onehorse [D7:1]open [G:2]sleigh!
+--END MUSIC--

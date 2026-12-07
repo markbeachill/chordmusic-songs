@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:0.5]My {2/4}[C:2]wife and I lived [F:2]all alone, in a [G7:2]little log hut we [C:2]called our own;
+[C:2]She loved gin, and [F:2]I loved rum, I [G7:2]tell you what, we'd [C:2]lots of fun.
+[C:2]Ha, ha, ha, [F:2]you and me, [G7:2]little brown jug, don't [C:2]I love thee;
+[C:2]Ha, ha, ha, [F:2]you and me, [G7:2]little brown jug, don't [C:2]I love thee.
+--END MUSIC--

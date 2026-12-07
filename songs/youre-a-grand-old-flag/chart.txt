@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1]You're a {2/4}[G:8]grand old flag, you're a high flying flag; And for[G:3]ever
+in peace [G#dim:1]may you [D7:4]wave; You're the
+[D7:4]emblem of the [G:1]land [B7/F#:1]I [Em:1.5]love, [Em7:0.5]The
+[A7:4]home of the free and the [D7:4]brave. Ev'ry
+[G:7]heart beats true under red, white and blue, [Bm7:0.5]where [Bm7b5:0.5]there's
+[E7:4]never a boast or [Am:3]brag; [D7:1]But should
+[G:4]auld acquaintance [D7:1.5]be [G#dim:0.5]for[D7:2]got, Keep your
+[A7:2]eye on the [Am7:1]grand [D7:1]old [G:4]flag.
+--END MUSIC--

@@ -1,0 +1,88 @@
+diff --git a/src/chordpro.js b/src/chordpro.js
+index 17b63e4..7fa746f 100644
+--- a/src/chordpro.js
++++ b/src/chordpro.js
+@@ -120,7 +120,7 @@ function convertInline(line) {
+     .replace(/\[\*\|\]/g, '[|]')
+     .replace(/\[\*stop\]\s*(?=\[)/gi, '{stop}')
+     .replace(/\[([^\]*][^\]]*)\]\[\*[x×](\d{1,2})\]/g, '[$1 x$2]')
+-    .replace(/\[([^\]*][^\]]*)\]\[\*(\d{1,2}) beats?\]/g, '[$1:$2]');
++    .replace(/\[([^\]*][^\]]*)\]\[\*(\d{1,2}(?:\.\d{1,3})?) beats?\]/g, '[$1:$2]');
+   const out = prefix + line.replace(/\[([^\]]*)\]/g, (whole, inner) => {
+     const t = inner.trim();
+     if (t === '|' || t === '||') return '[]';
+diff --git a/src/playback-schedule.js b/src/playback-schedule.js
+index cd3be64..9e14cb8 100644
+--- a/src/playback-schedule.js
++++ b/src/playback-schedule.js
+@@ -164,7 +164,7 @@ function isCompound(beats, label = '') {
+  * strum plays D-DU. A slot never crosses a bar line: a long chord is split into slots there.
+  */
+ function songSlots(irNodes, options = {}) {
+-  const beatsPerBar = Math.max(2, Math.min(7, Number(options.beatsPerBar) || 4));
++  const beatsPerBar = Math.max(2, Math.min(12, Number(options.beatsPerBar) || 4));
+   const instrument = profile(options.instrument).id;
+   const nodes = expandRepeats(irNodes || []);
+   const slots = [];
+@@ -296,7 +296,7 @@ function songSlots(irNodes, options = {}) {
+ function buildSchedule(irNodes, options = {}) {
+   const instrument = profile(options.instrument).id;
+   const tempo = Math.max(40, Math.min(240, Number(options.tempo) || 100));
+-  const beatsPerBar = Math.max(2, Math.min(7, Number(options.beatsPerBar) || 4));
++  const beatsPerBar = Math.max(2, Math.min(12, Number(options.beatsPerBar) || 4));
+   const beat = 60 / tempo;
+   const startLine = Number(options.startLine) || 0;
+   const endLine = Number(options.endLine) || 0;
+diff --git a/src/song-header.js b/src/song-header.js
+index 0b8dfab..837a339 100644
+--- a/src/song-header.js
++++ b/src/song-header.js
+@@ -20,7 +20,7 @@ const DISPLAY_RE = /^\s*\{\s*x_display\s*:\s*([^}]*?)\s*\}\s*$/i;
+ const CUSTOM_RE = /^\s*\{\s*x_[\w-]*\s*(?::[^}]*)?\}\s*$/i; // any {x_…: …}: ChordPro's custom directives
+ const PATTERN_RE = /^\s*\{([^{}:]*)\}\s*$/;                  // {D-DU-UDU}, {3/4 D-DUDU}, {swing D-DU-UDU}
+ const TIME_PREFIX_RE = /^\s*(\d{1,2})\s*\/\s*(\d{1,2})\s+/;
+-const BEATS = [2, 3, 4, 6];
++const BEATS = [2, 3, 4, 6, 9, 12];
+ const DISPLAYS = ['strum-plus'];
+ 
+ const lineBreak = (text) => (/\r\n/.test(String(text || '')) ? '\r\n' : '\n');
+@@ -58,7 +58,7 @@ function isPatternLine(line) {
+ /** 3 -> '3/4', 6 -> '6/8' */
+ function timeLabel(beats) {
+   const n = Number(beats);
+-  return `${n}/${n === 6 ? 8 : 4}`;
++  return `${n}/${[6, 9, 12].includes(n) ? 8 : 4}`;
+ }
+ 
+ /** '3/4' -> 3, '6/8' -> 6; anything else -> null */
+@@ -110,7 +110,7 @@ function readSongHeader(text) {
+       if (n >= 40 && n <= 240) out.tempo = n;
+     } else if (out.time === null && (m = line.match(TIME_RE))) {
+       const beats = beatsFromTime(`${m[1]}/${m[2]}`);
+-      if (beats) { out.beats = beats; out.time = timeLabel(beats); }
++      if (beats) { out.beats = beats; const written = m[1] + '/' + m[2]; out.time = ['2/2', '3/8', '6/4'].includes(written) ? written : timeLabel(beats); }
+     } else if ((m = line.match(DISPLAY_RE))) {
+       for (const word of m[1].toLowerCase().split(/[\s,]+/)) if (DISPLAYS.includes(word) && !out.display.includes(word)) out.display.push(word);
+     }
+diff --git a/src/song-syntax.js b/src/song-syntax.js
+index 0c2240e..d593898 100644
+--- a/src/song-syntax.js
++++ b/src/song-syntax.js
+@@ -38,7 +38,7 @@ const STRUM_DEF_RE = /^\s*([A-Za-z][A-Za-z0-9 ]{0,15}?)\s*:\s*(.*\S)\s*$/;
+ const RESERVED = new Set(['stop', 'swing', 'shuffle', 'straight']);
+ 
+ const NO_CHORD_RE = /^N\.?C\.?$/i;
+-const CHORD_TOKEN_RE = /^(.+?)(?:\s*:\s*(\d{1,2}))?(?:\s*[x×]\s*(\d{1,2}))?$/;
++const CHORD_TOKEN_RE = /^(.+?)(?:\s*:\s*(\d{1,2}(?:\.\d{1,3})?))?(?:\s*[x×]\s*(\d{1,2}))?$/;
+ const MARKS_RE = /^(.+?)([↓↑v!*]+)$/;                  // C↓ C↓↓ Cv C!
+ const MUTED_RE = /^(?:x|mute)([↓↑v]*)$/i;              // x mute↓ x↓↓
+ const HOLD_RE = /^[.…]+$/;                             // . ... …
+@@ -101,7 +101,7 @@ function parseChordToken(inner) {
+   if (noChord) token.noChord = true;
+   if (m[2]) {
+     const beats = Number(m[2]);
+-    if (beats < 1 || beats > 12) return null;
++    if (beats <= 0 || beats > 12) return null;
+     token.beats = beats;
+   }
+   if (m[3]) {

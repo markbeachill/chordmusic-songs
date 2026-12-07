@@ -1,0 +1,5 @@
+--START MUSIC--
+{time: 6/8}
+[Bb:12]Row, row, row your boat [Bb:12]gently down the stream.
+[Bb:6]Merrily, merrily, [Gm:6]merrily, merrily; [Cm7:3]life is [F7:3]but a [Bb:6]dream.
+--END MUSIC--

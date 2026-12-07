@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[G:12]Golden glowing Lamps are throwing
+[D7:12]Light above,
+[G:12]While the swaying Tune is saying
+[G:3]Love, [D7:3]love, [G:6]love!
+[C:3]And the [Am:3]feet of [G/B:3]danc[Em:3]ers
+[Am:3]Sound it [F#m7b5:3]as they [B:6]go.
+[Dm:3]Don't you [D7:3]hear them [G:3]say My [C:3]dear, I
+[Am7:3]love [D7:3]you [G:6]so!
+--END MUSIC--

@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:0.5]Oh, my {2/4}[C:2]love is like a [F:1.5]red, red, rose [C:0.5]that's [F:2]newly sprung in [G:2]June; Oh, my
+[C:2]love is like the [F:1.5]melody [C:0.5]That's [F:1]sweetly [Dm:0.5]played [G7:0.5]in [C:2]tune. As
+[C:2]fair art thou, my [F:1]bonnie [C:2]lass, So deep in [G7:0.5]love [C:0.5]am [G:2]I, And
+[C:2]I will love thee [F:1]still, my [C:2]dear, 'Til all the [D7:0.5]seas [G7:0.5]gang [C:2]dry. 'Til
+[C:2]all the seas gang [Am:0.5]dry, [G:0.5]my [F:0.5]dear, [C:0.5]'Til [F:0.5]all [C:0.5]the [F:1]seas gang [G:2]dry, And
+[C:2]I will love thee [Am:0.5]still [G:0.5]my [F:0.5]dear, [C:0.5]'Til [F:1]all the [Dm:0.5]seas [G7:0.5]gang [C:1.5]dry.
+--END MUSIC--

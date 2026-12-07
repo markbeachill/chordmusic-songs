@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[Bb:2]There ain't nothin' [D7:2]I can do, nor [Gm:2]nothin' I can [D7:2]say,
+[G7:2]That folks don't [Dm7:1]crit[G7:1]i[Cm:2]cise [G7:2]me. [Cm:2]But I'm gonna [G7:2]do just as I
+[Cm/Eb:2]want to any[C/E:2]way, [C7:4]And don't care if they all de[Gb6:2]spise [F7:2]me,
+[Bbdim:1]If [Bb:3]I should [D7:4]take a notion [Gm:2]To jump [Bb7/F:2]in[Eb:2]to the [Edim:2]ocean,
+[Bb/F:2]Ain't no[Gm7:1]bod[Dbdim:1]y's [Cm7:0.5]bus'[F7:3.5]ness if I [Bb:8]do.
+--END MUSIC--

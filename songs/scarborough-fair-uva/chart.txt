@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[Dm:6]Are you going to [C:3]Scarborough [Dm:3]Fair?
+[F:3]Parsley, [Dm:3]sage, rose[F:1]mar[G:2]y and [Dm:6]thyme. Re[Dm:3]member
+[F:3]me to [F:1]one [Em:1]who [Dm:1]lives [C:3]there,
+[Dm:3]she once [C:2]was [Dm:1]a [C:1]true [Dm:1]love [C:1]of [Dm:6]mine.
+--END MUSIC--

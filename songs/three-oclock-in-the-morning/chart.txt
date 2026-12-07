@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]It's {3/4}[C:12]three o' clock in the morning,
+[C:5]We've dance the whole [C#dim:1]night [G7:6]through, And
+[G7:12]daylight soon will be dawning,
+[C:3]Just one more [F#dim:3]waltz for [C:3]you, [G7:3]That
+[C:12]melody so entrancing,
+[C:3]Seems to be [Caug:3]made for us [F:3]two, [A7:3]
+[Dm:3]I could just [F#dim:3]keep right on [C/G:6]dancing forever,
+[D7:3]dear, [G7:3]with [C:6]you.
+--END MUSIC--

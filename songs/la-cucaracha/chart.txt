@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1.5]La cuca{3/4}[F:9]racha, la cucaracha, ya no puede cami[C7:3]nar porque no
+[C7:9]tiene, porque le faltan, las dos patitas de'a[F:3]trás.
+[F:9]Dicen que la cucaracha es un animal pe[C7:3]queño
+[C7:9]y cuando'en tr'en una casa se tiene que quedar [F:3]dueño.
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1.25]Allons, en{4/4}[Bb:2]fants de [F:2]la pa[Bb:4]trie! Le jour de [Eb:2]gloire est [F7:2]arri[Bb:4]vé. Contre
+[Bb:4]nous de la tyran[Bb:1]ni[F:3]e, l'éten[F7:4]dard sanglant est le[Bb:4]vé, l'éten[Bb:4]dard
+sanglant est le[F:4]vé. Entendez[Cm/Eb:2]vous [Adim:2]dans les cam[Bb:2]pagnes, [Bb7:2]Mu[Eb:2]gir
+ces fé[Ebm:2]roces sol[F7b9:4]dats? Ils [Bbm:2]viennent, [Gb:2]jusque dans nos [F7b9:4]bras, Égor[Gm7b5:2]ger
+nos [Gb7:2]fils, nos com[Edim/F:1]pa[F:3]gnes! Aux [Bb:4]armes, Citoy[F:4]ens! For[Bb:4]mez
+vos batail[F:4]lons: Mar[Bb:4]chons, mar[Bb7:4]chons,
+[Eb:4]qu'un sang im[C7:4]pur a[Bb/F:3]breu ve [F7:1]nos sil[Bb:4]lons.
+--END MUSIC--

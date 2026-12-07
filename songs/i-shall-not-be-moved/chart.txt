@@ -1,0 +1,6 @@
+--START MUSIC--
+{time: 4/4}
+[F:4]Glory hallelujah, [C7:8]I shall not be moved; Anchored in Jehovah,
+[F:3.5]I shall not be moved. Just like [Faug:0.5]a [Bb:4]tree that's planted by the [F:2]wa[Dm:1]ters, [Db7:1]
+[F/C:3]I shall not [C7:1]be [F:1]moved. [Bb7:1][F:2]
+--END MUSIC--

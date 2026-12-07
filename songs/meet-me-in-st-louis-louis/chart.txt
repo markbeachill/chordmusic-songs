@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[C:12]Meet me in St. Louis, Louis,
+[F:6]Meet me at the [C:3]fair, [G7:3]
+[C:12]Don't tell me the lights are shining
+[D7:6]any place but [G7:5]there, We [F7b5:1]will
+[E7:6]dance the Hoochee [A7:6]Koochee, I will
+[D7:6]be your tootsie [G7:6]wootsie, If you will
+[C:12]meet me in St. Louis, Louis,
+[D7:3]Meet me [G7:3]at the [C:6]fair.
+--END MUSIC--

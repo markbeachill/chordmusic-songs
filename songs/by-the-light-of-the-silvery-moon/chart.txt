@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]By the {4/4}[C:8]light of the silvery [D7:8]moon, I want to
+[G7:8]spoon, to my honey I'll [C:2]croon [C#dim:2]love's [G7:4]tune. Honey
+[C:8]moon, keep ashining in [F:2]June. [A7/E:2][Dm:2]Your [A7:1]sil[Dm:1]v'ry
+[C:1]beams [C7:1]will [F:1]bring [Fm:1]love [Am:4]dreams. We'll be cuddling [Am:1]soon [E7b5:1][A:1][A7:1][D7:2]by the [C/G:1]silver[G7:1]y
+[C:7]moon.
+--END MUSIC--

@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]Did you {3/4}[C:3]ever hear [G7:3]tell of Sweet [G7:1]Bet[C:1]sy [F:1]from [C:3]Pike, who
+[C:3]crossed the wide [F:3]prairie with [G7:6]her lover Ike, With
+[C:3]two yoke of [Em:3]cattle and a [F:3]onespotted [G7:2]hog, [F:1]A
+[C:3]tall Shanghai [G7:3]rooster and an [G7:1]old [F:2]yellow [C:2]dog?
+--END MUSIC--

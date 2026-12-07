@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[F:2]Oh, [Fmaj7:2][F6:2][Fdim:2]Do It Again, [F6:2][E7:2][F:3]I may [A7b9:1]say,
+[Dm:2]"oh, oh, [Aaug:2]oh, oh, [Dm7:4]oh, but Do It Again. [G7:2][Dm7:2][G7:1][Gdim:1]My [G7:1]lips [Adim/G:1]just
+[C7:2]ache to [F#dim:2]have you [Gm7:2]take the [C7:2]kiss that's [F:3]waiting for you. [Eb7:1][D7:4]You know if you do,
+[Dm7/G:4][G7:4]You [Gm7/C:2]won't re[C7:2]gret it, [C7:1]come [Gm/D:1]and [D#dim:1]get [C7/E:1]it!
+[F:2]Oh, [Fmaj7:2][F6:2][Fdim:2]no one is near; [F6:2][E7:2][F:3]I may [A7b9:1]cry,
+[Dm:2]"oh, oh, [Aaug:2]oh, oh, [Dm7:4]oh," so no one will hear. [G7:2][Dm7:2][G7:1][Gdim:1]Ma[G7:1]ma [Adim/G:1]may
+[C7:2]scold me [F#dim:2]'cause she [Gm7:2]told me [C7:2]it is [F:3]naughty, but then, [Eb7:1][D7:4]Oh, Do It Again,
+[Dm7/G:2][G7:2][Gm7b5/C:2]Please [C7:2]Do It Again! [F:8]
+--END MUSIC--

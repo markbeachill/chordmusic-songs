@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[F:2]What a [Bb:0.5]friend [F:1.5]we have in [Bb:4]Jesus, [F:4]All our sins and griefs to [C:4]bear!
+[F:2]What a [Bb:0.5]priv[F:1.5]ilege to [Bb:4]carry [F/C:2.5]Ev'rything [C7:0.5]to [F/C:0.5]God [C7:0.5]in [F:4]prayer!
+[C:1.5]O [Cdim:0.5]what [C:0.5]peace [F/C:0.5]we [C7:1]often [F:4]forfeit, [Bb:2]O what [F:1]needless [C7:0.5]pain [F:0.5]we [C:4]bear,
+[F:2]All be[Bb:0.5]cause [F:1.5]we do not [Bb:4]carry [F/C:2.5]Ev'rything [C7:0.5]to [F/C:0.5]God [C:0.5]in [F:4]prayer!
+--END MUSIC--

@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 2/4}
+[Bb:2.5]How 'ya gonna keep [Dbdim:1.5]'em [F7:7]down on the farm,
+After they've seen [Faug:1]Pa[Bb:4]ree?
+[Bb:3.5]How 'ya gonna keep 'em [Db7:0.5]a[F:1]way [C7/G:1]from [G#dim:1]Broad[F/A:1]way;
+[C7:4]Jazzin' aroun', And [F:2]paintin' the town? [F7:2]
+[Bb:3]How 'ya gonna keep 'em [Bdim:1]a[F7:8]way from harm?
+That's a myster[D7:4]y,
+[Bb7:8]They'll never want to see a rake or plow,
+[Eb:2]And who the [Eb:2]deuce can parlay [C7:3]vous a cow? [Ab7:1]
+[Bb:2.5]How 'ya gonna keep [Dbdim:1.5]'em [F7:4]down on the farm,
+[Cm7:1]After [Cm7b5/Gb:1]they've seen [Bb/F:1][F7:1]Pa[Bb:4]ree?
+--END MUSIC--

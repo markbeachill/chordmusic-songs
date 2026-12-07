@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]O Col{4/4}[F:2]umbia the [C:2]gem of the [F:4]ocean, The [Bb:2]home of the [Gm:2]brave and the [F/C:2]free, [C7:2]The
+[C:2]shrine of each [G7:2]patriot's de[C:4]votion A [F:2]world offers [G:2]homage to [C:4]thee. Thy
+[C7:4]mandates make heroes as[F:4]semble, When [Dm7:4]liberty's form stands in [C7:4]view; Thy
+[F:4]banners make Tyranny [Bb:4]tremble, When [Gm:2]borne by the [C7:2]red, white and [F:4]blue. When
+[C7:4]borne by the red, white and [F:4]blue, When [C7:4]borne by the red, white and [F:4]blue, Thy
+[F:4]banners make tyranny [Bb:4]tremble, When [Gm:2]borne by the [C7:2]red, white and [F:4]blue.
+--END MUSIC--

@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:2]I {4/4}[C7/G:2]found [Cdim:2]my [Gm7:2]love [Cdim:2]in [Gm7:2]Ava[C7:2]lon [Gm7:2][C7:2]Be[F:6]side
+[C7b9:2]the [F:6]bay. [F#dim:2]I
+[C7/G:2]left [Gm7/C:2]my [C7/G:2]love [Gm7/C:2]in [C7:4]Avalon, [Gm7:2][Caug9:2]and
+[F:6]sailed [Caug9:2]a[F:6]way. [E7:2]I
+[D7/A:2]dream [D7#5:2]of [Am7b5:2]her [Am7b5/D:2]and [D7:8]Avalon From
+[Gm:6]dusk [D7b9:2]till [Gm7b5:4]dawn, [C7:2][E7:2]And
+[F:4]so I [Am7:2]think [Cm7b5/Eb:2]I'll [D9:8]trael on To
+[Gm7:4]A[C13b9:4]va[F:8]lon.
+--END MUSIC--

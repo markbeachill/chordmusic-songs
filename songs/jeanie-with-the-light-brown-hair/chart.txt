@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]I {4/4}[F:8]dream of Jeanie with the light brown hair, [Dm:2]Borne like a [Bb:2]vapor,
+[F:1]on the [G7:1]summer [C:2]air; I [F:8]see her tripping where the bright streams play,
+[C:2]Happy as the [Dm/F:2]daisies that [C/G:1]dance [G7:1]on her [C:2]way. [C7:4]Many were the wild notes her
+[F:4]merry voice would pour, [Bb:2]Many were the [F:1]blithe [A7:1]birds that [Dm:1]war[G7:1]bled them [C:2]o'er: Oh! I
+[F:8]dream of Jeanie with the light brown hair, [Dm:1]Floating [Bb:1]like a [F/A:1]vapor [Bb:1]on the [F/C:1]soft [C7:1]summer [F:2]air.
+--END MUSIC--

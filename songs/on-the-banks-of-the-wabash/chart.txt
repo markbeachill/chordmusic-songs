@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Oh, the {4/4}[Ab:2]moonlight's fair to[C7:2]night along the [Fm:1]Wa[Db:2.5]bash, From [F7:0.5]the
+[Bb7:4]fields there comes the breath of newmown [Eb:1]hay, [Ebdim:1][Eb7:2]Through the
+[Ab:2]sycamores the [C7:2]candle lights are [Fm:1]gleam[Db:2.5]ing, On [E7:0.5]the
+[Ab/Eb:2]banks of the [Bb7:1]Wabash [Eb7:1]far a[Ab:1]way. [Dbm:1][Ab:1]
+--END MUSIC--

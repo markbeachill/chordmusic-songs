@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]When you {4/4}[F:2]come to the [Bb:2]end of a [F:1.5]per[C7:0.5]fect [F:1]day, [F7:1]and you
+[Bb:4]sit alone with your [F:1]thought. [F#dim:1][C7:2]While the [F:2]chimes ring [Bb:2]out with a
+[C7:1]ca[C#dim:1]rol [Dm:2]gay for the [D9:2]joy that the [G7:2]day has [C7:4]brought. Do you
+[C7:4]think what the end of a [Fdim:1]per[F:3]fect day can [D7:2]mean to a [G7:2]tired
+[C7:4]heart? When the [F:2]sun goes [Bb:2]down with a [C7:1]fla[C#dim:1]ming [Dm:2]ray, and the
+[G7:2]dear friends [C7:2]have to [F:3]part.
+--END MUSIC--

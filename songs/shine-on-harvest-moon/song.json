@@ -1,0 +1,29 @@
+{
+  "title": "Shine On, Harvest Moon",
+  "by": "Bayes-Norworth/Norworth",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: SHINE ON, HARVEST MOON.xml.",
+  "arrangement": "Automatically converted from UVA MusicXML.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=SHINE+ON%2C+HARVEST+MOON"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "SHINE ON, HARVEST MOON.xml",
+  "settings": {
+    "song": {
+      "writer": "Bayes-Norworth/Norworth",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "UVA Anthology",
+  "sourceLicence": "CC0-1.0",
+  "conversionNotes": [
+    "No usable opening tempo. Playback uses your default."
+  ]
+}

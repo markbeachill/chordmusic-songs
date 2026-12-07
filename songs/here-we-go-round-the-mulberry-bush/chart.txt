@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/8}
+[F:12]Here we go 'round the mulberry bush, the
+[C7:6]mulberry bush, the [F:6]mulberry bush,
+[F:12]Here we go 'round the mulberry bush, all
+[C7:6]on a frosty [F:6]morning.
+[F:12]This is the way we sweep the floor,
+[C7:12]This is the way we sweep the floor,
+[F:12]This is the way we sweep the floor, all
+[C7:6]on a frosty [F:6]morning.
+--END MUSIC--

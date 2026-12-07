@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Oh! the {4/4}[Bb:4]night was dark and [Bbdim:0.5]drear[Bb:5.5]y. The air was [C7:2]full of [Cm7/F:1]sleet, [Cm7b5/F:2][F7:1]The
+[Ebm/Gb:2]old man [F7:6]stood out in the storm, his [F:1]shoes [C/F:1]were [F7:2]full of [Bb:2]feet. [F7:2]Oh! it
+[Bb:1]ain't [Bbdim:1]gonna [Bb:1]rain [Bbdim:1]no [Bb:1]more, [Bbdim:1]no [Bb:6]more, it ain't gonna rain no [Gb7:2]more, [F7:2]But
+[F9:2]how in the [F7:8]world can the old folks tell, It ain't a gonna [Dbdim/F:1]rain [F7:1]no [Bb:4]more. Oh! Mo[Bb:4]night was dark and [Bbdim:0.5]drear[Bb:5.5]y. The air was [C7:2]full of [Cm7/F:1]sleet, [Cm7b5/F:2][F7:1]The
+[Ebm/Gb:2]old man [F7:6]stood out in the storm, his [F:1]shoes [C/F:1]were [F7:2]full of [Bb:2]feet. [F7:2]Oh! it
+[Bb:1]ain't [Bbdim:1]gonna [Bb:1]rain [Bbdim:1]no [Bb:1]more, [Bbdim:1]no [Bb:6]more, it ain't gonna rain no [Gb7:2]more, [F7:2]But
+[F9:2]how in the [F7:8]world can the old folks tell, It ain't a gonna [Dbdim/F:1]rain [F7:1]no
+[Bb:3]more.
+--END MUSIC--

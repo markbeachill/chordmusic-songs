@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/8}
+[F:12]Mademoiselle from Armentières, [C7:12]Parlezvous?
+[C7:12]Mademoiselle from Armentières, [F:12]Parlezvous?
+[F:6]Mademoiselle from [C7:6]Armentières, She [F:3]hasn't been [G7:3]kissed in [C7:6]forty years,
+[F:3]Hinky[D7:3]dinky [G7:3]par[C7:3]lez [F:12]vous.
+--END MUSIC--

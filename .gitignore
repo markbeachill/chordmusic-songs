@@ -1,3 +1,5 @@
 /dist/
 /chordmusic-app/
 /node_modules/
+/.song-import/
+/__pycache__/

@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]A{3/4}[G:5]mazing grace! [D7:1]How [Em:2]sweet [C:1]the [G:3]sound that
+[G:5]saved a wretch [D7:1]like [G:6]me! I
+[G:6]once was lost, but [C:3]now am [G:3]found. Was
+[Em:2]blind, [G/D:1]but [D7:3]now I [G:5]see.
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1.5]Oh, Danny {4/4}[C:2]boy, the [C7:2]pipes, the pipes are [F:3]calling, from [Fm:1]glen to
+[Em7:2]glen, and [Am7:1]down the [D7:1]mountain[Dm7:2]side. [G7:2]The summer's [C:2]gone and [C7:2]all the roses
+[F:2]falling, [Fm:2]it's you, it's [Am7:2]you, must [Dm7:1]go, and [G7:1]I must [C:3]bide. But [G7:1]come ye
+[C:2]back when [F:2]summer's in the [C/E:2]meadow, [C:2]or when the
+[Am:1.5]val[Am/G:0.5]ley's [F:1]hushed and [Em7:1]white with [D7:2]snow. [G7:2]It's here I'll [C7:2]be in [F:1]sunshine [F#dim:1]or in
+[C/G:1]sha[Am:1]dow, [Fm/Ab:2]oh Danny [C/G:1]boy, oh, [Am7:1]Danny [Dm7:1]boy, I [G7:1]love you [C:4]so. But when ye [C:2]boy, the [C7:2]pipes, the pipes are [F:3]calling, from [Fm:1]glen to
+[Em7:2]glen, and [Am7:1]down the [D7:1]mountain[Dm7:2]side. [G7:2]The summer's [C:2]gone and [C7:2]all the roses
+[F:2]falling, [Fm:2]it's you, it's [Am7:2]you, must [Dm7:1]go, and [G7:1]I must [C:3]bide. But [G7:1]come ye
+[C:2]back when [F:2]summer's in the [C/E:2]meadow, [C:2]or when the
+[Am:1.5]val[Am/G:0.5]ley's [F:1]hushed and [Em7:1]white with [D7:2]snow. [G7:2]It's here I'll [C7:2]be in [F:1]sunshine [F#dim:1]or in
+[C/G:1]sha[Am:1]dow, [Fm/Ab:2]oh Danny [C/G:1]boy, oh, [Am7:1]Danny [Dm7:1]boy, I [G7:1]love you [C:4]me.
+--END MUSIC--

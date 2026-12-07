@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:0.5]The {4/4}[C:8]Camptown ladies sing this song, [G7:8]Doodah! Doodah! The
+[C:8]Camptown racetrack's five miles long, [G7:4]Oh, the doodah [C:4]day!
+[C:8]Goin' to run all night! [F:4]Goin' to run all [C:4]day! I
+[C:8]bet my money on the bobtail nag, [G7:4]Somebody bet on the [C:4]bay.
+--END MUSIC--

@@ -1,0 +1,31 @@
+{
+  "title": "Auld Lang Syne",
+  "by": "Scotch Air/Burns",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: AULD LANG SYNE.xml.",
+  "arrangement": "Automatically converted from UVA MusicXML.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=AULD+LANG+SYNE"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "AULD LANG SYNE.xml",
+  "settings": {
+    "song": {
+      "writer": "Scotch Air/Burns",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "UVA Anthology",
+  "sourceLicence": "CC0-1.0",
+  "conversionNotes": [
+    "Uses the first lyric verse written under the music. Check other verses in the score.",
+    "No usable opening tempo. Playback uses your default."
+  ],
+  "songId": "auld-lang-syne"
+}

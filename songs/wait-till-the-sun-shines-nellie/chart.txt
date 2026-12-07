@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[Bb:2]Wait [F#dim:2]'till the [Gm:1]sun [Eb:1]shines, [Bb:2]Nellie,
+[F7:4]When the clouds go [Bb:1]drift[Bbdim:1]ing [Bb:1]by, [F7:0.5][Bb7:0.5]
+[Eb:2]We [Edim:2]will be [Bb/F:2]happy, [F7:1]Nel[Bb:1]lie,
+[C7:4]Don't you [F7:4]sigh;
+[Bb:2]Down [F#dim:2]lover's [Gm:1]lane [Eb:1]we'll [Bb:2]wander,
+[F7:1]Sweet[Fdim:1]hearts, [F7:1]you [A7:1]and [D7:4]I;
+[G7#5:2]Wait [G7:2]'till the [Cm:4]sun shines, Nellie,
+[Bb/F:2]Bye [F7:2]and [Bb:4]bye.
+--END MUSIC--

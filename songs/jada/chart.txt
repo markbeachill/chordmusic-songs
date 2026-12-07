@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[F:4]Jada, [D7:4]Jada. [G7:2]Jada Jada [C7:2]Jing, Jing, [F:2]Jing. [C7#5:2]
+[F:4]Jada, [D7:4]Jada. [G7:4]Jada Jada Jing, Jing, [C7:4]Jing.
+[F/A:2]That's a funny [Abdim:2]little bit of [C7:4]melody. [F/A:2]It's so [Abdim:2]soothing and ap[C7:4]pealing to me, it goes
+[F:4]Jada, [D7:4]Jada. [G7:2]Jada Jada [C7:2]Jing, Jing, [F:4]Jing.
+--END MUSIC--

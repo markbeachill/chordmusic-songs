@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/4}
+[D:1]I've got a [A7:1]gal and [D:1]you've got [A7:1]none, [D:3]Li'l Liza Jane. [A7:1]
+[D:1]I've got a [A7:1]gal and [D:1]you've got [A7:1]none, [D:1]Li'l Li[G:1]za [D:2]Jane.
+[D:2]Oh, [G:1]Li[D:5]za, Li'l Liza Jane,
+[D:2]Oh, [G:1]Li[D:1]za, [A7:2]Li'l Liza [D:2]Jane,
+--END MUSIC--

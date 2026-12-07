@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 3/4}
+[C:12]Silent night! Holy night!
+[G7:6]All is calm, [C:6]all is bright.
+[F:6]Round yon Virgin [C:6]Mother and Child,
+[F:6]Holy Infant, so [C:6]tender and mild.
+[G7:3]Sleep in [G#dim:3]heavenly [Am7:3]peace, [D7:3]
+[C/G:3]Sleepin [G7:3]heavenly [C:6]peace.
+--END MUSIC--

@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]God {4/4}[Em:2]rest ye [B7:2]merry [Em:1]gen[D:1]tle[C:1]men, [G:1]let [C:1]noth[B:1]ing [Em:1]you [Am/C:1]dis[B:3]may, [Em:1]Re[Em:2]member
+[B7:2]Christ our [Em:1]Sav[D:1][C:1]ior [G:1]was [C:1]born [B:1]on [Em:1]Christ[Am/C:1]mas [B:3]Day; [Em:1]To
+[Am:1]save [D/F#:1]us [G:1]all [C/E:1]from [G7/B:1]Sa[C:1]tan's [G:1]power [B7:1]when [Em:1]we [Edim:1]were [Bm/D:1]gone [G/B:1]a[D7:4]stray. O
+[Em:2]tid[C:1]ings [G:1]of [G:1]com[D/A:1][G/B:1]fort [B:1]and [Em:3]joy; comfort [A7:1]and [D:2]joy; [G/B:1]O [D7/A:1]
+[G:1]tid[C/E:1][G/B:1]ings [C:1]of [B:1]com[D/A:1][B7#5:1]fort [B7:1]and [Em:3]joy.
+--END MUSIC--

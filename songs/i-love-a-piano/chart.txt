@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1.5]I love a {4/4}[Eb:3]piano, I [Bb7:1]love a [Eb:3]piano, I [Bb7:1]love to [Eb:6]hear some lady play [Eb7:2]upon a
+[Ab:3]piano, A [Eb7:1]grand pi[Ab:3]ano, It [Eb7:1]simply [Ab:4]carries me a[Gbdim:4]way.
+[Bb7:4]I know a [Fm7:2]fine [Bb7:2]way [Eb:4]to treat a [Gm7:2]Stein[C7:2]way,
+[F7:8]I love to run my fingers [Bb7:2]o'er the keys, [Edim:2]the [Bb/F:1]i[Edim:1]vories, [Bb7/F:1]And [Bb7:1]with the
+[Eb:3]pedal, I [Bb7:1]love to [Eb:3]meddle. When [Bb7:1]Pader[Eb:6]ewski comes this way, [Eb7:2]I'm so de[Ab:3]lighted,
+If [Eb7:1]I'm in[Ab:3]vited To [Eb7:1]hear that [Ab:4]long haired genius [Gbdim:4]play. So you can
+[Bb7:8]keep your fiddle and your bow, Give me a [Cdim:1]P[Bdim:1]I[Bbdim:1]A[Adim:1]N[Abdim:1]O, [Eb:1]oh, [F7:1]oh, I [Bb7:1]love to
+[Eb:1]step [Edim:1]right [Bb7:2]beside an [Eb:1]up[Bb7/F:1]right, [Eb/G:1][Gbdim:1]Or a [F7:2]hightoned [Bb7:2]baby [Eb:4]grand.
+--END MUSIC--

@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Mine {4/4}[G:8]eyes have seen the glory of the coming of the Lord; He is
+[C:4]trampling out the vintage where the [G:3]grapes of wrath are stored; [D7:1]He hath
+[G:4]loosed the fateful lightning of His [B7:2]terrible swift [Em:1]sword, [Em/D:1]His [Am/C:2]truth is [G/D:1]march[D7:1]ing [G:4]on.
+[G:6]Glory! glory! Hallelu[G7:2]jah! [C:4]Glory! glory! Halle[G:4]lujah!
+[G:4]Glory! glory! Halle[B7:2]lu[Em:1]jah! [Em/D:1]His [Am/C:2]truth is [G/D:1]march[D7:1]ing [G:4]on!
+--END MUSIC--

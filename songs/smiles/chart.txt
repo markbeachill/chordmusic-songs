@@ -1,0 +1,19 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:2]There are {4/4}[Eb7:12]smiles that make us happy, [Eb7:4]There are
+[Ab:12]smiles that make us blue, [Ab:4]There are
+[C7:8]smiles that steal away the [Fm:8]teardrops, As the
+[Bb7:8]sunbeams steal away the [Eb:4]dew. [Eb7:4]There are
+[Ab7:12]smiles that have a tender meaning, [Ab7:2][Ab7#5:2]That the
+[Db:12]eyes of love alone may see, [Db:4]And the
+[Ddim:8]smiles that fill my life with [Ab/Eb:8]sunshine, Are the
+[Bbm7:4]smiles that you [Eb7:4]give to [Ab:10]me. There are
+There are [Eb7:12]smiles that make us happy, [Eb7:4]There are
+[Ab:12]smiles that make us blue, [Ab:4]There are
+[C7:8]smiles that steal away the [Fm:8]teardrops, As the
+[Bb7:8]sunbeams steal away the [Eb:4]dew. [Eb7:4]There are
+[Ab7:12]smiles that have a tender meaning, [Ab7:2][Ab7#5:2]That the
+[Db:12]eyes of love alone may see, [Db:4]And the
+[Ddim:8]smiles that fill my life with [Ab/Eb:8]sunshine, Are the
+[Bbm7:4]smiles that you [Eb7:4]give to [Ab:8]me.
+--END MUSIC--

@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:0.5]I {4/4}[Eb:2]thought I [F#dim:1]heard [Bb7/F:1]Buddy [Eb:2]Bolden say, [Eb9:2]"You're [Ab6:2]nasty, you're [Adim:2]dirty,
+[Eb/Bb:2]take it away. [Eb7:2]You're [Ab6:2]terrible, you're [Adim:2]awful; [Eb/Bb:2]take it away," [C7:2]I
+[Bb:0.5]thought [Gb7:1.5]I [C7:1]heard [F7:1]him say. [Bb7:4]I [Eb:2]thought I heard [Gbdim:1][Bb7/F:1]Buddy
+[Eb:2]Bolden shout, [Eb9:2][Ab6:2]"Open up that [Adim:2]window, and let that [Eb/Bb:2]bad air out. [Eb7:2]
+[Ab6:2]Open up that [Adim:2]window and let that [Eb/Bb:2]foul air out," [C7:2]I
+[F7:2]thought I [Bb7:2]heard Buddy Bolden [Eb:3.5]shout.
+--END MUSIC--

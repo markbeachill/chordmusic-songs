@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[Bb:4]As the blackbird [C7:4]in the spring [F7:4]'neath the willow [Bb:4]tree
+[Bb:4]sat and piped, I [C7:4]heard him sing, [F7:4]praising Aura [Bb:4]Lee.
+[Bb:4]Aura Lee! [D7:4]Aura Lee! [Gm:4]Maid with golden [D7:4]hair;
+[G7:4]Sunshine came a[C7:4]long with thee, and [F7:4]swallows in the [Bb:4]air.
+--END MUSIC--

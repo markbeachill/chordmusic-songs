@@ -3,10 +3,12 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { build, appModules } = require('./build.cjs');
+const { build, appModules, readSong } = require('./build.cjs');
+const { prepareUpdate } = require('./update-song.cjs');
 
-test('every download carries the chart and credits and each page and catalogue link exists', () => {
+test('every download carries the chart and credits and each page and catalogue link exists', (t) => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'chordmusic-songbook-'));
+  t.after(() => fs.rmSync(out, { recursive: true, force: true }));
   const songs = build(out);
   const { zip } = appModules();
   const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue.json'), 'utf8'));
@@ -26,6 +28,75 @@ test('every download carries the chart and credits and each page and catalogue l
     assert.ok(byName['notes.txt'].includes(song.source.arrangement));
     assert.ok(byName['links.txt'].includes(song.source.links[0].url));
     assert.match(byName['song.ini'], /licence\s*=\s*public-domain/);
-    assert.equal(byName[song.title + '-song.txt'], fs.readFileSync(path.join(__dirname, 'songs', song.id, 'chart.txt'), 'utf8'));
+    const chartFiles = Object.keys(byName).filter((name) => name.endsWith('-song.txt'));
+    assert.equal(chartFiles.length, 1);
+    assert.equal(byName[chartFiles[0]], fs.readFileSync(path.join(__dirname, 'songs', song.id, 'chart.txt'), 'utf8').replace(/\r\n/g, '\n'));
+    assert.deepEqual(JSON.parse(byName['.songbook.json']), {
+      version: 1, songId: song.songId, arrangementId: song.id, revision: song.revision
+    });
+    const data = JSON.parse(page.match(/id="song-data">([^]*?)<\/script>/)[1]);
+    assert.equal(data.revision, song.revision);
+    assert.equal(data.chordMusic, song.chordMusic);
   }
+});
+
+test('one search entry links to separate arrangements, and a native edit keeps the source credits', (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-roundtrip-'));
+  t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
+  const root = path.join(temp, 'songs');
+  const out = path.join(temp, 'site');
+  const id = 'amazing-grace';
+  const other = 'amazing-grace-second';
+  for (const arrangement of [id, other]) {
+    fs.cpSync(path.join(__dirname, 'songs', id), path.join(root, arrangement), { recursive: true });
+  }
+  const file = path.join(root, other, 'song.json');
+  const meta = JSON.parse(fs.readFileSync(file));
+  meta.songId = id;
+  meta.arrangementLabel = 'Second edition';
+  meta.alternateTitles = ['New Britain'];
+  fs.writeFileSync(file, JSON.stringify(meta));
+  const entries = build(out, root);
+  const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue-v2.json')));
+  assert.equal(catalogue.version, 2);
+  assert.equal(catalogue.songs.length, 1);
+  assert.deepEqual(catalogue.songs[0].arrangements.map((entry) => entry.id), [id, other]);
+  assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /New Britain[^>]*">.*2 arrangements/);
+  assert.match(fs.readFileSync(path.join(out, entries[0].page), 'utf8'), /\.\.\/amazing-grace-second\/index\.html/);
+
+  const app = appModules();
+  const source = path.join(out, entries[1].chordMusic);
+  assert.equal(prepareUpdate(source, { includeNotes: true }, root, app).changes.length, 0);
+  const zipFiles = app.zip.readZip(fs.readFileSync(source));
+  assert.ok(zipFiles.some(({ name }) => name.endsWith('Amazing Grace (Second edition)-song.txt')));
+  for (const entry of zipFiles) {
+    if (entry.name.endsWith('-song.txt')) entry.data = entry.data.toString().replace('{tempo: 84}', '{tempo: 90}');
+    if (entry.name.endsWith('song.ini')) {
+      const settings = app.ini.parse(entry.data.toString());
+      settings.song.key = 'D';
+      settings.song.licence = 'personal';
+      entry.data = app.ini.stringify(settings);
+    }
+    if (entry.name.endsWith('notes.txt')) entry.data = entry.data.toString() + '\nEdited notes.\n';
+  }
+  const edit = path.join(temp, 'edit.zip');
+  fs.writeFileSync(edit, app.zip.writeZip(zipFiles));
+  const update = prepareUpdate(edit, {}, root, app);
+  assert.equal(update.id, other);
+  assert.match(update.text, /tempo: 90/);
+  assert.equal(update.meta.settings.song.key, 'D');
+  assert.equal(update.meta.settings.song.licence, 'public-domain');
+  assert.deepEqual(update.meta.links, meta.links);
+  assert.equal(update.meta.credit, meta.credit);
+  assert.deepEqual(update.changes.map((change) => change.name), ['chart.txt', 'song.json']);
+  assert.match(prepareUpdate(edit, { includeNotes: true }, root, app).notes, /Edited notes/);
+  assert.throws(() => prepareUpdate(edit, { arrangement: id }, root, app), /different arrangement/);
+  fs.writeFileSync(path.join(root, other, 'notes.txt'), 'Newer notes.');
+  assert.throws(() => prepareUpdate(edit, {}, root, app), /has changed/);
+
+  const oldExport = path.join(temp, 'older.zip');
+  fs.writeFileSync(oldExport, app.zip.writeZip(zipFiles.filter(({ name }) => !name.endsWith('.songbook.json'))));
+  assert.throws(() => prepareUpdate(oldExport, {}, root, app), /--arrangement/);
+  const latest = readSong(root, other).revision;
+  assert.equal(prepareUpdate(oldExport, { arrangement: other, baseRevision: latest }, root, app).id, other);
 });

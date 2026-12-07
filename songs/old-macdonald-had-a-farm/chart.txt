@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 2/2}
+[G:2]Ol MacDonald [C:1]had a [G:2]farm, EI[D7:1]EI[G:2]O. And
+[G:2]on this farm he [C:1]had a [G:1]duck, [G:1]EI[D7:1]EI[G:2]O. With a
+[G:1]quackquack [C:0.5]here [G:0.5]and a [C:1]quackquack [G:1]there, [G:1]Here a quack, [C:1]there a quack,
+[G:1]ev'rywhere a [C:1]quack quack. [G:2]Ol MacDonald [C:1]had a [G:1]farm,
+[G/D:1]EI[D7:1]EI[G:2]O.
+--END MUSIC--

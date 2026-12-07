@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 2/2}
+[N.C.:0.5]The {2/2}[C:2]toy shop door is [G7:2]locked up tight, and [C:1]ev'ry[Ebdim:1]thing is [G7:2]quiet for the night, When
+[C:1]sudden[C#dim:1]ly the [G:1]clock strikes [Em:1]twelve, the [C6:1]fun's [D7:1]be[G7:2]gun. The [C:2]toy shop door is [G7:2]locked up tight, and [C:1]ev'ry[Ebdim:1]thing is [G7:2]quiet for the night, When
+[C:1]sudden[C#dim:1]ly the [G:1]clock strikes [Em:1]twelve, the [C6:1]fun's [D7:1]be[G7:2]one.
+[C:6]Hear them all cheering, Now they are nearing, There's the captain
+[Dm7:0.5]stiff [G7:7.5]as starch, Bayonets flashing, Music is crashing, As the Wooden
+[Dm/C:0.5]sol[C:1.5]diers march; [C:6]Sabres aclinking,
+soldiers awinking, At each pretty [Em:7]little maid.
+Here they come! Here they come! Here they come! Here they come! Wooden [B7:1]soldiers on pa[Em:1]rade.
+[G7:1][C:6]Hear them all cheering, Now they are nearing, There's the captain
+[Dm7:0.5]stiff [G7:7.5]as starch, Bayonets flashing, Music is crashing, As the Wooden
+[Dm/C:0.5]sol[C:1.5]diers march; [C:4]Sabres aclinking,
+soldiers awinking, [C:2]Toyman pulls the [Dm:2]window shade, [F#dim:2]There's no sign the
+[C/G:2]Wood brigade was [F:1.5]ever out upon [G7:0.5]pa[C:2]rade.
+--END MUSIC--

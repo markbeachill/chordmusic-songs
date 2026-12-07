@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[C:8]All by myself in the morn[D7:8]ing,
+[G7:8]All by myself in the night, [C:2][C#dim:2][Dm7:2][G7:2]
+[C:8]I sit alone in a co[B7:4]zy Morris chair, [E7:4]
+[Am:2]So un[Cm:2]happy there, [D7:4][G7:2]Playing [Fm:2]solitaire. [G7:4]
+[C:8]All by myself I get lone[D7:8]ly
+[G7:6]Watchining the clock [Dm:2]on the shelf. [E7:8]I'd love to
+[F:8]rest my weary head on somebody's [C:4]shoulder. [A7:4]I hate to grow
+[D7:5]older [G7:1]all [F:1]by [G7:1]my[C:2]self. [Cdim:1][Fm:1][C:4]
+--END MUSIC--

@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[F:3.5]Hark! The her[C:0.5]ald [F:3]angels sing, [C:1][F:1]"Glo[A:1]ry [Bb:1]to [Gm:1]the [F/C:1]new[C:1]born [F:2]king.
+[F:3.5]Peace on earth [C:0.5]and [Dm:1]mer[F/C:1]cy [Bm7b5:2]mild, [Am:1]God [G:1]and [C:2]sinners [D7:1]rec[G7:1]on[C:2]ciled."
+[F:4]Joyful all ye [C7:1]na[F:2]tions rise, [C:1][F:4]Join the triumph [C7:1]of [F:2]the skies, [C:1]
+[Bb:3]With th'an gel[D7:1]ic [Gm:1]host [D7:1]pro[Gm:2]claim, [C:1]"Christ [C/Bb:1]is [F:2]born in [F:1]Beth[C:1]le[F:2]hem."
+[Bb:3]Hark! the her[D7:1]ald [Gm:1]an[D7:1]gels [Gm:2]sing, [C:1]"Glo[C/Bb:1]ry [F:2]to the [F/C:1]new[C7:1]born [F:2]king."
+--END MUSIC--

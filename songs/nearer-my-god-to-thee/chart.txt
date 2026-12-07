@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/4}
+{6/4}[F:3]Near[C7/F:2]er, [F:1]my [Bb:6]God, to Thee, [F:6]nearer to [C:6]Thee.
+[F:3]E'en [C7/F:2]though [F:1]it [Bb:6]be a cross [F/C:3]that [C7:3]raiseth [F:6]me,
+[F:3]Still [Bb:2]all [F:10]my song shall be, Near[Bb:2]er, [F:4]my God, to [C7:3]Thee,
+[F:3]Near[C7/F:2]er, [F:1]my [Bb:6]God, to Thee, [F/C:3]Near[C7:3]er to [F:6]Thee.
+--END MUSIC--

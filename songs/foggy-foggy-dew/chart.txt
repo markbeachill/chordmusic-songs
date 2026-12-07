@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]When {4/4}[G:2]I was a [G7:2]bach'lor, I [C:1]lived [E7:1]all a[Am:2]lone. I [D7:4]worked at the weaver's [G:3]trade. [D7:1]And the
+[G:2]only, only [G7:2]thing that I [C:1]ever [E7:1]did [Am:1]wrong [C#dim:1]Was to [D7:4]woo a fair young [G:4]maid. I
+[D7:4]wooed her in the [G:4]wintertime [D7:4]And in the summer [G:4]too, And the
+[G:2]only, only [G7/F:2]thing that I [E7:2]did that was [Am7:1]wrong [C#dim:1]was to [D7:4]keep her from the foggy, foggy [G:4]dew.
+--END MUSIC--

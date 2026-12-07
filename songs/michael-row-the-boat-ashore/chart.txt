@@ -1,0 +1,5 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:2]Michael {4/4}[Eb:8]row the boat ashore, Halle[Ab:4]lu[Eb:4]jah! Michael
+[Eb:2]row the [Fm/Ab:1]boat [Am7b5:1]a[Bb:1]shore, [Bdim:1][Cm:1]Hal[Bdim:1]le[Eb/Bb:2]lu[Bb7:2][Eb:2]jah!
+--END MUSIC--

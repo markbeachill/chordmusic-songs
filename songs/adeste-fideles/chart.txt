@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]O {4/4}[F:4]Come, all ye [Gm/F:2]faith[C7/F:2]ful, [F:1]joy[C/E:1]ful [F:1]and [Gm:1]tri[F/C:2]um[C:2]phant! O
+[G7/D:4]come ye, o [C:1]come [Dm:1][Em:1]ye [F:1]to [C/G:2]Beth[G7:2]le[C:4]hem.
+[F:2]Come [C7:1]and [F:1]be[C7:2]hold [F:2]him, [C:2]born the [G7:2]king of [C:4]angels; O
+[F:3]come let us [C7:1]a[F:4]dore him, O [F/C:1]come [C:1]let [F/C:1]us [C7:1]a[F/C:2]dore [C7:2]him, O
+[Gm:1]come [F:1]let [Edim:1]us [Dm:1]a[C:1]dore [C7:1][F:1]him [Gm:1][F/C:2]Christ [C7:2]the [F:4]Lord! [F:4]Come, all ye [Gm/F:2]faith[C7/F:2]ful, [F:1]joy[C/E:1]ful [F:1]and [Gm:1]tri[F/C:2]um[C:2]phant! O
+[G7/D:4]come ye, o [C:1]come [Dm:1][Em:1]ye [F:1]to [C/G:2]Beth[G7:2]le[C:4]hem.
+[F:2]Come [C7:1]and [F:1]be[C7:2]hold [F:2]him, [C:2]born the [G7:2]king of [C:4]angels; O
+[F:3]come let us [C7:1]a[F:4]dore him, O [F/C:1]come [C:1]let [F/C:1]us [C7:1]a[F/C:2]dore [C7:2]him, O
+[Gm:1]come [F:1]let [Edim:1]us [Dm:1]a[C:1]dore [C7:1][F:1]him [Gm:1][F/C:2]Christ [C7:2]the [F:4]Lord!
+--END MUSIC--

@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]Oh, {3/4}[G:3]give me a [G7:3]home where the [C:3]buffalo [Cm:3]roam, And the
+[G:3]deer and the [A7:3]antelope [D:3]play, [D7:3]Where
+[G:3]seldom is [G7:3]heard a dis[C:3]couraging [Cm:3]word, And the
+[G:3]skies are not [D7:3]cloudy all [G:3]day. [D7sus4:3]
+[G:3]Home, [D7:3]home on the [G:6]range, Where the
+[G:3]deer and the [A7:3]antelope [D:3]play, [D7:3]And
+[G:3]seldom is [G7:3]heard a dis[C:3]couraging [Cm:3]word, And the
+[G:3]skies are not [D7:3]cloudy all [G:5]day.
+--END MUSIC--

@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Should {4/4}[F:2]auld ac[Dm:2]quaintance [Bb6:2]be for[C7:2]got, And [F:2]never [F7:2]bro't to [Bb:4]mind? Should
+[F:2]auld ac[Dm:2]quaintance [Bb6:2]be for[C7:2]got, And [Dm:1]days [Gm7:1]of [C7:2]auld lang [F:3]syne? [Bb:1]For
+[F:2]auld [F7:2]lang [Bb6:2]syne, my [C7:2]dear, For [F:2]auld [F7:2]lang [Bb:4]syne; We'll
+[F:2]drink a [Dm:2]cup o' [Bb6:2]kindness [C7:1]yet [A7:1]For [Dm:1]auld [Gm7:1][Bb/C:1]lang [C7:1]
+[F:4]syne. And [F:2]auld ac[Dm:2]quaintance [Bb6:2]be for[C7:2]got, And [F:2]never [F7:2]bro't to [Bb:4]mind? Should
+[F:2]auld ac[Dm:2]quaintance [Bb6:2]be for[C7:2]got, And [Dm:1]days [Gm7:1]of [C7:2]auld lang [F:3]syne? [Bb:1]For
+[F:2]auld [F7:2]lang [Bb6:2]syne, my [C7:2]dear, For [F:2]auld [F7:2]lang [Bb:4]syne; We'll
+[F:2]drink a [Dm:2]cup o' [Bb6:2]kindness [C7:1]yet [A7:1]For [Dm:1]auld [Gm7:1][Bb/C:1]lang [C7:1][F:3]syne.
+--END MUSIC--

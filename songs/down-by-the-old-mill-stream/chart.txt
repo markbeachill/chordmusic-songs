@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1.5]Down by the {3/4}[G:3]old [Bbdim:3]mill [D7:6]stream, where I
+[D:6]first met [G:6]you, With your
+[G:3]eyes [B7:3]of [C:2]blue, [E7/B:1][Am:3]dressed in
+[D7:5]gingham [F#7:1][G:6]too. It was
+[G:3]then [Bbdim:3]I [D7/A:3]knew, [D7:3]that you
+[D7:3]loved [B7/D#:3]me [Em:6]true. You were six[Eb7:6]teen,
+my village [G:3]queen, [E7:3]by the
+[A7:3]old [D7:3]mill [G:6]stream.
+--END MUSIC--

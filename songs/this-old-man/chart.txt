@@ -1,0 +1,5 @@
+--START MUSIC--
+{time: 2/2}
+[C:2]This old man, [Dm7:2]he played one, [G7:4]He played knickknack on my drum, With a
+[C:4]knickknack paddy whack, give a dog a bone, [G7:2]This old man came [C:0.5]rol[G7:0.5]ling [C:1]home.
+--END MUSIC--

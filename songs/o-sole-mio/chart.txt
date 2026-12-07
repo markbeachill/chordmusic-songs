@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1.5]Che bella {2/4}[G:4]cosa 'na jurnata'e [Am:4]sole. N'aria se[D7:4]rena
+doppo 'na tem[G:4]pesta! Pe' ll'aria
+[G:4]fresca pare gia'na [Am:4]sta Che bella
+[G/D:2]cosa 'na jur[D7:2]nata'e [G:4]sole. Ma n'atu
+[G:4]le Cchiu' bello_ohi[D7:8]'O sole
+o sta 'nfronte_a [G:4]te! 'O
+[Cm:4]sole,'o sole [G:4]mio Sta 'nfronte_a
+[D7:4]te! Sta te_a [G:2.5]te!
+--END MUSIC--

@@ -24,6 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: git -C chordmusic-app apply "$GITHUB_WORKSPACE/chordmusic-converter.patch"
       - run: npm ci --omit=dev --prefix chordmusic-app
       - run: npm test
       - run: npm run build

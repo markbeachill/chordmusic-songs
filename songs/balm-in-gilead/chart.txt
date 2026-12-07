@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:2]There is a {4/4}[G:10]Balm in Gilead, To make the [C/G:1]wound[G:1]ed [Am/G:2]whole. [D7/G:2]There is a
+[G:11]Balm in Gilead, to heal the sin[Am/G:1]sick [G:4]soul. Some[G:2]times
+I [Em7:2]feel dis[C:1]cour[Bm:2]aged, [C:1]And [G:1]think [Am11:1]my [G:1]work's [A7:1]in [D:3]vain, [C:1]But
+[G:2]then the [Em7:2]Holy [C:1]Spir[E7:2]it, [Am:1]Re[G/D:1]vives [C/D:1]my [A7:1]soul [D7:1]a[G:1]gain. [C/G:1][G/D:2]There is a [G:10]Balm in Gilead, To make the [C/G:1]wound[G:1]ed [Am/G:2]whole. [D7/G:2]There is a
+[G:11]Balm in Gilead, to heal the sin[Am/G:1]sick [G:4]soul. Some[G:2]times
+I [Em7:2]feel dis[C:1]cour[Bm:2]aged, [C:1]And [G:1]think [Am11:1]my [G:1]work's [A7:1]in [D:3]vain, [C:1]But
+[G:2]then the [Em7:2]Holy [C:1]Spir[E7:2]it, [Am:1]Re[G/D:1]vives [C/D:1]my [A7:1]soul [D7:1]a[G:1]gain. [C/G:1][G/D:2]There is a
+[G:10]Balm in Gilead, To make the [C/G:1]wound[G:1]ed [Am/G:2]whole. [D7/G:2]There is a
+[G:8]Balm in Gilead, to [G:3]heal the sin[Am/G:1]sick [G:1]soul, [C/G:1][G7:1][C:1]To
+[B:1]heal [Em:1]the [Am:1]sin[D:1]sick [G:4]soul.
+--END MUSIC--

@@ -1,0 +1,3 @@
+Bar 5: Am#5 uses the equivalent chord F/A (same notes and bass).
+Bar 23: Am#5 uses the equivalent chord F/A (same notes and bass).
+No usable opening tempo. Playback uses your default.

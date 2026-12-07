@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/2}
+[N.C.:1.5]Sure, I've got {2/2}[G:1.5]rings on [D7:0.5]my [G:3.5]fingers, bells on [D7:0.5]my [G:2]toes,
+[D7:5.5]Elephants to ride upon, my little I[G:0.5]rish [D7:1]Rose. [Am7:0.5][D7:0.5]So,
+[G:1.5]come to [D7:0.5]your [G:3.5]nabob, and next Pat[B7:0.5]rick's [Em:1]Day, [C#dim:1]Be
+[G/D:2]Mistress Mumbo [D7:2]Jumbo Jijjiboo [G:1.5]J. [D7:0.5]O[G:0.5]'Shea.
+--END MUSIC--

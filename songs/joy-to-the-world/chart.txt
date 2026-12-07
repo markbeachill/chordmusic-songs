@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 2/4}
+[D:1]Joy [A/D:0.75]to [G/D:0.25]the [D:1.5]world, [Em/G:0.5]the [D/A:1]Lord [A7:1]is [D:2]come! Let
+[G:2]earth re[A:2]ceive her [D:4]King; Let
+[D:0.5]ev'[A:0.5][G:0.5]'ry [D:1.25]heart [A7:0.25][D:1]pre[D:0.5]pare [A:0.5][G:0.5]Him [D:1.25]room, [A7:0.25][D:1]And
+[D:4]heaven and nature sing, And [A:2]heaven and nature [A7:2]sing, And
+[D:1.5]heaven, [G/D:0.5]and [D:1.5]heaven [Em/G:0.5]and [D/A:1]na[A7:1]ture [D:2]sing.
+--END MUSIC--

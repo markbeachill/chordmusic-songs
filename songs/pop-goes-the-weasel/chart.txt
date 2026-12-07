@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/8}
+[Eb:3]All a[Bb:3]round the [Eb:9]mulberry bush, the monkey [Bb:3]chased the [Eb:6]weasel. The
+[Eb:3]monkey [Bb:3]thought 'twas [Eb:6]all in good fun. [Ab:3]Pop! [Bb7:3]goes the [Eb:6]weasel. A
+[F7:6]penny for a [Bb:6]spool of thread, A [F7:6]penny for a [Bb:6]needle;
+[Ab:2]That's [Eb7:1]the [Ab:2]way [Eb:1]the [Ab:2]mon[Bb:1]ey [Ab:6]goes, Pop! [Bb7:3]goes the [Eb:6]weasel.
+--END MUSIC--

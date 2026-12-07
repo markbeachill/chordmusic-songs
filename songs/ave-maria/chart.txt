@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[Bb:1]A[Gm6:1]ve Ma[Bb/F:1]ri[F7:1][Gm:2]a [Cm/Eb:1]gra[F7:1]a ple[Bb:2]na.
+Ma[Bbaug:1]ria [Gm/Bb:1]gratia [Em7b5/A:1]ple[A7:1]na. Ma[F#dim:2]ria gratia ple[Gm:1]na.
+[Gm6:1]A[F/A:1]ve [G7/D:1]ave Domi[F/C:2]nus. Dominus te [F:2]cum. Bene[F7:2]dicta
+tu in muli[Bb:2]eribus, et [F7:2]benedic[Gm:2]tus, et
+[F:1]bene[D7:1]dictus fructus [Cm:2]tris, ventris [Cm/Eb:1]i [Gdim:1]Je[F:1]sus. [F7:1]
+[Bb:1]A[Gm6:1]ve Ma[Bb/F:1]ri[F7:1][Bb:8]a.
+--END MUSIC--

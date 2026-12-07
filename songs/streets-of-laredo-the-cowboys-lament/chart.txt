@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]As {3/4}[D:3]I walked [G:3]out in the [D:3]streets of Lar[A7:3]edo, As
+[Bm7:3]I walked [A:3]out in Lar[D:3]edo one [A7:3]day, I
+[D:3]spied a young [G:3]cowboy all [D:3]wrapped in white [A:3]linen, All
+[Bm7:3]wrapped in white [Em7:3]linen and [A7:3]cold as the [D:3]clay. "Then
+[D:6]beat the drum slowly, [G:6]play the fife lowly,
+[D:3]Play the dead [Bm7:3]march as you [Em7:3]carry me a[A7:3]long; Take me
+[D:3]to the green [D7:3]valley, [G:6]lay the sod o'er me,
+[D:6]I'm a young cowboy, and I [A7:3]know I've done [D:2]wrong."
+--END MUSIC--

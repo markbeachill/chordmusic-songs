@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[F:4]Angels we have [C:4]heard on high, [F:1]Sweet[C:1]y [F:2]singing [F/C:1]o'er [C:1]the [F:2]plains,
+[F:4]And the mountains [C:4]in reply, [F:1]E[C:1]cho[F:2]ing their [F/C:1]Joy[C:1]ous [F:2]strains.
+[F:2]Glo[Dm:2][Gm7:2][C7:2][F:2][Bb:2][C:3]ria.
+[C/Bb:1][F/A:1]in [C:1]ex[F:1]cel[Bb:1]sis [F:2]De[C:2]o!
+[F:2]Glo[Dm:2][Gm7:2][C7:2][F:2][Bb:2][C:3]ria.
+[C/Bb:1][F/A:1]in [C:1]ex[F:1]cel[Bb:1]sis [F:2]De[C7:2][F:4]o!
+--END MUSIC--

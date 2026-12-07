@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]O {4/4}[C:4]beautiful for [G:4]spacious skies, For [G7:4]amber waves of [C:2]grain, [G7:2]For
+[C:4]purple mountain [G:4]majesties A[Gdim/D:1]bove [G/D:1]the [D7:2]fuited [G:1]plain. [D7:1][G7:2]A[C:4]merica!
+A[G7:3]merica! [Dm7:1]God [G7:2]shed his [F:1]grace [G7:1]on [C:3]thee, [C7:1]And
+[F:4]crown thy good with [C:4]brotherhood From [F:1]sea [F#dim:1]to [C/G:1]shin[G7:1]ing [C:3]sea.
+--END MUSIC--

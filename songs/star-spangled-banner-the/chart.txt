@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]Oh, {3/4}[Bb:2]say can [F/A:1]you [Gm:2]see, [F7:1]by the [Bb:1]dawn's [Gm:1]ear[C7:1]ly [F:2]light, [F7:1]What so
+[Bb:1]proud[F7:1]ly [Bb:1]we [F:2.5]hailed at [F/Eb:0.5]the [Bb/D:1]twi[Gm:1]light's [F/A:1]last [Bb:3]gleaming? Whose broad
+[Bb:2]stripes and [F/A:1]bright [Gm:2]stars, [D/F#:1]though the [Gm:2]peril[C7:1]ous [F:2]fight, [F7:1]O'er the
+[Bb:1.5]ram[F7:0.5]parts [Bb:0.5]we [Em7b5:0.5][F:2.5]watched, were [F/Eb:0.5]so [Bb/D:1]gal[Gm:1]lant[F:1]ly [Bb:3]streaming! And the
+[Bb:6]rockets' red glare, the bombs [F7:6]bursting in air, Gave
+[Bb:1.5]proof [F#dim:0.5]though [Gm:1]the [D7:2]night [Eb:0.5]that [Cm6:0.5]our [Gm:2]flag was [C7:1]still [F:2]there! [F7:1]Oh!
+[Bb:2]say, does [Cm7:0.5]that [Dm:0.5][Eb:2]starspan[G7:1]gled [Cm:1.5]banner [G7:0.5][Cm:0.5]yet [Edim:0.5][Bb/F:1]wave [F:1][F7:1]O'er the
+[Bb:1.5]land [F:0.5][Bb:0.5]of [F7/Eb:0.5]the [Bb/D:2]free [Gm:0.5]and [C7:0.5]the [Bb/F:1.5]home [Eb/F:0.5]of [F7:1]the [Bb:2]brave?
+--END MUSIC--

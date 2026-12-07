@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]Flow {3/4}[A:6]gently, sweet Afton, a[D:3]mong thy green [A:3]braes, Flow
+[A:8]gently, I'll sing thee a song in [B7:1]thy [E:3]praise: My
+[A:6]Mary's asleep by thy [D:3]murmuring [A:3]stream; Flow
+[A:2]gently [E7:1]sweet [A:2]Afton, [Bm:1]dis[A/E:2]turb not [E7:1]her [A:3]dream. Thou
+[E:6]stockdove, whose echo re[B7:3]sounds through the [E:9]glen, Ye
+wild whistling blackbirds in [B7:3]yon thorny [E:3]den, Thou
+[A:6]green crested lapwing, thy [D:3]screaming for[A:3]bear, I
+[A:2]charge you [E7:1]dis[A:2]tub not [Bm:1]my [A/E:2]slumber[E7:1]ing [A:3]fair.
+--END MUSIC--

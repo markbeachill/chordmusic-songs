@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/2}
+[N.C.:0.5]When {2/2}[Bb:4]you wore a tulip, a [F7:2]sweet yellow [Bb:1.5]tulip, [Bb7:0.5]and
+[Eb:1.5]I wore [Adim:0.5]a [Eb:2]big, red [Bb:2]rose, [Bb7:2]
+[Eb:3.5]When you caressed me, [Ebm:0.5]'twas [Bb:1.5]then Heav[Edim:0.5]en [Bb/F:1]blessed me, [G7:1]what a
+[C7:4]blessing, no one [F:1]knows. [C7:1][F7:2]
+[Bb:4]You made life cheery, when [F7:2]you called me [Bb:1.5]dearie, [Bb7:0.5]'twas
+[Eb:1.5]down where [Adim:0.5]the [Eb:1]blue [Am7b5:1]grass [D7:4]grows. Your lips were
+[G7:4]sweeter than julep, when [C7:4]you wore that tulip, and
+[Cm7:0.5]I [F7:3.5]wore a big red [Bb:3.5]rose.
+--END MUSIC--

@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 2/4}
+[C:2]Land of [G7/B:2]Hope and [C/E:4]Glory,
+[F:2]Mother [C/G:2]of the [Am:2]Free, [G:2]
+[C:2]How [D/C:2]shall we ex[G/B:2]tol [Em:2]thee,
+[Am:2]who are [D7:2]born of [G7:4]thee?
+[C:2]Land of [G7/B:2]Hope and [C/E:4]Glory,
+[F:2]Mother [C/G:2]of the [Am:2]Free, [G:2]
+[C:2]How [D/C:2]shall we ex[G/B:2]tol [Em:2]thee,
+[F/A:2]make thee [G7:2]mightier [C:2]yet! [Cmaj7:1][C7:1]
+[F:2]God, [G7/F:2]who made thee [C/E:2]might[Am:2]y,
+[D7:2]make thee [G7:2]might ier [C:4]yet!
+--END MUSIC--

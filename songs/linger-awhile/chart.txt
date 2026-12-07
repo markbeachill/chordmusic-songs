@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/2}
+[N.C.:1]The {2/2}[F:3]stars shine [C7:1]a[F:3]bove you, [Db7:1]yet
+[C7:3]linger [F#dim:1]a[C7:4]while. They
+[C7:8]whisper "I love you," so
+[F:3]linger [Bdim:1]a[F:3]while. [C7:1]And
+[Dm:4]when you have [A7:4]gone away, each
+[D7:4]hour will [G7:2]seem a day. [C7:2]I've
+[F:3]something [C7:1]to [F:3]tell you, [Db7:1]so
+[C7:4]linger a[F:4]while.
+--END MUSIC--

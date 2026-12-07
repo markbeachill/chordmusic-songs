@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[Eb:2]A[Bb:2]bide with [Cm:2]me! [Eb/G:2]Fast [Ab:1]falls [Bb:1]the [Cm7:1]e[Bb7/D:1]ven[Eb:4]tide.
+[Eb:2]The [Ab/C:1]dark[Eb/Bb:1]ness [Ab:2]deep[Eb:2]ens, [Fm7:1]Lord, [Bb/D:1]with [Cm7:1]me [F7:1]a[Bb:4]bide!
+[Eb:2]When [Bb:2]other [Cm:2]hel[Eb/G:2]pers [Ab:2]fail, and [Caug:1]com[C7:1]forts [Fm:4]flee,
+[Bb7:2]Help [Eb/G:1]of [Bb7/F:1]the [Eb:1]help[Bb7:1]less, [Cm:1]oh, [Fm/Ab:1]a[Eb/Bb:2]bide [Bb7:2]with [Eb:4]me!
+--END MUSIC--

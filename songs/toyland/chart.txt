@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[F:6]Toyland! [Fmaj7:6]Toyland!
+[Gm7:3]Little [C7:3]girl and [F:6]boyland,
+[Bb:3]While you [Bbm:3]dwell with[F:6]in it, You are
+[G7:6]ever happy [C7:6]then.
+[F:6]Childhood's [Fmaj7:6]joyland,
+[Gm7:3]Mystic [C7:3]merry [F:6]Toyland!
+[Dm:3]Once you [G7:3]pass its [F/C:3]borders, [D7:3]you can
+[Gm:3]ne'er re[C7sus4:2]turn [C7:1]a[F:6]gain.
+--END MUSIC--

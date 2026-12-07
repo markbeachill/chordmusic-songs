@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]When {3/4}[C:9]Irish eyes are smiling, [C7:3]sure it's
+[F:6]like a morn in [C:6]Spring. In the
+[F:6]lilt of Irish [C:3]laughter [A7:3]You can
+[D7:3]hear the [Dm7:3]angels [G7:6]sing. When
+[C:9]Irish hearts are happy, [C7:3]all the
+[F:6]world seems bright and [C:6]gay, and when
+[F:3]Irish [F#dim:3]eyes are [C/G:3]smil[A7:3]ing, sure they
+[D7:3]steal your [G7:3]heart a[C:5]way.
+--END MUSIC--

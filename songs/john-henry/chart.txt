@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]When John {4/4}[Ab:12]Henry was a little baby, Sittin' on his Daddy's knee,
+[Eb7:4]He [Ab:2]picked up a [Ab/Gb:2]hammer and a [Db7/F:2]little piece of [Dbm6/Fb:2]steel, and he said,
+[Ab/Eb:2]"This hammer [Bb7:2]be the death of [Eb7:2]me, Lord, [Ab:2]Lord, [Ab/Eb:2]This hammer [Eb7:2]be the death of
+[Ab:3]me."
+--END MUSIC--

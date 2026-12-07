@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1.5]I'm goin' to {4/4}[F:1]buy a [Eb7:1]paper [D7b9:2]doll that I can [G7:4]call my own, a
+[C7:4]doll that other felows cannot [F:1]steal, [F#dim:1][Gm7:1]and [C7:1]then the [F:2]flirty, flirty [F/A:1]guys [Fm/Ab:1]with their
+[C/G:2]flirty, flirty [A7:2]eyes will [G7:4]have to flirt with dollies who are [C7:4]real. When
+[Gm7:2]I come home at [C7:2]night she will be [F:2]waiting, [F#dim:2]she'll [Gm7:2]be the truest [C7:2]doll in all this
+[A7:4]world. I'd [Bb:2]rather have a [Bdim:2]paper doll to [F/C:2]call my [D7:2]own, than have a
+[G7:2]fickle minded [C7:2]real live [F:2.5]girl.
+--END MUSIC--

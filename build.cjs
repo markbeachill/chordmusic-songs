@@ -13,6 +13,7 @@ const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) =>
 const slurp = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
+const validId = (id) => typeof id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
 
 function appModules() {
   const app = path.resolve(process.env.CHORDMUSIC_SOURCE || path.join(root, 'chordmusic-app'));
@@ -28,17 +29,24 @@ function appModules() {
     chordPro: fromApp('chordpro.js'),
     header: fromApp('song-header.js'),
     schedule: fromApp('playback-schedule.js'),
+    syntax: fromApp('song-syntax.js'),
     zip: fromApp('zip.js'),
     ini: require(require.resolve('ini', { paths: [app] }))
   };
 }
 
-function readSongs(songRoot) {
-  const readSong = (entry) => {
-    const id = entry.name;
+function readSong(songRoot, id) {
+    if (!validId(id)) throw new Error('Invalid arrangement ID: ' + id);
     const folder = path.join(songRoot, id);
     const meta = JSON.parse(slurp(path.join(folder, 'song.json')));
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error(id + ': invalid song ID.');
+    if (meta.songId !== undefined && !validId(meta.songId)) throw new Error(id + ': invalid song ID.');
+    if (meta.alternateTitles !== undefined && (!Array.isArray(meta.alternateTitles)
+      || meta.alternateTitles.some((title) => typeof title !== 'string' || !title.trim()))) {
+      throw new Error(id + ': alternateTitles must be a list of titles.');
+    }
+    if (meta.arrangementLabel !== undefined && (typeof meta.arrangementLabel !== 'string' || !meta.arrangementLabel.trim())) {
+      throw new Error(id + ': arrangementLabel must be text.');
+    }
     for (const key of ['title', 'by', 'credit', 'arrangement']) {
       if (typeof meta[key] !== 'string' || !meta[key].trim()) throw new Error(id + ': missing ' + key);
     }
@@ -52,12 +60,25 @@ function readSongs(songRoot) {
     const notes = optional(path.join(folder, 'notes.txt'));
     const plan = optional(path.join(folder, 'practice-plan.txt'));
     const revision = crypto.createHash('sha256').update(json({ meta, text, notes, plan })).digest('hex').slice(0, 16);
-    return { ...meta, id, text, notes, plan, revision };
-  };
-  const songs = fs.readdirSync(songRoot, { withFileTypes: true }).filter((entry) => entry.isDirectory()).map(readSong);
-  const titles = new Set(songs.map(({ title }) => title.toLowerCase()));
-  if (!songs.length || titles.size !== songs.length) throw new Error('The catalogue must have songs with unique titles.');
-  return songs.sort((a, b) => a.title.localeCompare(b.title, 'en'));
+    return { ...meta, meta, id, songId: meta.songId || id, text, notes, plan, revision };
+}
+
+function groupSongs(songRoot) {
+  const groups = new Map();
+  for (const entry of fs.readdirSync(songRoot, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const song = readSong(songRoot, entry.name);
+    if (!groups.has(song.songId)) groups.set(song.songId, []);
+    groups.get(song.songId).push(song);
+  }
+  return [...groups].map(([id, arrangements]) => {
+    arrangements.sort((a, b) => Number(b.id === id) - Number(a.id === id) || a.id.localeCompare(b.id, 'en'));
+    const first = arrangements[0];
+    if (first.id !== id) throw new Error(id + ': add an arrangement with the song ID to serve as the main page.');
+    const alternateTitles = [...new Set(arrangements.flatMap((song) => [song.title, ...(song.alternateTitles || [])]))]
+      .filter((title) => title !== first.title);
+    return { id, title: first.title, by: first.by, alternateTitles, arrangements };
+  }).sort((a, b) => a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'));
 }
 
 function page(title, main, prefix = '') {
@@ -82,59 +103,92 @@ function diagrams(chordNames, app) {
     + '</select>' + instruments.map(panel).join('') + '</section>';
 }
 
-function publishSong(song, app, output) {
+function publicNotes(song) {
+  const sources = song.links.map(({ label, url }) => label + ' | ' + url);
+  return [song.title, '', song.by, song.credit, song.arrangement, '', ...sources, '', song.notes].join('\n').trim() + '\n';
+}
+
+function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
   fs.mkdirSync(dir, { recursive: true });
+  if (/\[[^\]\r\n]+:\s*\d+\.\d+\s*\]/.test(song.text) && !app.syntax.parseChordToken('C:0.5')?.beats) {
+    throw new Error(song.id + ': update the pinned ChordMusic converter to publish fractional chord lengths.');
+  }
   const ir = app.parse(song.text, { useDelimiters: true, rhythmEnabled: true, tablatureEnabled: true });
   const header = app.header.readSongHeader(song.text);
   const { slots } = app.schedule.songSlots(ir, { beatsPerBar: header.beats || song.settings.song.beats_per_bar || 4 });
   const chordNames = [...new Set(slots.filter((slot) => slot.chord && !slot.rest).map((slot) => slot.chord))];
   if (!chordNames.length) throw new Error(song.id + ': no playable chords.');
   const sourceNames = song.links.map(({ label, url }) => label + ' | ' + url);
-  const fullNotes = [song.title, '', song.by, song.credit, song.arrangement, '', ...sourceNames, '', song.notes].join('\n').trim() + '\n';
+  const alternateLabel = (song.arrangementLabel || song.id).replace(/[/\\:*?"<>|\x00-\x1f]/g, '').trim() || song.id;
+  const downloadTitle = song.id === group.id || group.arrangements.length === 1 ? song.title : `${song.title} (${alternateLabel})`;
+  const identity = { version: 1, songId: song.songId, arrangementId: song.id, revision: song.revision };
+  const base = 'songs/' + song.id + '/';
+  const entry = {
+    id: song.id, ...identity, title: song.title, by: song.by, label: song.arrangementLabel || song.arrangement,
+    key: song.settings.song.key === 'auto' ? null : song.settings.song.key || null,
+    time: header.time || null, tempo: header.tempo || song.settings.song.tempo || null,
+    page: base + 'index.html', chordPro: base + song.id + '.chordpro', chordMusic: base + song.id + '.zip',
+    source: { credit: song.credit, arrangement: song.arrangement, links: song.links, licence: song.settings.song.licence,
+      ...(song.sourceFile ? { file: song.sourceFile } : {}),
+      ...(song.sourceLicence ? { sourceLicence: song.sourceLicence } : {}) },
+    ...(song.conversionNotes?.length ? { conversionNotes: song.conversionNotes } : {})
+  };
   const sourceComments = ['Credits: ' + song.by, song.credit, song.arrangement, ...sourceNames]
     .flatMap((line) => line.split(/\r?\n/)).map((line) => '# ' + line).join('\n') + '\n';
   fs.writeFileSync(path.join(dir, song.id + '.chordpro'), sourceComments + app.chordPro.ukemusicToChordPro(ir, {
-    title: song.title, composer: song.by, arranger: song.sourceFile ? 'David Berger and Chuck Israels' : 'ChordMusic',
-    tempo: header.tempo || song.settings.song.tempo, time: header.time, key: song.settings.song.key === 'auto' ? '' : song.settings.song.key
+    title: song.title, composer: song.by, arranger: song.arranger || (song.sourceFile ? 'David Berger and Chuck Israels' : 'ChordMusic'),
+    tempo: entry.tempo, time: entry.time, key: entry.key || ''
   }));
   const files = [
-    { name: song.title + '-song.txt', data: song.text },
-    { name: 'notes.txt', data: fullNotes },
+    { name: downloadTitle + '-song.txt', data: song.text },
+    { name: 'notes.txt', data: publicNotes(song) },
     { name: 'song.ini', data: app.ini.stringify(song.settings) },
-    { name: 'links.txt', data: sourceNames.join('\n') + '\n' }
+    { name: 'links.txt', data: sourceNames.join('\n') + '\n' },
+    { name: '.songbook.json', data: json(identity) }
   ];
   if (song.plan) files.push({ name: 'learn/practice-plan.txt', data: song.plan });
   const date = new Date(2026, 0, 1);
-  fs.writeFileSync(path.join(dir, song.id + '.zip'), app.zip.writeZip(files.map((file) => ({ ...file, name: song.title + '/' + file.name })), { date }));
+  fs.writeFileSync(path.join(dir, song.id + '.zip'), app.zip.writeZip(files.map((file) => ({ ...file, name: downloadTitle + '/' + file.name })), { date }));
   const src = song.links.map(({ label, url }) => '<li><a href="' + esc(url) + '">' + esc(label) + '</a></li>').join('');
-  const main = '<h1>' + esc(song.title) + '</h1><p class="lead">' + esc(song.by) + '</p><p class="actions">'
+  const versions = group.arrangements.length > 1 ? '<nav aria-label="Arrangements"><h2>Arrangements</h2><ul>'
+    + group.arrangements.map((other) => '<li><a href="../' + other.id + '/index.html"'
+    + (other.id === song.id ? ' aria-current="page"' : '') + '>'
+    + esc(other.arrangementLabel || other.arrangement) + '</a></li>').join('') + '</ul></nav>' : '';
+  const record = { ...entry, songTitle: group.title, alternateTitles: group.alternateTitles };
+  const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>';
+  const conversion = song.conversionNotes?.length ? '<section><h2>Notes on this conversion</h2><ul>'
+    + song.conversionNotes.map((note) => '<li>' + esc(note) + '</li>').join('') + '</ul></section>' : '';
+  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + versions + '<p class="actions">'
     + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
     + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><h2>Chord sheet</h2><div class="sheet">'
     + app.html(ir, { diagrams: { enable: false } }) + '</div></section>'
     + diagrams(chordNames, app) + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
-    + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>';
+    + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + conversion + data;
   fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
-  const base = 'songs/' + song.id + '/';
-  return {
-    id: song.id, title: song.title, by: song.by, revision: song.revision,
-    page: base + 'index.html', chordPro: base + song.id + '.chordpro', chordMusic: base + song.id + '.zip',
-    source: { credit: song.credit, arrangement: song.arrangement, links: song.links, ...(song.sourceFile ? { file: song.sourceFile } : {}) }
-  };
+  return entry;
 }
 
-function build(output = path.join(root, 'dist')) {
+function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'songs')) {
   const app = appModules();
-  const songs = readSongs(path.join(root, 'songs'));
+  const groups = groupSongs(songRoot);
+  if (!groups.length) throw new Error('The catalogue must have songs.');
   fs.mkdirSync(output, { recursive: true });
-  const entries = songs.map((song) => publishSong(song, app, output));
-  const items = entries.map((entry) => '<li data-song="' + esc((entry.title + ' ' + entry.by).toLowerCase()) + '"><div class="row">'
-    + '<a class="song-title" href="' + entry.page + '">' + esc(entry.title) + '</a><span>' + esc(entry.by) + '</span></div></li>').join('\n');
+  const works = groups.map((group) => {
+    const { id, title, by, alternateTitles } = group;
+    const arrangements = group.arrangements.map((song) => publishSong(song, group, app, output));
+    return { id, title, by, alternateTitles, page: arrangements[0].page, arrangements };
+  });
+  const entries = works.flatMap((work) => work.arrangements);
+  const items = works.map((work) => '<li data-song="' + esc([work.title, work.by, ...work.alternateTitles].join(' ')) + '"><div class="row">'
+    + '<a class="song-title" href="' + work.page + '">' + esc(work.title) + '</a><span>'
+    + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by)) + '</span></div></li>').join('\n');
   const main = '<h1>Public-domain songs</h1><p class="lead">Browse chord sheets for guitar and ukulele. Read them online or download them in ChordPro or ChordMusic format.</p>'
     + '<label for="filter">Find a song</label><input id="filter" type="search" placeholder="Song title or writer">'
-    + '<p id="count" class="muted" aria-live="polite">' + entries.length + ' songs</p><ul class="catalogue">' + items + '</ul>';
+    + '<p id="count" class="muted" aria-live="polite">' + works.length + ' songs</p><ul class="catalogue">' + items + '</ul>';
   fs.writeFileSync(path.join(output, 'index.html'), page('Public-domain songs | ChordMusic Songbook', main));
   fs.writeFileSync(path.join(output, 'catalogue.json'), json({ version: 1, songs: entries }));
+  fs.writeFileSync(path.join(output, 'catalogue-v2.json'), json({ version: 2, songs: works }));
   fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site.css')) + '\n' + app.html.sheetCss());
   fs.copyFileSync(path.join(root, 'site.js'), path.join(output, 'site.js'));
   fs.writeFileSync(path.join(output, '.nojekyll'), '');
@@ -142,4 +196,4 @@ function build(output = path.join(root, 'dist')) {
 }
 
 if (require.main === module) console.log('Published ' + build().length + ' songs to dist/.');
-module.exports = { build, appModules };
+module.exports = { build, appModules, readSong, validId, publicNotes, publishSong };

@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 6/8}
+[F:6]Once a jolly [C7:6]swagman [F:6]camped by a [Bb:6]billabong
+[F:12]Under the shade of a [F:6]coolibah [C7:6]tree, And he
+[F:6]sang as he [C7:6]watched and [F:6]waited till his [Bb:6]"Billy" boiled,
+[F:12]"You'll come awaltzing Ma[C7:6]tilda with [F:6]me."
+[F:12]"Waltzing Matilda, [Bb:12]waltzing Matilda,
+[F:12]You'll come awaltzing Ma[F:6]tilda with [C7:6]me." And he
+[F:6]sang as he [C7:6]watched and [F:6]waited till his [Bb:6]"Billy" boiled,
+[F:12]"You'll come awaltzing Ma[C7:6]tilda with [F:6]me."
+--END MUSIC--

@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[G:2]I love you [Am7:1]tru[D7:1]ly, [D9:1.5]tru[D7b9:0.5]ly [G:2]dear,
+[G:2]Life with its [Am7:1]sor[D7:1]row, [D9:1.5]Life with [D7b9:0.5]its [G:2]tear,
+[B7:2]Fades into [Em:2]dreams when I [G/D:2]feel you are [C#dim:2]near,
+[G/D:2]For I love you [E7:2]truly, [Am7:1]tru[D7:1]ly [G:2]dear.
+[G:2]Ah! love, 'tis [Am7:1]some[D7:1]thing to [D9:1.5]feel your [D7b9:0.5]kind [G:2]hand,
+[G:2]Ah! yes, 'tis [Am7:1]some[D7:1]thing by [D9:1.5]your side [D7b9:0.5]to [G:2]stand,
+[B7:2]Gone is the [Em:2]sorrow, [G/D:2]Gone doubt and [C#dim:2]fear,
+[G/D:2]For you love me [E7:2]truly, [Am7:1]tru[D7:1]ly [G:2]dear.
+--END MUSIC--

@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[Dm:8]Joshua fit the battle of Jericho, [Gm:2]Jericho, [A7:2][Dm:2]Jericho, [A7:2]
+[Dm:6]Joshua fit the battle of Jericho, [Bb:2]And the [Dm:1]walls [Gm6:1]come a[G#dim:1]tum[A7:1]blin' [Dm:4]down.
+[Dm:4]Talk about your kings of [F/C:4]Gideon, [Bb:2]Talk about your [A7:2]men of Saul, [Dm:4]
+[Dm:4]None like good ol' [Dm/C:2]Joshua [Bb:2]And the [Dm:1]battle [Gm6:1]of [G#dim:1]Jeri[A7:1]cho. [Dm:4]
+--END MUSIC--

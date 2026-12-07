@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/2}
+[G:1]Yankee [D7:1]Doodle [G:1]went to [D7:1]town a[G:1]riding [D7:1]on a [G:1]po[D7:1]ny,
+[G:1]Stuck a [D7:0.5]fea[G7:0.5]ther [C:2]in his hat and [D7:2]called it Maca[G:2]roni.
+[C:4]Yankee Doodle keep it up, [G:4]Yankee Doodle dandy,
+[C:4]Mind the music and the step, And [G/D:1]with the [D7:1]girls be [G:2]handy
+--END MUSIC--

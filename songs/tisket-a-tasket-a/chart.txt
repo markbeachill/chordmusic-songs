@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]A {4/4}[D:12]tisket, a tasket, a green and yellow [D:4]basket, I
+[A7:12]wrote a letter to my mom, and on the way I [D:4]dropped it. I [D:12]tisket, a tasket, a green and yellow [D:4]basket, I
+[A7:12]wrote a letter to my mom, and on the way I
+[D:3]pocket.
+--END MUSIC--

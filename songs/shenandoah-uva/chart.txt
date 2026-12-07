@@ -1,0 +1,6 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Oh, {4/4}[F:3]Shenandoah, I [F7:1]long to {3/4}[Bb:0.5]hear [F:2.5]you, Far a[Bb:3]way, you rolling [F:3]river! Oh,
+{4/4}[Dm:3]Shenandoah, I [Am:1]long to {3/4}[Gm:1]see you, [Dm:1][Gm:1]A[F:3]way, I'm bound a[C:2]way, A[F:1]cross the
+{2/4}[Dm:1]wide [C:1]Mis[F:2]souri.
+--END MUSIC--

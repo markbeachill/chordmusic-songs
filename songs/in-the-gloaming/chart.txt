@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[F:1.5]In [Bb:0.5]the [F:3]gloaming, O [C#dim:1]my [Bb/D:1]dar[Dm:1]ling!
+[Gm:2]When the [F/C:2]lights are [C7:2]dim and [F:2]low,
+[F:1.5]And [Bb:0.5]the [F:3]quiet shad[C#dim:1]ows [Bb/D:1]fall[Dm:1]ing
+[Gm:2]Softly [C7sus4:1]come [C7:3]and softly [F:2]go,
+[F7:2]When the [Bb:2]winds are [F7:2]sobbing [Bb:2]gently
+[G7:2]With a [F/C:2]gentle [Bb:1]un[F:1]known [C7:2]woe,
+[F:1.5]Will [Bb:0.5]you [F:3]think of me [C#dim:1]and [Bb/D:1]love [Dm:1]me,
+[Gm:2]As you [C7sus4:1]did [C7:3]once long a[F:2]go?
+--END MUSIC--

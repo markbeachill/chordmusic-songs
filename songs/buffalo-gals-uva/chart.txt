@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:0.5]As {2/4}[G:1]I went [D7:1]lumb'ring [G:2]down the street, [D7:2]Down the street, [G:2]Down the street, A
+[G:1]handsome [D7:1]gal I [G:2]chanced to meet, Oh, [D7:2]she was fair to [G:2]view.
+[G:1]Buffalo [D7:1]gals can't you [G:2]come out tonight, can't you [D7:2]come out tonight, can't you
+[G:2]come out tonight? [G:1]Buffalo [D7:1]gals can't you [G:2]come out tonight, And
+[D7:2]dance by the light of the [G:1.5]moon?
+--END MUSIC--

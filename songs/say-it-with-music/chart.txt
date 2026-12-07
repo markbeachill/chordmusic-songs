@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/2}
+[Eb:4]Say it with [Bb7:4]music,
+[Ab:4]Beautiful [Eb:4]music;
+[Abm:2]Some[B9/A:2]how they'd [Eb:4]rather be kissed
+[Ab:1]To [Eb:2]the strains [Bdim:1]of [Cm:1.5]Chopin or [F7:1.5]Liszt. [E7:1]A
+[Eb:4]melody [Bb7:4]mellow
+[Ab:4]played on a [Eb:2]cel[G7:2]lo,
+[Gm7b5:2]Helps [C7:2]Mister [Fm:2]Cupid along, [Ab:1.5][C/G:0.5]So
+[Fm7:1]say it [Fm7b5:1]with a [Bb7:2]beautiful song. [Eb:4]
+--END MUSIC--

@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1.25]For it is {4/4}[F:1]Ma[F/Eb:1][D7:2]ry, [G7:4]Mary, [C7:4]plain as any name can [F:4]be; But with pro[F/A:2]prie[Abdim:2]ty,
+so[C7/G:1]ci[Bb/D:1]e[C7:4]ty will say [C7#5:2]Ma[F:4]rie; But it was
+[F:1]Ma[F/Eb:1][D7:2]ry, [G7:4]Mary, [C7:4]long before the fashions [F:4]came, And there is
+[F:1]some[A7/E:1]thing [D7:4]there that sounds so [Gm:1]square, [Bb:1]It's a [G7:2]grand [C7:2]old [F:4]name.
+--END MUSIC--

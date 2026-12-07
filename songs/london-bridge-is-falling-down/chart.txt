@@ -1,0 +1,5 @@
+--START MUSIC--
+{time: 2/4}
+[Bb:4]London Bridge is falling down, [F7:2]falling down, [Bb:2]falling down.
+[Bb:4]London Bridge is falling down, [F7:2]my fair [Bb:2]lady.
+--END MUSIC--

@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]We {3/4}[G:3]wish you a merry [C:2]Christmas, [E7/B:1]We [A7:3]wish you a merry [D:2]Christmas, [D7/C:1]We
+[B7:3]wish you a merry [Em:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [G:3]Year! We [G:3]wish you a merry [C:2]Christmas, [E7/B:1]We [A7:3]wish you a merry [D:2]Christmas, [D7/C:1]We
+[B7:3]wish you a merry [Em:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [G:3]Year! Good
+[G:3]tidings we [Bm:3]bring to [Am7:1]you [D/A:1]and [A7:1]your [D:2]kin; [D7/C:1]We
+[B7:3]wish you a merry [Em7:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [G:2]Year!
+--END MUSIC--

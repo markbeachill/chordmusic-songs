@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1.5]Put on your {2/4}[Bb:4]old grey bonnet with the [Eb:4]blue ribbon on it, While I
+[Bb:2]hitch old [C7:2]Dobbin to the [F7:4]shay, And through the
+[Bb:1]fields [D7/A:1]of [Gm:2]clover, We'll drive [Eb:3]up to Dover [Gm:0.5]on [Cm7b5/Gb:0.5]our
+[Bb/F:2]Golden [C7:1]Wedding [F7:1][Bb:2.5]day.
+--END MUSIC--

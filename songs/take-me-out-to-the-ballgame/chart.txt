@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[D:6]Take me out to the [A7:6]ballgame,
+[D:6]Take me out with the [A7:5]crowd. [C7:1]
+[B7:6]Buy me some peanuts and [Em:6]cracker jack;
+[E7:6]I don't care if I [A7:6]never get back. Let me
+[D:6]root, root, root for the [A7:6]home team, if
+[D:4]they don't win [A7:1]it's [D7:1]a [G:6]shame. For it's
+[Em7:3]one, [Bb7:3]two, [D/A:2]three strikes [G:1]you're [D/F#:1]out, [Fm7:1]at [D/F#:1]the
+[E7:3]old [A7:3]ball[D:6]game.
+--END MUSIC--

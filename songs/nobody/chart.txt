@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:0.5]When {4/4}[C:4]life seems full of [Am7:4]clouds and rain, And [Dm7:6]I am filled with naught but [G7:2]pain, who
+[Am7:2]soothes my [Am7b5:2]thumpin', [Ab7:4]bumpin' brain? [G7:4]No[C:4]body! When
+[C:4]winter comes with [Am7:4]snow and sleet, And [Dm7:6]me with hunger and cold [G7:2]feet, Who
+[Am7:2]says "Here's [Am7b5:2]twobits, [Ab7:4]go and eat?" [G7:4]No[C:4]body!
+[G7:8]I ain't never done nothin' to [C:8]nobody.
+[G7:8]I ain't never got nothin' from [C:8]nobody, no time.
+[G7:8]And until I get somethin' from [C:8]somebody, sometime, I
+[Am7:8]don't intend to do nothin' for no[D7:2]body, [G7:2]no [C:4]time.
+--END MUSIC--

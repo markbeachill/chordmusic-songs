@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]I've {4/4}[Em:4]got an old mule and her [Am/C:2]name is [B:2]Sal, [Em:4]Fifteen years on the [Em/B:1]Erie [B7:1]Canal. [Em:2]She's a
+[Em:4]good old worker and a [Am/C:2]good old pal, [B:2][Em:4]Fifteen years on the [Em/B:1]Erie [B7:1]Canal. [Em:2]We've
+[G:4]hauled some barges [D7:4]in our day, [Em:4]Filled with lumber, [B7:4]coal and hay, And
+[Em:4]ev'ry inch of the [Am/C:2]way I [B:2]know, From [Em:4]Albany to [Em/B:1]Buffa[B7:1]lo. [Em:2]
+[G:5]Low bridge, Ev'ry[C#m7b5:1]body [D7:2]down, [G:2]Low [C/E:1]bridge, we [Eb7:1]must be
+[G/D:1]getting [D7:1]near a [G:2]town, You can [G:1]always [G#dim:1]tell your [D/A:1]neighbor, [D7:1]You can [G:1]always [G#dim:1]tell your [D/A:1]pal, [D7:1]If he's
+[G:1]ever [Fdim:1]navi[Am/E:1]gatted [Cm/Eb:1]on the [G/D:1]Erie [D7:1]Canal. [G:2]
+--END MUSIC--

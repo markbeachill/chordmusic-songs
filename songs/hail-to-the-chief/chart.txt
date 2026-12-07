@@ -1,0 +1,6 @@
+--START MUSIC--
+{time: 4/4}
+[D:6]Hail to the Chief, who in triumph ad[A:1]van[D:5]ces, Honoured and blessed be the
+[A:4]ever green pine! [D:6]Long may the tree in his banner that [A:1]glan[D:1]ces,
+[D:2]Flourish, the [G/D:1]shel[D:2.75]ter and brace of [A7:0.25]our [D:2]line!
+--END MUSIC--

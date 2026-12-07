@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[A:3]After the [D:3]ball is [A:6]over,
+[A:5]after the break [Cdim:1]of [E7:6]morn,
+[Bm:6]after the dancers' [F#7:3]leav[Bm:3]ing,
+[E7:6]after the stars are [A:2]gone, [Am:1][E7:3]
+[A:3]Many a [D:3]heart is [A:6]aching,
+[F#7:6]if you could read them [B7:6]all,
+[E7:6]many the hopes that have [A:3]van[F#7:3]ished,
+[B7:3]af[E7:3]ter the [A:6]ball.
+--END MUSIC--

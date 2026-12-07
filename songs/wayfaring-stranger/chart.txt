@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:3]I am a {4/4}[Em:12]poor wayfaring stranger [Em:4]While journ'ying
+[Am:8]through this world of [B7:8]woe, Yet there's no
+[Em:12]sickness, toil, nor danger [Em:4]In that bright
+[Am:8]world to which I [Em:8]go. I'm going
+[C:6]there to [D7:2]see my [G:8]father, I'm going
+[C:6]there no [D7:2]more to [Em:8]roam; I'm just a[Em:12]going
+over Jordan. [Em:4]I'm just a[Am:8]going
+over [Em:5]home.
+--END MUSIC--

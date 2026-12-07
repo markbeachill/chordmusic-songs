@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 2/4}
+[F:3]Shoo, fly, don't bother [C7:4]me, Shoo, fly, don't bother [F:1]me,
+[F:3]Shoo, fly, don't bother [C7:3]me, For I belong to [F:2]somebody. I
+[F:6]feel, I feel, I feel like a morning [C7:2]star, I
+[C7:6]feel, I feel, I feel like a morning [F:2]star. Oh,
+[F:3]Shoo, fly, don't bother [C7:4]me, Shoo, fly, don't bother [F:1]me,
+[F:3]Shoo, fly, don't bother [C7:3]me, For I belong to [F:2]somebody.
+--END MUSIC--

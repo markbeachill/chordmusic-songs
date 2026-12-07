@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 2/2}
+[Eb:4]Toot, toot, Tootsie, Good[F7:4]bye!
+[Bb7:4]Toot, toot, Tootsie, don't [Eb6:4]cry,
+[Eb:4]The choo choo train that [Bb7:4]takes me,
+[Bb7:3]Away from you, [Bb7#5:1]no [Eb/G:1]words can [Gbdim:1]tell how [Bb/F:1]sad it [Bb7#5:1]makes me,
+[Eb:4]Kiss me, Tootsie, and [F7:4]then,
+[Bb7:4]Do it over a[Eb6:3]gain, [Eb7:1]
+[Ab/C:0.5]Watch [Bdim:0.5]for [Bbm7b5:0.5]the [Ab:1.5]mail, [Eb7:1][Ab/C:0.5]I'll [Bdim:0.5]nev[Bbm7b5:0.5]er [Ab:1.5]fail, [Eb7:1]If
+[Eb7/G:0.5]you [Gbdim:0.5]don't [Fm7b5:0.5]get [Eb:0.5]a [Eb7/G:0.5]let[Gbdim:0.5]ter, [Fm7b5:0.5]then [Eb:0.5]you'll [Eb7/G:0.5]know [Gbdim:0.5]I'm [Fm7b5:0.5]in [Eb:1.5]jail, [Gbdim:0.5][Bb7/F:0.5]
+[Eb:4]Toot, toot, Tootsie don't [F7:4]cry,
+[Bb7:4]Toot, toot, Tootsie, Good[Eb6:4]bye!
+--END MUSIC--

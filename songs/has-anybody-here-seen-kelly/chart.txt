@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:0.5]Has {4/4}[Bb:3]anybody here [F7:1]seen [Bb:8]Kelly? KE[Eb:4]double LY. Has
+[Bb:3]anybody here [F7:1]seen [Bb:4]Kelly? [C7:4]Have you seen him [F7:4]smile? Sure his
+[Bb:4]hair is red, his [F7:4]eyes are blue, [Bb:4]And he's Irish [F7:4]through and through. Has
+[Bb:3]anybody here [F7:1]seen [Bb:7]Kelly? Kelly from the Em[F7:1]'rald [Bb:3.5]Isle.
+--END MUSIC--

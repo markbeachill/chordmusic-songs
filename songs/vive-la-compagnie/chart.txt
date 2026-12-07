@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/8}
+[N.C.:1]Let {6/8}[Bb:12]Bacchus to Venus libations pour forth, [Bb:3]Vive la [F7:3]compag[Bb:6]nie. And
+[Bb:12]let us make use of our time, while it lasts, [Bb:3]Vive la [F7:3]compag[Bb:6]nie. Oh!
+[Bb:6]Vive la vive la [Eb:6]vive l'amour, [F7:6]Vive la vive la [Bb:6]vive l'amour,
+[Gm:6]Vive la vive la [Cm:6]vive l'amour, [F:3]Vive la [Cm:2]com[F7:1]pag[Bb:6]nie.
+--END MUSIC--

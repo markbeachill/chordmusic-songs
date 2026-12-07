@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Oh, {4/4}[C:2]once upon a [F:2]time in [C:1]Ark[G7:1]an[C:2]sas, An [G7:2]old man [C:2]sat in his [D7:2]little cabin [G7:2]door, And
+[C:2]fiddled at a [F:2]tune that he [C:1]liked [G7:1]to [C:4]hear, A jolly old [F:2]tune that he [C:1]played [G7:1]by [C:2]ear. It was
+[C:2]raining [G7:2]hard, but the [C:2]fiddler didn't [G7:2]care, He [C:2]sawed a[G:2]way at the [C:2]popular [G7:2]air, Tho' his
+[C:2]rooftree [G7:2]leaked like a [C:3]waterfall, [G7:1]That [C:2]didn't seem to [F:2]bother the [C:1]man [G7:1]at [C:1]all.
+--END MUSIC--

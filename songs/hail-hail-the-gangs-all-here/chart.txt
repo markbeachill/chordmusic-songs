@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/8}
+[G:12]Hail! Hail! The [G:12]gang's all here,
+[D7:6]What the deuce do [Am7:3]we [D7:9]care, What the deuce do [Am7:3]we [D7:3]care,
+[G:12]Hail! Hail! The [G:12]gang's all here,
+[D7:6]What the deuce do [Am7:3]we [D7:3]care, [G:12]Bill!
+--END MUSIC--

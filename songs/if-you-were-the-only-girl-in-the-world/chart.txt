@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]If {3/4}[C:3]you were the [A7:3]only [D7:6]girl in the world, And
+[G7:6]I were the only [C:6]boy,
+[C:6]Nothing else would matter in the [Dm7:6]world today,
+[G7:3]We could go on [G7#5:3]loving in the [C:6]same old way. A
+[C:3]Garden of [A7:3]Eden [D7:6]just made for two. With
+[G7:6]nothing to mar our [C:6]joy.
+[Am:6]I would say such [Em7:6]wonderful things to you,
+[F:2]There [Faug:1]would [G7:2]be [G7#5:1]such [C:1]wonderful [Em7b5:2]things to [A7:3]do. If
+[Dm:3]you were the [Fm:3]only [C:3]girl in the [A7:3]world, And
+[D7:3]I were the [Dm7:2]on[G7:1]ly [C:5]boy.
+--END MUSIC--

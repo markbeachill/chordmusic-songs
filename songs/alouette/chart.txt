@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+[F:4]Alouette, [C7:2]gentille alou[F:6]ette, Alouette, [C7:2]je te plumer[F:2]ai.
+[F:2]Je te plumer[C7sus4:4]ai la tête. Je te plumer[F:2]ai la tête.
+[C7sus4:12]Et la tête, Et la tête, Alouette, Alouette, Oh
+[F:4]Alouette, [C7:2]gentille alou[F:6]ette, Alouette, [C7:2]je te plumer[F:2]ai.
+[F:2]Je te plumer[C7sus4:4]ai la tête. Je te plumer[F:2]ai la tête.
+[C7sus4:12]Et la tête, Et la tête, Alouette, Alouette, Oh
+[F:4]Alouette, [C7:2]gentille alou[F:6]ette, Alouette [C7:2]je te plumer[F:2]ai.
+--END MUSIC--

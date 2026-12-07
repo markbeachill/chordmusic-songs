@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]O {4/4}[G:2]little [Gdim:1]town [G:1]of [Am:4]Bethlehem, How [G/D:2]still we [D7:2]see thee [G:4]lie. A[G:1]bove
+[G/F:1]thy [E7:2]deep and [Am:4]dreamless sleep, The [G/D:2]silent [D7:2]stars go [G:4]by. Yet,
+[G:2]in thy [Am7:1]dark [A#dim:1]streets [B:2]shin[B7:2]eth The [Em:1]ev[B7/D#:1]er[G/D:1]last[Am/C:1]ing [B7:4]light. The
+[G:2]hopes and [Gdim:1]fears [G:1]of [Am7:3]all the years [C#dim:1]Are [G/D:1]met [A7:1]with [D7:2]thee to[G:3]night.
+--END MUSIC--

@@ -2,12 +2,14 @@ const filter = document.getElementById('filter');
 if (filter) {
   const rows = [...document.querySelectorAll('[data-song]')];
   const count = document.getElementById('count');
+  const searchable = (text) => text.normalize('NFD').toLowerCase().replace(/\p{M}/gu, '').replace(/[‘’]/g, "'");
+  const names = rows.map((row) => searchable(row.dataset.song));
   const update = () => {
-    const words = filter.value.trim().toLowerCase().split(/\s+/);
+    const words = searchable(filter.value.trim()).split(/\s+/);
     let shown = 0;
-    for (const row of rows) {
-      row.hidden = !words.every((word) => row.dataset.song.includes(word));
-      if (!row.hidden) shown++;
+    for (const [index, row] of rows.entries()) {
+      row.hidden = !words.every((word) => names[index].includes(word));
+      if (!row.hidden) shown += 1;
     }
     count.textContent = shown + (shown === 1 ? ' song' : ' songs');
   };

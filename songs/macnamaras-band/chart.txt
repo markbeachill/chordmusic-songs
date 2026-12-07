@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 6/8}
+[N.C.:3]Oh! me {6/8}[F:12]name is MacNamara, I'm the [F:12]leader of the band. Al[C7:6]though
+we're few in [F:3]numbers, [Dm:3]we're the [G7:6]finest in the [C7:6]land. We
+[F:12]play at wakes and weddings and at [F:12]ev'ry fancy ball, And
+[C7:6]when we play to [F:3]funer[Dm:3]als, we [G7:3]play the [C7:3]march from [F:6]Saul. Oh! the
+[F:12]drums go bang, and the cymbals clang, and the [F:12]horns they blaze away, Mc[C7:6]Carthy's
+pumps the [F:3]old ba[Dm:3]zoon while [G7:6]I the pipes do [C7:6]play; And,
+[F:12]Hennessy Tennessee tootles the flute, and the [F:12]music is somethin' grand; A
+[C7:6]credit to old [F:3]Ire[Dm:3]land is [G7:3]MacNam[C7:3]ara's [F:3]Band.
+--END MUSIC--

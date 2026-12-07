@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1]It's a {2/4}[Bb:8]long way to Tipperary, It's a
+[Eb:4]long way to [Bb:4]go. It's a
+[Bb:8]long way to Tipperary, To the
+[C7:4]sweetest girl I [F7:4]know.
+[Bb:8]Goodbye, Piccadilly,
+[Eb:4]Farewell, Leicester [D7:4]Square, It's a
+[Bb:4]long, long way to Tipper[Bbdim:2]ar[Bb:2]y, But
+[Gm:2]my heart's [C7:1][F7:1]right [Bb:3]there!
+--END MUSIC--

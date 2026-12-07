@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[Bb:9]Rockabye baby, on the tree [F7:3]top,
+[F7:6]When the wind blows, the [Eb:3]cradle will [Bb:3]rock,
+[Bb:9]When the bough breaks, the cradle wil [Am7b5:2]fall, [Edim:1]And
+[Bb/F:2]down will [Eb:1]come [Bb/F:3]baby, [F7:1]cra[Eb:1]dle [F7:1]and [Bb:3]all.
+--END MUSIC--

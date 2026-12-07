@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:0.5]The {4/4}[D:8]old gray mare, she ain't what she used to be, [A7:4]ain't what she used to be,
+[D:4]ain't what she used to be,The [D:8]old gray mare, she ain't what she used to be,
+[A7:4]Many long years a[D:4]go. [D:2]Many long [G:2]years a[D:6]go.
+Many long [A7:2]years a[D:4]go. The [D:8]old gray mare, she
+ain't what she used to be, [A7:4]Many long years a[D:3.5]go.
+--END MUSIC--

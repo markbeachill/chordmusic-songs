@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[N.C.:1]In my {3/4}[C:6]sweet little Alice Blue [A7:6]Gown, When I
+[D7:12]first wandered down into town, I was
+[G7:5]both proud and shy, [G7#5:1]As I [C:3]felt ev'ry [A7:3]eye, But in
+[Am7:3]ev'ry shop [D7:3]window I'd [G7sus4:2]primp, pass[G7:4]ing by; Then in
+[C:6]manner of fashion I'd [A7:6]frown, And the
+[Dm:1]world [A7:1]seemed [Dm:1]to [G7:3]smile all a[E7:6]round. Till it
+[Dm/F:3]wilted I [Dm/A:2]wore it, [Abdim:1]I'll [C/G:2]always [Gm:1]a[A7:3]dore it, My
+[Dm:1]sweet [A7:1]litt[Dm:1]tle [G7:1]A[Dm7b5:1]lice [G7:1]Blue [C:5]Gown.
+--END MUSIC--

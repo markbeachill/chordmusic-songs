@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]Max{4/4}[C:4]wellton's braes are [F:4]bonnie, where [C:2]early [D7:2]fa's the [G7:4]dew, And 'twas
+[C:4]there that Annie [F:4]Laurie gave [C:2]me her [G7:2]promise [C:4]true. Gave
+[C:2]me her [G7:2]promise [C:4]true, which [Am:2]ne'er for[Dm:2]got will [E:3]be, [G7:1]And for
+[Am7:2]bonnie [F:1]An[F#dim:1]nie [C/G:1]Lau[A7:2]rie, [D9:0.5]I'd [G7:0.5][C/G:2]lay me doon [G7:2]and [C:4]dee.
+--END MUSIC--

@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 3/4}
+[F:1]My [Dm:1]coun[Gm:1]try [C:1.5]'tis [Dm:0.5]of [C/E:1]thee, [F/C:1]Sweet [Dm:1]land [Gm:1]of
+[F/C:1.5]li[C#dim:0.5]ber[Dm:1]ty, [Gm:1]Of [F/C:1]thee [C7:1]I [F:3]sing.
+[F:6]Land where my fathers died! [C7:6]Land of the pilgrims' pride!
+[F:1]From [Gm:0.5]ev[F:0.5][Em7b5:0.5]ry [Dm:0.5][F/C:1.5]moun[Gm:0.5]tain[F/A:1]side [Bb:1]Let [F/C:1]free[C7:1]dom [F:3]ring.
+--END MUSIC--

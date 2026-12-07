@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+[F:8]Dear old [Bb:6]Southland [C7:2]I
+[F:2]hear [Faug:2]you [Bb:4]calling [D7:4]me. [G7:4]And I
+[F:4]long [A7:4]how I [Bb:4]long to [Bdim:4]roam back
+[F/C:4]to my old [Gm7/C:2]Ken[C7:2]tucky [F:8]home.
+[Fm:7]I want to stray to the town I [C7#5:1]was [Fm:8]born, my home town, my little home town.
+[Bbm7:2]I want to [Gm7b5:2]play [C7:4]in the cotton and [Fm:8]corn, to feel it, I used to steal it.
+[Fm:6]I want to hear dear old [Ab7:2]mother each [Db:8]morn.
+[Fm/C:2]Saying "go[Bdim:2]'long, go'long, [Bbm7:1]go [Bdim:1]'long, [C7:2]go 'long to [Fm:8]school."
+--END MUSIC--

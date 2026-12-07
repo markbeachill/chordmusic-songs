@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 4/4}
+[G:2]Good King [Em:1]Wen[Am:1]ces[G:1]las [C:1]looked [D:2]out, [C:1]on [G:1]the [C:1]Feast [D7:1]of [G:4]Stephen,
+[G:2]When the [Em:1]snow [Am:1]lay [G:1]round [C:1]a[D:2]bout, [C:1]deep [G:1]and [C:1]crisp [D7:1]and [G:4]even;
+[G:1]Bright[C:1]ly [C#m7b5:1]shone [D7:1]the [B9/D#:2]moon that [Em:2]night, [C:1]tho' [G:1]the [C:1]frost [D7:1]was
+[G:4]cruel, [G:2]When a [C:1]poor [D7:1]man [G:1]came [Em:1]in [Am:2]sight,
+[G:1]gath[C:1]'ring [G/D:1]win[D7:1]ter [Em:2]fu[C:2][G:4]el.
+--END MUSIC--

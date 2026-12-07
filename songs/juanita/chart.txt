@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 3/4}
+[D:4]Soft o'er the foun[A7:5]tain, Ling'ring falls the [G/D:1]southern [D:2]moon;
+[D:4]Far o'er the moun[A7:5]tain Breaks the day too [D:3]soon.
+[D:3]In thy dark eyes' [G:3]splendor [A7:3]Where the warm light [D:3]loves to dwell,
+[D:3]Weary looks yet [G:3]tender, [D:3]Speak their fond fare[D:3]well.
+[D:3]Nita, Jua[A7:6]nita, Ask thy soul if [D:3]we should part.
+[D:3]Nita, Jua[A7:4]nita, Lean thou [D/A:1]on [A7:1]my [D:3]heart.
+--END MUSIC--

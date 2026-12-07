@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[G:8]Mary had a little lamb, [D7:4]little lamb, [G:4]little lamb,
+[G:8]Mary had a little lamb whose [D7:4]fleece was white as [G:4]snow, and
+[G:8]ev'rywhere that Mary went, [D7:4]Mary went, [G:4]Mary went, And
+[G:8]ev'rywhere that Mary went the [D7:4]lamb was sure to [G:4]go.
+--END MUSIC--

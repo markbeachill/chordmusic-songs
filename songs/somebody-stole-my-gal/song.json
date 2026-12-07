@@ -1,0 +1,29 @@
+{
+  "title": "Somebody Stole My Gal",
+  "by": "Leo Wood",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: SOMEBODY STOLE MY GAL.xml.",
+  "arrangement": "Automatically converted from UVA MusicXML.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=SOMEBODY+STOLE+MY+GAL"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "SOMEBODY STOLE MY GAL.xml",
+  "settings": {
+    "song": {
+      "writer": "Leo Wood",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "UVA Anthology",
+  "sourceLicence": "CC0-1.0",
+  "conversionNotes": [
+    "No usable opening tempo. Playback uses your default."
+  ]
+}

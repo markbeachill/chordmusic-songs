@@ -1,14 +1,16 @@
 # ChordMusic Songbook
 
-A public catalogue of reviewed songs for guitar and ukulele. Each song has a web preview, the original ChordMusic chart with its settings and notes, and a ChordPro export for other players.
+A public catalogue of songs for guitar and ukulele. Each arrangement has a web preview, a ChordMusic download with settings and notes, and a ChordPro export. Automatically converted anthology arrangements show their conversion notes.
 
 ## Update the songbook
 
-Add a folder under `songs/` or edit an existing one. Use a permanent lower-case ID with hyphens. Each folder contains:
+Add a folder under `songs/` or edit an existing one. Use a permanent lower-case arrangement ID with hyphens. Each folder contains:
 
 - `chart.txt` — the ChordMusic chart. This is the file to edit when changing the arrangement.
 - `song.json` — title, authorship, arrangement credits, exact source links and playback settings. Keep the public-domain licence field and the source file name where applicable.
 - Optional `notes.txt` or `practice-plan.txt`.
+
+To offer another arrangement of an existing song, give it its own folder and set `songId` in its `song.json` to the original folder's ID. Use `arrangementLabel` for a short source or edition label, such as “UVA Anthology”. A song can also have a list of `alternateTitles` that the website includes in its search. The original folder remains the main page and both arrangements have their own stable links and downloads.
 
 Push the update with GitHub Desktop or open a pull request. GitHub Actions validates the charts and builds the website, both downloads and `catalogue.json`. The revision in the catalogue changes when the song or its credits change. Links to already published songs stay the same.
 
@@ -23,10 +25,92 @@ npm test
 npm run build
 ```
 
-Open `dist/index.html` to preview the built site. Individual ChordMusic ZIPs can be opened with **Import songs** in the desktop and web apps. `catalogue.json` is the public index for a future in-app browser.
+Open `dist/index.html` to preview the built site. Individual ChordMusic ZIPs can be opened with **Import songs** in the desktop and web apps.
+
+## Update a published arrangement from ChordMusic
+
+Edit and save the song in ChordMusic. Give the script the song folder or a native ZIP or library pack containing just that song. Use the arrangement ID from the song page URL. Set `CHORDMUSIC_SOURCE` as for a local build.
+
+```powershell
+node update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace
+node update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace --apply
+```
+
+The first command validates the chart and previews a diff. The second writes the updated chart and arrangement settings. Songbook credits, source links and rights stay in `song.json`. Include `--include-notes` if you want to publish the exported notes too. Review the resulting changes in GitHub Desktop, then commit and push.
+
+Songbook ZIPs have a `.songbook.json` file with the song ID, arrangement ID and revision. When that file is present, the script can select the arrangement and detect a stale export. When ChordMusic drops it during re-export, supply the ID explicitly. If you recorded the original revision when you downloaded the song, supply it as `--base-revision HASH` to get the same stale-update check.
+
+## Read the catalogue from ChordMusic
+
+Fetch `catalogue-v2.json` from the root of the published Songbook site. It has a top-level `version` of 2 and a `songs` array. Each song has an ID, title, alternate titles, main page and an `arrangements` array. Each arrangement has an ID, label, revision, source credits, key, time, tempo and both download paths. Unspecified key, time and tempo are `null`. Resolve relative download paths against the catalogue URL. Fetch the selected arrangement's `chordMusic` URL and pass the ZIP to the app's existing song importer. `catalogue.json` remains available as a flat list of arrangements for existing readers.
+
+Each song page also embeds its own arrangement record in the `application/json` element with ID `song-data`. Its paths are relative to the site root, like the paths in the catalogue.
 
 ## Credits
 
-Each song page, ChordPro download and ChordMusic ZIP includes the available authorship and edition credits. The four anthology arrangements credit David Berger and Chuck Israels, *The Public Domain Song Anthology*, University of Virginia (2020). The [UVA Dataverse dataset](https://doi.org/10.18130/V3/C4RD06) provides the MusicXML under CC0. The original archive remains with the university. The other charts come from the ChordMusic public-domain starter library and link to a historical source or related reference.
+Each song page, ChordPro download and ChordMusic ZIP includes the available authorship and edition credits. The anthology arrangements credit David Berger and Chuck Israels, *The Public Domain Song Anthology*, University of Virginia (2020). The [UVA Dataverse dataset](https://doi.org/10.18130/V3/C4RD06) provides the MusicXML under CC0. The original archive remains with the university. The other charts come from the ChordMusic public-domain starter library and link to a historical source or related reference.
 
 The website and the ChordMusic app are separate projects. See the [ChordMusic source repo](https://github.com/markbeachill/chordmusic) for the converter and its licence.
+
+## Import a batch of candidates
+
+Run the importer from the songbook folder. It uses Python 3.10 or newer and, for conversion, Node.js plus the ChordMusic checkout that contains the MusicXML importer. Install the app checkout's npm dependencies first if they are missing.
+
+In PowerShell:
+
+```powershell
+$env:CHORDMUSIC_SOURCE = 'C:\path\to\chordmusic'
+python .\import_songs.py --uva-dir 'C:\path\to\doi-10.18130-v3-c4rd06'
+```
+
+Repeat the command to process the next 50 scores. The default batch order is by source filename. Scores already used by the catalogue are skipped. The report and drafts go under `.song-import/`, which Git ignores. Open `translation-issues.json` there. It keeps separate `warnings` and `failures` lists, source files and links, and the latest batch counts. Scores without printed lyrics are listed as exclusions. Use `--limit 5` for a smaller batch or `--retry` to include entries marked `error` or `review`. `progress.json` tracks source IDs and the reason an item needs review, so reopening the catalogue or changing its order does not duplicate an import.
+
+To record public catalogue references:
+
+```powershell
+python .\import_songs.py --source chordhop --source plink
+```
+
+This saves up to 50 new links per source and leaves the sites' arrangements on the original sites. The ChordHop discovery starts with folk songs and follows its category links as needed. If ChordHop returns HTTP 403 or can’t be reached, the importer uses a saved list of 40 public links from its Folk Song and Folk Ballad pages. It keeps the same progress record. After those links run out, save another ChordHop category page as HTML from your browser and run `python .\import_songs.py --source chordhop --index-html path-to-saved-index.html`. Use `--index-html` with one source at a time. If a source runs out, the next batch will be smaller or empty.
+
+To start from the beginning, run `python .\import_songs.py --restart`. It archives the old progress, report and drafts under `.song-import/archive/`. Run the usual import command next. Previously published charts are still skipped.
+
+When you have permission to redistribute a specific ChordHop or Plink arrangement, list it in an approved manifest. The manifest is a JSON array with a source, stable ID, title, chart page, credit, licence, link documenting the permission, and either a local file or an original download URL. It can include both file and download URL to preserve the latter while using the former.
+
+```json
+[
+  {
+    "source": "plink",
+    "id": "example-arrangement",
+    "title": "Example Song",
+    "url": "https://example.org/songs/example",
+    "credit": "Example arranger, Example Song",
+    "licence": "permission",
+    "rights_url": "https://example.org/redistribution-permission",
+    "file": "example.chordpro"
+  }
+]
+```
+
+```powershell
+python .\import_songs.py --source plink --approved .\approved.json
+```
+
+Use `cc0`, `public-domain` or `permission` only where the source evidence supports it. The importer accepts ChordPro and MusicXML files. It also handles plain `.plink` files with one chord per bar and explicit lyric anchors. Use a ChordPro export or manual conversion for other Plink notation.
+
+Use `--retry-failures --limit 100` to rerun only prior failures and review entries without advancing to a new batch. After a chord converter update, use `--retry-chords --limit 100` with the same UVA folder to revisit scores held specifically for chord symbols. Unsupported shapes include the bar number and MusicXML chord form in `progress.json`.
+
+A `draft` has a `chart.chordpro` with source comments, a native `chart.txt`, notes and metadata. A `review` entry needs manual work, such as resolving ambiguous playback jumps or simultaneous chord symbols. The script repairs redundant or missing final-ending brackets and records its assumptions as warnings. Review timing, lyrics, credits and sharing rights before moving a draft into the public `songs/` folder. Keep separate source-labelled arrangements in separate folders. For a draft that qualifies for the public-domain catalogue, set `settings.song.licence` to `public-domain` in its `song.json`. The site rebuilds both public downloads from the approved native chart. Before publishing a chart with fractional chords, update the GitHub Actions pin to a ChordMusic commit that supports those durations. Use an exact original download link in the credits when one is available. The importer does not publish or push files.
+
+Run `python -m unittest test_import_songs.py` to check discovery, resuming and draft creation.
+
+## Add converted UVA drafts to the catalogue
+
+```powershell
+python consume_uva.py
+python consume_uva.py --apply
+```
+
+The first command reports how many arrangements would be added. The second adds the successful UVA drafts from the translation log, keeps conversion warnings and UVA credits, and links each arrangement to its source score search. Previously added scores are skipped, so running it again preserves edits. Failures and scores without sung words stay in the import log.
+
+GitHub Actions applies `chordmusic-converter.patch` to the pinned ChordMusic converter before building. It carries the timing changes needed for the anthology charts until they are available in the pinned upstream revision.

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/4}
+[Am:8]Sometimes I feel like a motherless child,
+[Dm:4]Sometimes I feel like a [Am:4]motherless child,
+[C7:4]Sometimes I feel like a [D7:4]motherless child, A
+[F7:2]long [Am/E:2]ways from [Dm:2]home, [Am:2]A
+[D7:2]long [Am/E:1]ways [E7:1]from [Am:2]home, [Am/G:2]A
+[F#m7b5:2]long [Fmaj7:1]ways [Am/E:1]from [Dm6:2]home, [C6:2]A
+[B7b9:2]long [Esus4:1]ways [E7:1]from [Am:1]home. [Dm7:1][Am:2]
+--END MUSIC--

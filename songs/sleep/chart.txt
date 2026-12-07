@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[C:3]Sleep, [C#dim:3]Sleep, [G7:6]Sleep, How we
+[G7:3]love [Gaug:3]to [C:6]sleep. At the
+[C:3]close [Eb7b5:3]of [G/D:6]day, When the
+[D7:6]joys of the [G7:6]day fade away, and the
+[C:3]mem[C#dim:3]'ries [G7:6]sweet Of the
+[G7:3]day [Gaug:3]re[C:6]peat, In our
+[C:3]dreams [C#dim:3]they [Dm:4]creep, [Fm:2]While we
+[C/G:3]sleep, [G7:3]sleep, [C:6]sleep.
+--END MUSIC--

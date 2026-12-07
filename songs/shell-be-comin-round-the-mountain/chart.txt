@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 2/4}
+[N.C.:1]She'll be {2/4}[G:8]comin' 'round the mountain when she comes. She'll be
+[G:4]comin' 'round the mountain when she [D7:4]comes. She'll be
+[G:2]comin' 'round the [G7:2]mountain, she'll be [C:2]comin' 'round the [C#dim:2]mountain, she'll be
+[G/D:2]comin' 'round the [Am7:1]mountain [D7:1]when she [G:3]comes.
+--END MUSIC--

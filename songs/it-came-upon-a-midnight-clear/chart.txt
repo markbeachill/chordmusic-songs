@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 6/8}
+[N.C.:1]It {6/8}[Bb:3]came up[Eb:3]on the [Bb:6]midnight clear, That [Eb:3]glorious [C7:3]song of [F7:6]old, From
+[Bb:3]angels [Eb:3]bending [Bb:6]near the earth to [Eb:3]touch their [F7:3]harps of [Bb:6]gold. "Peace
+[D7:6]on the earth, good [Gm:2]will [D7:1]to [Gm:2]men [Gm7:1]From [C7:6]heaven's all gracious [F7:6]King." The
+[Bb:3]world in [Eb:3]solemn [Bb:6]stillness lay, To [Eb:3]hear the [F7:3]angels [Bb:5]sing.
+--END MUSIC--

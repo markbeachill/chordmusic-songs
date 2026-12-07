@@ -1,0 +1,7 @@
+--START MUSIC--
+{time: 4/4}
+[D:8]Shall we gather at the river, [A7:8]where bright angel feet have trod,
+[D:8]With its crystal tide forever flowing [A7:4]by the throne of [D:4]God?
+[G:4]Yes, we'll gather at the [D:4]river, the [A7:4]beautiful, the beautiful [D:4]river;
+[G:4]Gather with the saints at the [D:4]river that [A7:4]flows by the throne of [D:4]God.
+--END MUSIC--

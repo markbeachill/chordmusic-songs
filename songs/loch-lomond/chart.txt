@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+[N.C.:1]By {4/4}[F:4]yon bonnie banks and by [Bb/F:3]yon bonnie braes, [C7:1]Where the [F:4]sun shines bright on Loch
+[Bb:2]Lo[F:2]mond, Where [Dm:2]me and my [Am:2]true love were [Gm:1]ever [A7#5:1]wont to [Bb:1]gae, [C7:1]On the
+[F:2]bonnie, bonnie [Bb:1]banks [F/C:1]o' Loch [C7:2]Lo[F:2]mond. Oh! [F:4]ye'll tak' the high road an'
+[Bb:2]I'll tak' the [C7:2]low road, An' [F:4]I'll be in Scotland a[Bb:2]fore [F:2]ye; But
+[Dm:2]me an' my [Am:2]true love, we'll [Gm:1]never [A7#5:1]meet a[Bb:1]gain, [C7:1]On the
+[F:2]bonnie, bonnie [Bb:1]banks [F/C:1]o' Loch [C7:2]Lo[F:1]mond.
+--END MUSIC--

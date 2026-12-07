@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 3/8}
+[D:3]Sul mare [A7:6]luccica l'astro d'ar[D:3]gento.
+[B7:3]Placidaè [Em:3]l'onda, [A7:3]prosperoil [Ddim:1]ven[D:2]to
+[D:3]Sul mare [A7:6]luccica l'astro d'ar[D:3]gento.
+[B7:3]Placidaè [Em:3]l'onda, [A7:3]prosperoil [Ddim:1]ven[D:2]to
+[D:3]Veniteall'[A9:6]agile barchetta [D:3]mi a;
+[D:3]Santa Lu[A7:6]cia! Santa Lu[D:3]cia.
+[D:3]Veniteall'[A9:6]agile barchetta [D:3]mi a;
+[D:3]Santa Lu[A7:6]cia!
+Santa Lu[D:3]cia.
+--END MUSIC--

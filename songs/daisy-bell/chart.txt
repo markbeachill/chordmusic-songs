@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 3/4}
+[G:12]Daisy, Daisy,
+[C:6]Give me your answer, [G:6]do!
+[D7:12]I'm half crazy,
+[A7:6]All for the love of [D:6]you! It
+[D7:6]won't be a stylish [G:6]marriage, I
+[Em:3]can't af[C:3]ford a [G:3]carriage, [D7:3]But
+[G:3]you'll look [D7:3]sweet [G:3]on the [D7:3]seat Of a
+[G:3]bicycle [D7:3]built for [G:6]two!
+--END MUSIC--

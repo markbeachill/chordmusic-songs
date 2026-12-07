@@ -1,0 +1,29 @@
+{
+  "title": "Flying Trapeze, The",
+  "by": "Lyle/Leybourne",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: FLYING TRAPEZE, The.xml.",
+  "arrangement": "Automatically converted from UVA MusicXML.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=FLYING+TRAPEZE%2C+The"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "FLYING TRAPEZE, The.xml",
+  "settings": {
+    "song": {
+      "writer": "Lyle/Leybourne",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "UVA Anthology",
+  "sourceLicence": "CC0-1.0",
+  "conversionNotes": [
+    "No usable opening tempo. Playback uses your default."
+  ]
+}
