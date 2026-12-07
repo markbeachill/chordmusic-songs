@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{swing D-DU-UDU}
+
+[Eb:6]Somebody stole [Gbdim:2]my [Bb7x2]gal.
+[Bb7x2]Somebody stole my [Eb]pal. [G7:2][Eb7:2]
+[C7x2]Somebody came and [F7x2]took her away.
+[F7x2]She didn't even [Bb7]say she was [Fm:2]leav[Bb7:2]in'.
+[Eb:6]The kisses I [Gbdim:2]loved [Bb7x2]so,
+[Bb7x2]He's getting now, I [Eb:6]know, [Bb7:2]And,
+[Ebx2]gee! I know that [Eb7x2]she would come to
+[Abx2]me, If she could [Abmx2]see her
+[Eb:2]bro[Gbdim:2]ken [Fm:2]heart[Eb:2]ed, [F7x2]lonesome pal;
+[Fm]Somebody [Bb7]stole my [Eb:2]gal. [Ab:2][Eb]
+--END MUSIC--

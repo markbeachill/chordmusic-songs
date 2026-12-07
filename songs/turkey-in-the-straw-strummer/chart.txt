@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 116}
+{D-DU-UDU}
+
+[N.C.:1]As {4/4}[Gx3]I was a-goin' on down the road, with a tired team and a [G:2]heavy [D7:2]load, I
+[Gx4]cracked my whip, and the leader sprung, I said: "Day, day." to the wagon tongue.
+
+[[Chorus]]
+[Gx2]Turkey in the straw, Turkey in the hay, [C:6]Turkey in the straw, Turkey in the [D7:2]hay, Roll 'em
+[G:2]up and [D:2]twist 'em up a [G:2]high tucka[D7:2]haw, And [Gx2]twist 'em up a tune called Turkey In The Straw.
+--END MUSIC--

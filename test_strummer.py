@@ -57,6 +57,17 @@ hear the wind [G:9]blow.
 """
         self.assertEqual(strummer.simplify(chart)[1][0], "[N.C.:4]On top of old [Fx4]Smoky, All covered with")
 
+    def test_a_chord_longer_than_a_bar_is_written_as_bars_then_beats(self):
+        chart = """--START MUSIC--
+{time: 4/4}
+[G:12]I was going down the [G:2]heavy [D7:2]load,
+[G:16]cracked my whip.
+--END MUSIC--
+"""
+        line = strummer.simplify(chart)[1][0]
+        self.assertNotRegex(line, r":1[3-9]\]")
+        self.assertTrue(line.startswith("[Gx3][G:2]"), line)
+
     def test_a_reviewed_draft_is_kept(self):
         with TemporaryDirectory() as temp:
             songs = Path(temp)

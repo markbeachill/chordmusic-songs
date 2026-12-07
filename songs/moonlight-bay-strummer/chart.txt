@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 96}
+{D-DU-UDU}
+
+[N.C.:3]We were sailing a{4/4}[Bb:6]long on [Eb:2]Moonlight [Bbx2]Bay. We could hear the voices
+[F7x2]ringing, they seemed to [Bbx2]say: "You have stolen my
+[Bb:6]heart, now [Eb:2]don't go [Bb:6]'way!" [Eb:2]As we
+[F7x2]sang love's old sweet song on Moonlight [Bb:5]Bay.
+--END MUSIC--
