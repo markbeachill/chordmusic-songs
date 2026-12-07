@@ -27,5 +27,6 @@
   "arranger": "David Berger and Chuck Israels",
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
-  "songId": "go-tell-aunt-rhody"
+  "songId": "go-tell-aunt-rhody",
+  "main": true
 }

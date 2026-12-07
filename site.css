@@ -14,6 +14,7 @@ h1 { font-size: 2rem; }
 h2 { font-size: 1.25rem; }
 section { margin-top: 2.25rem; }
 .lead, .muted { color: var(--muted); }
+.note { border-left: 4px solid var(--blue); padding: .5rem .8rem; background: var(--panel); }
 label { display: block; font-weight: 600; margin-bottom: .4rem; }
 input, select { font: inherit; color: inherit; padding: .5rem .65rem; border: 1px solid var(--line); border-radius: .25rem; background: var(--panel); }
 input { width: min(100%, 30rem); }

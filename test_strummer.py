@@ -52,7 +52,7 @@ class StrummerTests(unittest.TestCase):
                 row = strummer.draft("america")
                 made = json.loads((songs / "america-strummer" / "song.json").read_text(encoding="utf-8"))
                 chart = (songs / "america-strummer" / "chart.txt").read_text(encoding="utf-8")
-                self.assertEqual((made["songId"], made["arrangementLabel"]), ("america", "Strummer"))
+                self.assertEqual((made["songId"], made["arrangementLabel"], made["main"]), ("america", "Strummer", True))
                 self.assertNotIn("conversionNotes", made)
                 self.assertIn("{tempo: 100}", chart)
                 self.assertIn("{D-DUDU}", chart)

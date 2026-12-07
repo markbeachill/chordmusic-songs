@@ -68,6 +68,7 @@ function readSong(songRoot, id) {
     if (meta.arrangementLabel !== undefined && (typeof meta.arrangementLabel !== 'string' || !meta.arrangementLabel.trim())) {
       throw new Error(id + ': arrangementLabel must be text.');
     }
+    if (meta.main !== undefined && typeof meta.main !== 'boolean') throw new Error(id + ': main must be true or false.');
     for (const key of ['title', 'by', 'credit', 'arrangement']) {
       if (typeof meta[key] !== 'string' || !meta[key].trim()) throw new Error(id + ': missing ' + key);
     }
@@ -104,9 +105,13 @@ function groupSongs(songRoot) {
     groups.get(song.songId).push(song);
   }
   return [...groups].map(([id, arrangements]) => {
-    arrangements.sort((a, b) => Number(b.id === id) - Number(a.id === id) || a.id.localeCompare(b.id, 'en'));
+    // The song's own folder anchors its ID; the arrangement marked "main" (such as a Strummer
+    // chart beside the UVA one) comes first: the catalogue and the song list link to it
+    if (!arrangements.some((song) => song.id === id)) throw new Error(id + ': add an arrangement with the song ID.');
+    if (arrangements.filter((song) => song.main).length > 1) throw new Error(id + ': only one arrangement can be main.');
+    arrangements.sort((a, b) => Number(Boolean(b.main)) - Number(Boolean(a.main))
+      || Number(b.id === id) - Number(a.id === id) || a.id.localeCompare(b.id, 'en'));
     const first = arrangements[0];
-    if (first.id !== id) throw new Error(id + ': add an arrangement with the song ID to serve as the main page.');
     const alternateTitles = [...new Set(arrangements.flatMap((song) => [song.title, ...(song.alternateTitles || [])]))]
       .filter((title) => title !== first.title);
     return { id, title: first.title, by: first.by, alternateTitles, arrangements };
@@ -212,7 +217,11 @@ function publishSong(song, group, app, output) {
   const versions = group.arrangements.length > 1 ? '<nav aria-label="Arrangements"><h2>Arrangements</h2><ul>'
     + group.arrangements.map((other) => '<li><a href="../' + other.id + '/index.html"'
     + (other.id === song.id ? ' aria-current="page"' : '') + '>'
-    + esc(other.arrangementLabel || other.arrangement) + '</a></li>').join('') + '</ul></nav>' : '';
+    + esc(other.arrangementLabel || other.arrangement) + (other === group.arrangements[0] ? ' (main)' : '') + '</a></li>').join('') + '</ul></nav>' : '';
+  const lead = group.arrangements[0];
+  const toMain = lead !== song ? '<p class="note">For playing along, start with the <a href="../' + lead.id + '/index.html">'
+    + esc(lead.arrangementLabel || lead.arrangement) + ' arrangement</a>. This page is the '
+    + esc(song.arrangementLabel || song.arrangement) + ' arrangement.</p>' : '';
   const record = { ...entry, songTitle: group.title, alternateTitles: group.alternateTitles, extraVerses: song.extraVerses };
   const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>';
   const conversion = song.conversionNotes?.length ? '<section><h2>Notes on this conversion</h2><ul>'
@@ -225,7 +234,7 @@ function publishSong(song, group, app, output) {
   const verseNote = song.extraVerses ? '<p class="muted">Verses ' + song.extraVerses.verses.map(({ number }) => number).join(', ')
     + ' are from the <a href="' + esc(song.extraVerses.book) + '">printed anthology</a>. Sing them to the same tune.</p>' : '';
   const copyText = '<script type="text/plain" id="sheet-text">' + sheetText.replace(/<\//g, '<\\/') + '</script>';
-  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>'
+  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + versions + '<p class="actions">'
     + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
     + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><div class="sheet-head"><h2>Chord sheet</h2>'

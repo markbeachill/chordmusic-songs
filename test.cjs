@@ -138,3 +138,32 @@ test('a chart ChordMusic warns about stops the build', (t) => {
   fs.writeFileSync(chart, fs.readFileSync(chart, 'utf8').replace('--END MUSIC--', '[G:0]oops\n--END MUSIC--'));
   assert.throws(() => build(path.join(temp, 'site'), root), /amazing-grace: ChordMusic reports .*\[G:0\]/);
 });
+
+test('an arrangement marked main is the one the song list and catalogue open', (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-main-'));
+  t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
+  const root = path.join(temp, 'songs');
+  const out = path.join(temp, 'site');
+  const id = 'amazing-grace';
+  const easy = 'amazing-grace-strummer';
+  for (const arrangement of [id, easy]) {
+    fs.cpSync(path.join(__dirname, 'songs', id), path.join(root, arrangement), { recursive: true });
+  }
+  const file = path.join(root, easy, 'song.json');
+  const meta = JSON.parse(fs.readFileSync(file));
+  Object.assign(meta, { songId: id, arrangementLabel: 'Strummer', main: true });
+  fs.writeFileSync(file, JSON.stringify(meta));
+  build(out, root);
+  const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue-v2.json')));
+  assert.equal(catalogue.songs[0].id, id);
+  assert.equal(catalogue.songs[0].page, 'songs/' + easy + '/index.html');
+  assert.deepEqual(catalogue.songs[0].arrangements.map((entry) => entry.id), [easy, id]);
+  assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /href="songs\/amazing-grace-strummer\/index\.html"/);
+  const original = fs.readFileSync(path.join(out, 'songs', id, 'index.html'), 'utf8');
+  assert.match(original, /start with the <a href="\.\.\/amazing-grace-strummer\/index\.html">Strummer arrangement<\/a>/);
+  assert.match(original, /Strummer \(main\)/);
+  assert.doesNotMatch(fs.readFileSync(path.join(out, 'songs', easy, 'index.html'), 'utf8'), /start with the/);
+  meta.main = 'yes';
+  fs.writeFileSync(file, JSON.stringify(meta));
+  assert.throws(() => build(path.join(temp, 'again'), root), /main must be true or false/);
+});
