@@ -18,9 +18,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: markbeachill/chordmusic
-          # ChordMusic 5.17.0 (markbeachill/chordmusic PR #1): reads half-beat chords and 9/8, 12/8.
-          # Move this to the merge commit (or a release tag) once that PR is merged.
-          ref: 108f26c0965073d5ff73cde8828ce78283fb52e7
+          # ChordMusic 5.17.0 (main after PR #1): reads half-beat chords and 9/8, 12/8
+          ref: 719e22f46cda00649459e5270bbace8355d01a8d
           path: chordmusic-app
           persist-credentials: false
       - uses: actions/setup-node@v4
