@@ -28,5 +28,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "goodnight-ladies",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

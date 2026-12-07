@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 144}
+{tempo: 120}
 {D-DUDU}
 
 [Ax4]Casey would waltz with a strawberry blond, And the

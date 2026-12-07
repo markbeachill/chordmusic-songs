@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 116}
 {D-DUDU}
 
 [N.C.]Come a[Gx2]way with me Lu[E7x2]cille In my

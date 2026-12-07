@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "hail-hail-the-gangs-all-here",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

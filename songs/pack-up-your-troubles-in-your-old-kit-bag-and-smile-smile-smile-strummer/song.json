@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "pack-up-your-troubles-in-your-old-kit-bag-and-smile-smile-smile",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

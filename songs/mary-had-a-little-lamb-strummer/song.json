@@ -28,5 +28,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "mary-had-a-little-lamb",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }
