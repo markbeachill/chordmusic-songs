@@ -3,8 +3,51 @@
 {tempo: 112}
 {D-DU}
 
+[[Verse 1]]
 [N.C.:0.5]My {2/4}[C]wife and I lived [F]all alone, in a [G7]little log hut we [C]called our own;
 [C]She loved gin, and [F]I loved rum, I [G7]tell you what, we'd [C]lots of fun.
+
+[[Chorus]]
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C:1.5]I love thee.
+
+[[Verse 2]]
+[C:0.5]'Tis [C]you who makes my [F]friends, my foes, 'Tis [G7]you who makes me [C]wear old clothes;
+[C]Here you are so [F]near my nose, So [G7]tip her up and [C]down she goes.
+
+[[Chorus]]
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C:1.5]I love thee.
+
+[[Verse 3]]
+[C:0.5]When [C]I go toiling [F]to my farm, I [G7]take little brown jug [C]under my arm;
+[C]I place it under a [F]shady tree, [G7]Little brown jug, 'tis [C]you and me.
+
+[[Chorus]]
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C:1.5]I love thee.
+
+[[Verse 4]]
+[C:0.5]If [C]all the folks in [F]Adam's race Were [G7]gathered together in [C]one place,
+[C]Then I'd prepare to [F]shed a tear Be[G7]fore I'd part from [C]you, my dear.
+
+[[Chorus]]
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C:1.5]I love thee.
+
+[[Verse 5]]
+[C:0.5]If [C]I'd a cow that [F]gave such milk, I'd [G7]clothe her in the [C]finest silk;
+[C]I'd feed her on the [F]choicest hay, And [G7]milk her forty [C]times a day.
+
+[[Chorus]]
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
+[C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C:1.5]I love thee.
+
+[[Verse 6]]
+[C:0.5]The [C]rose is red, my [F]nose is, too, The [G7]violet's blue, and [C]so are you;
+[C]And yet I guess be[F]fore I stop, We'd [G7]better take an[C]other drop.
+
+[[Chorus]]
 [C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee;
 [C]Ha, ha, ha, [F]you and me, [G7]little brown jug, don't [C]I love thee.
 --END MUSIC--
