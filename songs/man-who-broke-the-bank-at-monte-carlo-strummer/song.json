@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "man-who-broke-the-bank-at-monte-carlo",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

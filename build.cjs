@@ -69,6 +69,7 @@ function readSong(songRoot, id) {
       throw new Error(id + ': arrangementLabel must be text.');
     }
     if (meta.main !== undefined && typeof meta.main !== 'boolean') throw new Error(id + ': main must be true or false.');
+    if (meta.tempoSuggested !== undefined && typeof meta.tempoSuggested !== 'boolean') throw new Error(id + ': tempoSuggested must be true or false.');
     for (const key of ['title', 'by', 'credit', 'arrangement']) {
       if (typeof meta[key] !== 'string' || !meta[key].trim()) throw new Error(id + ': missing ' + key);
     }
@@ -244,8 +245,14 @@ function publishSong(song, group, app, output) {
     + '<div class="sheet-head"><p class="muted">The same song as a ChordPro file, for other chord apps.</p>'
     + '<button type="button" class="copy" data-copy="chordpro-text">Copy ChordPro</button><a href="' + song.id + '.chordpro" download>Download ChordPro</a>'
     + '<span class="copied" role="status"></span></div><pre class="sheet">' + esc(chordProFile) + '</pre></details></section>' + chordProText;
+  // Beats a bar, tempo and strum from the chart; a Strummer chart's tempo is a suggestion until someone has played it
+  const strumLine = /^\{((?:swing |shuffle )?[DU-]+)\}\s*$/m.exec(song.text);
+  const beatsBar = entry.time ? Number(String(entry.time).split('/')[0]) : null;
+  const timing = entry.time ? '<p class="muted">Time ' + esc(entry.time) + (beatsBar ? ' (' + (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') + ')' : '')
+    + (entry.tempo ? ' · Tempo ' + esc(entry.tempo) + ' bpm' + (song.tempoSuggested ? ' (suggested; adjust to taste)' : '') : '')
+    + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + '</p>' : '';
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
-    + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + versions + '<p class="actions">'
+    + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
     + '<a href="' + CHORDMUSIC_APP + '">Open ChordMusic</a>'
     + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
     + '<p class="muted">In ChordMusic choose Import songs and open the ZIP. ChordMusic plays this song with the beats, strum and tempo in the chart.</p>'

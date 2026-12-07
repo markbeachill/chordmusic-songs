@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "give-my-regards-to-broadway",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

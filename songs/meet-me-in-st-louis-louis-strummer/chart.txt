@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 116}
 {D-DUDU}
 
 [Cx4]Meet me in St. Louis, Louis,

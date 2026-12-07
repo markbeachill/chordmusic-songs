@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 108}
 {D-DUDU}
 
 [A]After the [D]ball is [Ax2]over,
