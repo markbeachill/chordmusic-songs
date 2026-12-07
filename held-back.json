@@ -1,0 +1,608 @@
+{
+  "version": 1,
+  "note": "Songs held back because they are still in copyright in the UK (where the songbook is made) or the US (where it is hosted). See docs/copyright-and-distribution.md. The importers skip these source files.",
+  "songs": [
+    {
+      "id": "after-youve-gone",
+      "title": "After You’Ve Gone",
+      "by": "Creamer/Layton",
+      "sourceFile": "AFTER YOU_VE GONE.xml",
+      "reason": "Still in UK copyright: Turner Layton (1978)"
+    },
+    {
+      "id": "aggravatin-papa-dont-you-try-to-two-time-me",
+      "title": "Aggravatin’ Papa (Don’T You Try To Two-Time Me)",
+      "by": "Robinson/Turk",
+      "sourceFile": "AGGRAVATIN_ PAPA (DON_T YOU TRY TO TWO-TIME ME).xml",
+      "reason": "Still in UK copyright: J. Russel Robinson (1963)"
+    },
+    {
+      "id": "alexanders-ragtime-band",
+      "title": "Alexander’S Ragtime Band",
+      "by": "Irving Berlin",
+      "sourceFile": "ALEXANDER_S RAGTIME BAND.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "alice-blue-gown",
+      "title": "Alice Blue Gown",
+      "by": "McCarthy & Tierney",
+      "sourceFile": "ALICE BLUE GOWN.xml",
+      "reason": "Still in UK copyright: Harry Tierney (1965)"
+    },
+    {
+      "id": "all-by-myself",
+      "title": "All By Myself",
+      "by": "Irving Berlin",
+      "sourceFile": "ALL BY MYSELF.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "apple-blossom-time",
+      "title": "Apple Blossom Time",
+      "by": "Von Tilzer/Fleeson",
+      "sourceFile": "APPLE BLOSSOM TIME.xml",
+      "reason": "Still in UK copyright: Albert Von Tilzer (1956): free 1 Jan 2027"
+    },
+    {
+      "id": "aunt-hagars-blues",
+      "title": "Aunt Hagar’S Blues",
+      "by": "W. C. Handy",
+      "sourceFile": "AUNT HAGAR_S BLUES.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "baby-wont-you-please-come-home",
+      "title": "Baby, Won’T You Please Come Home",
+      "by": "Williams/Warfield",
+      "sourceFile": "BABY, WON_T YOU PLEASE COME HOME.xml",
+      "reason": "Still in UK copyright: Clarence Williams (1965)"
+    },
+    {
+      "id": "beale-street-blues",
+      "title": "Beale Street Blues",
+      "by": "W. C. Handy",
+      "sourceFile": "BEALE STREET BLUES.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "by-the-beautiful-sea",
+      "title": "By The Beautiful Sea",
+      "by": "Carroll/Atteridge",
+      "sourceFile": "BY THE BEAUTIFUL SEA.xml",
+      "reason": "Still in UK copyright: Harry Carroll (1962)"
+    },
+    {
+      "id": "careless-love",
+      "title": "Careless Love",
+      "by": "Traditional/W.C. Handy",
+      "sourceFile": "CARELESS LOVE.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "dallas-blues",
+      "title": "Dallas Blues",
+      "by": "Wand/Garrett",
+      "sourceFile": "DALLAS BLUES.xml",
+      "reason": "Still in UK copyright: Hart Wand (1960)"
+    },
+    {
+      "id": "dear-old-southland",
+      "title": "Dear Old Southland",
+      "by": "Layton/Creamer",
+      "sourceFile": "DEAR OLD SOUTHLAND.xml",
+      "reason": "Still in UK copyright: Turner Layton (1978)"
+    },
+    {
+      "id": "down-among-the-sheltering-palms",
+      "title": "Down Among The Sheltering Palms",
+      "by": "Olman/Brockman & Wood",
+      "sourceFile": "DOWN AMONG THE SHELTERING PALMS.xml",
+      "reason": "Still in UK copyright: Abe Olman (1984)"
+    },
+    {
+      "id": "for-me-and-my-gal",
+      "title": "For Me And My Gal",
+      "by": "Meyer/Leslie & Goetz",
+      "sourceFile": "FOR ME AND MY GAL.xml",
+      "reason": "Still in UK copyright: George W. Meyer (1959), Edgar Leslie (1976)"
+    },
+    {
+      "id": "frankie-and-johnny",
+      "title": "Frankie And Johnny",
+      "by": "Leighton & Leighton/Shields",
+      "sourceFile": "FRANKIE AND JOHNNY.xml",
+      "reason": "Still in UK copyright: Bert Leighton (1964)"
+    },
+    {
+      "id": "gee-but-its-great-to-meet-a-friend-from-your-home-town",
+      "title": "Gee, But It’S Great To Meet A Friend From Your Home Town",
+      "by": "McGavisk/Tracey",
+      "sourceFile": "GEE, BUT IT_S GREAT TO MEET A FRIEND FROM YOUR HOME TOWN.xml",
+      "reason": "Still in UK copyright: William Tracey (1957)"
+    },
+    {
+      "id": "hello-my-baby",
+      "title": "Hello! My Baby",
+      "by": "Howard & Emerson",
+      "sourceFile": "HELLO! MY BABY.xml",
+      "reason": "Still in UK copyright: Joseph E. Howard (1961)"
+    },
+    {
+      "id": "hindustan",
+      "title": "Hindustan",
+      "by": "Weeks/Wallace",
+      "sourceFile": "HINDUSTAN.xml",
+      "reason": "Still in UK copyright: Oliver Wallace (1963), Harold Weeks (1967)"
+    },
+    {
+      "id": "how-ya-gonna-keep-em-down-on-the-farm-after-theyve-seen-paree",
+      "title": "How ’Ya Gonna Keep ’Em Down On The Farm (After They’Ve Seen Paree)",
+      "by": "Donaldson/Lewis & Young",
+      "sourceFile": "HOW _YA GONNA KEEP _EM DOWN ON THE FARM (After They_ve Seen Paree).xml",
+      "reason": "Still in UK copyright: Sam M. Lewis (1959)"
+    },
+    {
+      "id": "i-aint-gonna-give-nobody-none-of-my-jelly-roll",
+      "title": "I Ain’T Gonna Give Nobody None Of My Jelly Roll",
+      "by": "Williams & Williams",
+      "sourceFile": "I AIN_T GONNA GIVE NOBODY NONE OF MY JELLY ROLL.xml",
+      "reason": "Still in UK copyright: Clarence Williams (1965), Spencer Williams (1965)"
+    },
+    {
+      "id": "i-aint-got-nobody-and-nobody-cares-for-me",
+      "title": "I Ain’T Got Nobody (And Nobody Cares For Me)",
+      "by": "Williams/Graham",
+      "sourceFile": "I AIN_T GOT NOBODY (And Nobody Cares For Me).xml",
+      "reason": "Still in UK copyright: Spencer Williams (1965)"
+    },
+    {
+      "id": "i-cried-for-you",
+      "title": "I Cried For You",
+      "by": "Arnheim/Lyman/Freed",
+      "sourceFile": "I CRIED FOR YOU.xml",
+      "reason": "Still in UK copyright: Abe Lyman (1957), Arthur Freed (1973)"
+    },
+    {
+      "id": "i-hear-a-rhapsody",
+      "title": "I Hear A Rhapsody",
+      "by": "George Fragos, Jack Baker & Dick Gasparre",
+      "sourceFile": "I HEAR A RHAPSODY.xml",
+      "reason": "Published 1940; likely still in US copyright"
+    },
+    {
+      "id": "i-love-a-piano",
+      "title": "I Love A Piano",
+      "by": "Irving Berlin",
+      "sourceFile": "I LOVE A PIANO.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "i-love-you",
+      "title": "I Love You",
+      "by": "Archer/Thompson",
+      "sourceFile": "I LOVE YOU.xml",
+      "reason": "Still in UK copyright: Harry Archer (1960), Harlan Thompson (1966)"
+    },
+    {
+      "id": "i-used-to-love-you-but-its-all-over-now",
+      "title": "I Used To Love You (But It’S All Over Now)",
+      "by": "von Tilzer/Brown",
+      "sourceFile": "I USED TO LOVE YOU (But It_s All Over Now).xml",
+      "reason": "Still in UK copyright: Albert Von Tilzer (1956), Lew Brown (1958)"
+    },
+    {
+      "id": "i-want-a-girl-just-like-the-girl-that-married-dear-old-dad",
+      "title": "I Want A Girl Just Like The Girl That Married Dear Old Dad",
+      "by": "von Tilzer/Dillon",
+      "sourceFile": "I WANT A GIRL Just Like The Girl That Married Dear Old Dad.xml",
+      "reason": "Still in UK copyright: William Dillon (1966)"
+    },
+    {
+      "id": "i-was-so-young-you-were-so-beautiful",
+      "title": "I Was So Young (You Were So Beautiful)",
+      "by": "Gershwin/Caesar & Bryan",
+      "sourceFile": "I WAS SO YOUNG (You Were So Beautiful).xml",
+      "reason": "Still in UK copyright: Irving Caesar (1996), Alfred Bryan (1958)"
+    },
+    {
+      "id": "im-always-chasing-rainbows",
+      "title": "I’M Always Chasing Rainbows",
+      "by": "Carroll/McCarthy",
+      "sourceFile": "I_M ALWAYS CHASING RAINBOWS.xml",
+      "reason": "Still in UK copyright: Harry Carroll (1962)"
+    },
+    {
+      "id": "im-forever-blowing-bubbles",
+      "title": "I’M Forever Blowing Bubbles",
+      "by": "Kellette/Kendis, Brockman & Vincent",
+      "sourceFile": "I_M FOREVER BLOWING BUBBLES.xml",
+      "reason": "Still in UK copyright: James Brockman (1967), Nat Vincent (1979)"
+    },
+    {
+      "id": "im-just-wild-about-harry",
+      "title": "I’M Just Wild About Harry",
+      "by": "Blake/Sissle",
+      "sourceFile": "I_M JUST WILD ABOUT HARRY.xml",
+      "reason": "Still in UK copyright: Eubie Blake (1983), Noble Sissle (1975)"
+    },
+    {
+      "id": "it-aint-gonna-rain-no-mo",
+      "title": "It Ain’T Gonna Rain No Mo’",
+      "by": "Wendell Hall",
+      "sourceFile": "IT AIN_T GONNA RAIN NO MO_.xml",
+      "reason": "Still in UK copyright: Wendell Hall (1969)"
+    },
+    {
+      "id": "jada",
+      "title": "Jada",
+      "by": "Bob Carleton",
+      "sourceFile": "JADA.xml",
+      "reason": "Still in UK copyright: Bob Carleton (1956): free 1 Jan 2027"
+    },
+    {
+      "id": "jazz-me-blues",
+      "title": "Jazz Me Blues",
+      "by": "Tom Delaney",
+      "sourceFile": "JAZZ ME BLUES.xml",
+      "reason": "Still in UK copyright: Tom Delaney (1963)"
+    },
+    {
+      "id": "last-night-on-the-back-porch-i-loved-her-best-of-all",
+      "title": "Last Night On The Back Porch (I Loved Her Best Of All)",
+      "by": "Schraubstader/Brown",
+      "sourceFile": "LAST NIGHT ON THE BACK PORCH (I Loved Her Best Of All).xml",
+      "reason": "Still in UK copyright: Lew Brown (1958)"
+    },
+    {
+      "id": "linger-awhile",
+      "title": "Linger Awhile",
+      "by": "Rose/Owens",
+      "sourceFile": "LINGER AWHILE.xml",
+      "reason": "Still in UK copyright: Harry Owens (1986)"
+    },
+    {
+      "id": "livery-stable-blues",
+      "title": "Livery Stable Blues",
+      "by": "Lopez & Nunez/Lee",
+      "sourceFile": "LIVERY STABLE BLUES.xml",
+      "reason": "Still in UK copyright: Ray Lopez (1979)"
+    },
+    {
+      "id": "love-nest",
+      "title": "Love Nest",
+      "by": "Hirsch/Harbach",
+      "sourceFile": "LOVE NEST.xml",
+      "reason": "Still in UK copyright: Otto Harbach (1963)"
+    },
+    {
+      "id": "love-will-find-a-way",
+      "title": "Love Will Find A Way",
+      "by": "Blake/Sissle",
+      "sourceFile": "LOVE WILL FIND A WAY.xml",
+      "reason": "Still in UK copyright: Eubie Blake (1983), Noble Sissle (1975)"
+    },
+    {
+      "id": "ma-hes-making-eyes-at-me",
+      "title": "Ma, He’S Making Eyes At Me",
+      "by": "Conrad/Clare",
+      "sourceFile": "MA, HE_S MAKING EYES AT ME.xml",
+      "reason": "Still in UK copyright: Sidney Clare (1972)"
+    },
+    {
+      "id": "mandy",
+      "title": "Mandy",
+      "by": "Irving Berlin",
+      "sourceFile": "MANDY.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "margie",
+      "title": "Margie",
+      "by": "Conrad, Robinson/Davis",
+      "sourceFile": "MARGIE.xml",
+      "reason": "Still in UK copyright: J. Russel Robinson (1963), Benny Davis (1979)"
+    },
+    {
+      "id": "my-honeys-lovin-arms",
+      "title": "My Honey’S Lovin’ Arms",
+      "by": "Meyer/Ruby",
+      "sourceFile": "MY HONEY_S LOVIN_ ARMS.xml",
+      "reason": "Still in UK copyright: Joseph Meyer (1987), Herman Ruby (1959)"
+    },
+    {
+      "id": "my-man",
+      "title": "My Man",
+      "by": "Yvain/Pollock",
+      "sourceFile": "MY MAN.xml",
+      "reason": "Still in UK copyright: Maurice Yvain (1965)"
+    },
+    {
+      "id": "my-melancholy-baby",
+      "title": "My Melancholy Baby",
+      "by": "Burnett/Norton",
+      "sourceFile": "MY MELANCHOLY BABY.xml",
+      "reason": "Still in UK copyright: Ernie Burnett (1959)"
+    },
+    {
+      "id": "o-sole-mio",
+      "title": "O Sole Mio!",
+      "by": "Capua & Mazzucchi/Capurro",
+      "sourceFile": "O SOLE MIO!.xml",
+      "reason": "Still in UK copyright: Alfredo Mazzucchi (1972), named co-composer by an Italian court in 2002"
+    },
+    {
+      "id": "oh-didnt-he-ramble",
+      "title": "Oh, Didn’T He Ramble",
+      "by": "W. C. Handy",
+      "sourceFile": "OH, DIDN_T HE RAMBLE.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "oh-how-i-hate-to-get-up-in-the-morning",
+      "title": "Oh! How I Hate To Get Up In The Morning",
+      "by": "Irving Berlin",
+      "sourceFile": "OH! HOW I HATE TO GET UP IN THE MORNING.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "on-the-alamo",
+      "title": "On The Alamo",
+      "by": "Jones/Kahn",
+      "sourceFile": "ON THE ALAMO.xml",
+      "reason": "Still in UK copyright: Isham Jones (1956): free 1 Jan 2027"
+    },
+    {
+      "id": "paper-doll",
+      "title": "Paper Doll",
+      "by": "Johnny Black",
+      "sourceFile": "PAPER DOLL.xml",
+      "reason": "US publication date unclear (1922 or 1942)"
+    },
+    {
+      "id": "peg-o-my-heart",
+      "title": "Peg O’ My Heart",
+      "by": "Fisher/Bryan",
+      "sourceFile": "PEG O_ MY HEART.xml",
+      "reason": "Still in UK copyright: Alfred Bryan (1958)"
+    },
+    {
+      "id": "play-a-simple-melody",
+      "title": "Play A Simple Melody",
+      "by": "Irving Berlin",
+      "sourceFile": "PLAY A SIMPLE MELODY.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "pretty-girl-is-like-a-melody-a",
+      "title": "Pretty Girl Is Like A Melody, A",
+      "by": "Irving Berlin",
+      "sourceFile": "PRETTY GIRL IS LIKE A MELODY, A.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "put-your-arms-around-me-honey",
+      "title": "Put Your Arms Around Me, Honey",
+      "by": "von Tilzer/McCree",
+      "sourceFile": "PUT YOUR ARMS AROUND ME, HONEY.xml",
+      "reason": "Still in UK copyright: Albert Von Tilzer (1956): free 1 Jan 2027"
+    },
+    {
+      "id": "rose-of-the-rio-grande",
+      "title": "Rose Of The Rio Grande",
+      "by": "Warren/Gorman",
+      "sourceFile": "ROSE OF THE RIO GRANDE.xml",
+      "reason": "Still in UK copyright: Harry Warren (1981), Edgar Leslie (1976)"
+    },
+    {
+      "id": "roses-of-picardy",
+      "title": "Roses Of Picardy",
+      "by": "Wood/Weatherly",
+      "sourceFile": "ROSES OF PICARDY.xml",
+      "reason": "Still in UK copyright: Haydn Wood (1959)"
+    },
+    {
+      "id": "runnin-wild",
+      "title": "Runnin’ Wild",
+      "by": "Gibbs/Grey & Wood",
+      "sourceFile": "RUNNIN_ WILD.xml",
+      "reason": "Still in UK copyright: A. Harrington Gibbs (1956)"
+    },
+    {
+      "id": "say-it-with-music",
+      "title": "Say It With Music",
+      "by": "Irving Berlin",
+      "sourceFile": "SAY IT WITH MUSIC.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "shim-me-sha-wabble",
+      "title": "Shim-Me-Sha-Wabble",
+      "by": "Spencer Williams",
+      "sourceFile": "SHIM-ME-SHA-WABBLE.xml",
+      "reason": "Spencer Williams (died 1965)"
+    },
+    {
+      "id": "shine-on-harvest-moon",
+      "title": "Shine On, Harvest Moon",
+      "by": "Bayes-Norworth/Norworth",
+      "sourceFile": "SHINE ON, HARVEST MOON.xml",
+      "reason": "Still in UK copyright: Jack Norworth (1959)"
+    },
+    {
+      "id": "singin-the-blues-til-my-daddy-comes-home",
+      "title": "Singin’ The Blues ’Til My Daddy Comes Home",
+      "by": "Robinson & Conrad/Lewis & Young",
+      "sourceFile": "SINGIN_ THE BLUES _TIL MY DADDY COMES HOME.xml",
+      "reason": "Still in UK copyright: J. Russel Robinson (1963), Sam Lewis (1959)"
+    },
+    {
+      "id": "some-of-these-days",
+      "title": "Some Of These Days",
+      "by": "Shelton Brooks",
+      "sourceFile": "SOME OF THESE DAYS.xml",
+      "reason": "Shelton Brooks (died 1975)"
+    },
+    {
+      "id": "someday-sweetheart",
+      "title": "Someday Sweetheart",
+      "by": "John & Reb Spikes",
+      "sourceFile": "SOMEDAY SWEETHEART.xml",
+      "reason": "Still in UK copyright: Benjamin \"Reb\" Spikes (1982)"
+    },
+    {
+      "id": "st-louis-blues",
+      "title": "St Louis Blues",
+      "by": "W. C. Handy",
+      "sourceFile": "ST LOUIS BLUES.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "stairway-to-paradise",
+      "title": "Stairway To Paradise",
+      "by": "Gershwin/Gershwin & DeSylva",
+      "sourceFile": "STAIRWAY TO PARADISE.xml",
+      "reason": "Still in UK copyright: Ira Gershwin (1983)"
+    },
+    {
+      "id": "sugar-blues",
+      "title": "Sugar Blues",
+      "by": "Williams/Fletcher",
+      "sourceFile": "SUGAR BLUES.xml",
+      "reason": "Still in UK copyright: Clarence Williams (1965)"
+    },
+    {
+      "id": "swingin-down-the-lane",
+      "title": "Swingin’ Down The Lane",
+      "by": "Jones/Kahn",
+      "sourceFile": "SWINGIN_ DOWN THE LANE.xml",
+      "reason": "Still in UK copyright: Isham Jones (1956): free 1 Jan 2027"
+    },
+    {
+      "id": "take-me-out-to-the-ballgame",
+      "title": "Take Me Out To The Ballgame",
+      "by": "von Tilzer/Norworth",
+      "sourceFile": "TAKE ME OUT TO THE BALLGAME.xml",
+      "reason": "Still in UK copyright: Jack Norworth (1959), Albert Von Tilzer (1956)"
+    },
+    {
+      "id": "that-old-gang-of-mine",
+      "title": "That Old Gang Of Mine",
+      "by": "Henderson/Dixon & Rose",
+      "sourceFile": "THAT OLD GANG OF MINE.xml",
+      "reason": "Still in UK copyright: Ray Henderson (1970), Billy Rose (1966)"
+    },
+    {
+      "id": "tiger-rag",
+      "title": "Tiger Rag",
+      "by": "Edwards, Larocca, Ragas, Sbarbaro/DaCosta",
+      "sourceFile": "TIGER RAG.xml",
+      "reason": "Still in UK copyright: Nick LaRocca (1961), Tony Sbarbaro (1969)"
+    },
+    {
+      "id": "tin-roof-blues",
+      "title": "Tin Roof Blues",
+      "by": "Mares, Rappolo, Pollack, Stitzel, Brunies/Melrose",
+      "sourceFile": "TIN ROOF BLUES.xml",
+      "reason": "Still in UK copyright: George Brunies (1974)"
+    },
+    {
+      "id": "tishomingo-blues",
+      "title": "Tishomingo Blues",
+      "by": "Spencer Williams",
+      "sourceFile": "TISHOMINGO BLUES.xml",
+      "reason": "Spencer Williams (died 1965)"
+    },
+    {
+      "id": "trees",
+      "title": "Trees",
+      "by": "Rasbach/Kilmer",
+      "sourceFile": "TREES.xml",
+      "reason": "Still in UK copyright: Oscar Rasbach (1975)"
+    },
+    {
+      "id": "wabash-blues",
+      "title": "Wabash Blues",
+      "by": "Meinken/Ringle",
+      "sourceFile": "WABASH BLUES.xml",
+      "reason": "Still in UK copyright: Dave Ringle (1965)"
+    },
+    {
+      "id": "way-down-yonder-in-new-orleans",
+      "title": "Way Down Yonder In New Orleans",
+      "by": "Layton/Creamer",
+      "sourceFile": "WAY DOWN YONDER IN NEW ORLEANS.xml",
+      "reason": "Still in UK copyright: Turner Layton (1978)"
+    },
+    {
+      "id": "when-i-lost-you",
+      "title": "When I Lost You",
+      "by": "Irving Berlin",
+      "sourceFile": "WHEN I LOST YOU.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "when-irish-eyes-are-smiling",
+      "title": "When Irish Eyes Are Smiling",
+      "by": "Olcott & Graff/Ball",
+      "sourceFile": "WHEN IRISH EYES ARE SMILING.xml",
+      "reason": "Still in UK copyright: George Graff Jr. (1973)"
+    },
+    {
+      "id": "when-my-baby-smiles-at-me",
+      "title": "When My Baby Smiles At Me",
+      "by": "Munro/Sterling & Lewis",
+      "sourceFile": "WHEN MY BABY SMILES AT ME.xml",
+      "reason": "Still in UK copyright: Ted Lewis (1971)"
+    },
+    {
+      "id": "whiffenpoof-song-the",
+      "title": "Whiffenpoof Song, The",
+      "by": "Galloway/Minnigerode & Pomeroy",
+      "sourceFile": "WHIFFENPOOF SONG, THE.xml",
+      "reason": "Still in UK copyright: Meade Minnigerode (1967)"
+    },
+    {
+      "id": "whispering",
+      "title": "Whispering",
+      "by": "Schonberger/Schonberger",
+      "sourceFile": "WHISPERING.xml",
+      "reason": "Still in UK copyright: John Schonberger (1983)"
+    },
+    {
+      "id": "whos-sorry-now",
+      "title": "Who’S Sorry Now",
+      "by": "Snyder/Kalmar & Ruby",
+      "sourceFile": "WHO_S SORRY NOW.xml",
+      "reason": "Still in UK copyright: Ted Snyder (1965), Harry Ruby (1974)"
+    },
+    {
+      "id": "world-is-waiting-for-the-sunrise",
+      "title": "World Is Waiting For The Sunrise",
+      "by": "Seitz/Lockhart",
+      "sourceFile": "WORLD IS WAITING FOR THE SUNRISE.xml",
+      "reason": "Still in UK copyright: Ernest Seitz (1978), Gene Lockhart (1957)"
+    },
+    {
+      "id": "yellow-dog-blues",
+      "title": "Yellow Dog Blues",
+      "by": "W. C. Handy",
+      "sourceFile": "YELLOW DOG BLUES.xml",
+      "reason": "W. C. Handy (died 1958)"
+    },
+    {
+      "id": "youd-be-surprised",
+      "title": "You’D Be Surprised",
+      "by": "Irving Berlin",
+      "sourceFile": "YOU_D BE SURPRISED.xml",
+      "reason": "Irving Berlin (died 1989)"
+    },
+    {
+      "id": "youve-got-to-see-mamma-evry-night-or-you-cant-see-mamma-at-all",
+      "title": "You’Ve Got To See Mamma Ev’Ry Night (Or You Can’T See Mamma At All)",
+      "by": "Conrad/Rose",
+      "sourceFile": "YOU_VE GOT TO SEE MAMMA EV_RY NIGHT (or you can_t see Mamma at all).xml",
+      "reason": "Still in UK copyright: Billy Rose (1966)"
+    }
+  ]
+}

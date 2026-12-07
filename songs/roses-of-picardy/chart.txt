@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[F7:4]Roses are shining in [Bb:4]Picardy, In the [Cm7:1]hush [F7:1]of the [F7#5:2]silver [Bb:2]dew. [Ab7:2]
-[G7:4]Roses are flowering in [Cm:4]Picardy, But there's [C9:4]never a rose like [Cm7:3]you! [F7:1]And the
-[F7:4]roses will die with the [Bb:4]summertime, And our [Cm7:1]roads [F7:1]may be [F7#5:2]far a[Bb:2]part, [D7:2]But there's
-[G7:4]one rose that dies not in [C7:4]Picardy! 'Tis the [Cm7:2]rose that I [Cm7/F:1]keep [F7:1]in my [Bb:4]heart!
---END MUSIC--

@@ -72,7 +72,14 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   assert.deepEqual(catalogue.songs[0].arrangements.map((entry) => entry.id), [id, other]);
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /New Britain[^>]*">.*2 arrangements/);
   assert.match(fs.readFileSync(path.join(out, entries[0].page), 'utf8'), /\.\.\/amazing-grace-second\/index\.html/);
-  assert.match(fs.readFileSync(path.join(out, entries[1].page), 'utf8'), /<h2>Additional verses<\/h2>.*A made-up line\./);
+  const versePage = fs.readFileSync(path.join(out, entries[1].page), 'utf8');
+  // The extra verse is part of the chord sheet on screen, and of the text the Copy button copies
+  const sheet = versePage.match(/<div class="sheet">([^]*?)<\/div><script type="text\/plain" id="sheet-text">([^]*?)<\/script>/);
+  assert.ok(sheet, 'the sheet and its copy text');
+  assert.match(sheet[1], /Verse 2[^]*A&nbsp;made-up&nbsp;line\./);
+  assert.match(sheet[2], /\[\[Verse 2\]\]\nA made-up line\.\n--END MUSIC--/);
+  assert.match(versePage, /<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet<\/button>/);
+  assert.doesNotMatch(versePage, /<h2>Additional verses<\/h2>/);
   const portable = fs.readFileSync(path.join(out, entries[1].chordPro), 'utf8');
   assert.match(portable, /^\{start_of_verse: Verse 2\}\nA made-up line\.\n\{end_of_verse\}$/m);
   assert.doesNotMatch(portable, /^# A made-up line\.$/m);

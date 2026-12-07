@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[N.C.:1]Oh, {4/4}[E7:8]shine on, shine on harvest [A7:8]moon up in the sky.
-[D7:8]I ain't had no lovin' since [G:1]April, [Am7:1][A#dim:1]Janu[G/B:1]ary, [C:1]June or [G/B:1]July. [A#dim:1][G/B:1]
-[E7:8]Snow time ain't no time to [A7:8]stay outdoors and spoon, So,
-[D7:8]shine on, shine on harvest [G:2]moon, For [C:2]me and my [G:3]gal.
---END MUSIC--

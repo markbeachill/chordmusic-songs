@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[Eb:2]Twostep [Cm7:2][F7:2]ain't no [Bb7:2]twostep. [Eb:2]New step, [Cm7:2][F7:2]it's a [Bb7:2]new step.
-[Eb:3]You laugh un[Cm7:1]til your [Gm:4]sides will ache, [D7:4]When they all be[Gm:1]gin to [D7/F#:1]shake. [Bb7:2]
-[Eb:2]Hobble [Cm7:2][F7:2]ain't no [Bb7:2]Hobble. [Eb:2]Wabble, [Cm7:2][F7:2]it's some [Bb7:2]Wabble,
-[Eb:2]Bouncing 'round [Eb/Db:2]like a [C7:2]big rubber ball, [Abm6/Cb:2]It's the [Eb/Bb:2]ShimMeSheWab[F7:1]ble, [Bb7:1]that's [Eb:4]all.
---END MUSIC--

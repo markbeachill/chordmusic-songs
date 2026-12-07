@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[C:2]I'll build a [G7:2]stairway to [C7:2]paradise [G7:2]With a [C:4]new step ev'ry [C7:4]day!
-[F:2]I'm goin' to [C7:2]get there at [F7:3.5]any price; Stand [Fm:0.5]a[Em7:2]side, I'm [Ebdim:2]on my [Dm7:2]way! [G7#5:2]I've got the
-[C:4]blues, and up a[C:4]bove it's so fair. [Ab7:8]Shoes, go on and carry me there!
-[C:2]I'll build a [G7#5:2]stairway to [C7:0.5]par[G7#5:0.5]a[C:2]dise, [C#dim:1]With a [D7:2]new step [G7sus4:1]ev'ry [G7:1][C:4]day.
---END MUSIC--

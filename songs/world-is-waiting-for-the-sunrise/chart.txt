@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[N.C.:1]Dear {4/4}[C:3]one, [G7#5:1]the [C:3]world [G7#5:1]is [C:4]waiting for the [E7:4]sunrise;
-[F:4]Ev'ry [C:4]rose is [D7:4]heavy with [G7:3]dew. [G7#5:1]The
-[C:3]thrush [G7#5:1]on [C:3]high, [G7#5:1]his [C:4]sleepy mate is [E7:4]calling,
-[F:3]And [G7:1]my [C:2]heart [A7:2]is [Dm7b5:3]cal[G7:1]ling [C:4]you.
---END MUSIC--

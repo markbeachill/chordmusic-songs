@@ -42,3 +42,7 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 .credit { max-width: 75ch; }
 [hidden] { display: none !important; }
 @media (max-width: 36rem) { .row > span { margin-left: 0; flex-basis: 100%; } main { padding-top: 1.7rem; } }
+.sheet-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
+.sheet-head h2 { margin-right: auto; }
+.copy { font: inherit; border: 1px solid var(--line); background: var(--panel); color: inherit; padding: .45rem .7rem; border-radius: .3rem; cursor: pointer; }
+.copied { font-size: .9em; }

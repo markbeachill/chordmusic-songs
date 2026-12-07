@@ -72,6 +72,13 @@ def prepare_entries(import_dir, songs):
                 urlparse(link["url"]).hostname == "dataverse.lib.virginia.edu" for link in meta["links"]):
             known_files.add(meta["sourceFile"].casefold())
 
+    # Songs held back for copyright (held-back.json) are never added again
+    held = songs.parent / "held-back.json"
+    if held.exists():
+        for entry in read_json(held)["songs"]:
+            if entry.get("sourceFile"):
+                known_files.add(entry["sourceFile"].casefold())
+
     rows = []
     matched = set()
     for path in sorted((import_dir / "candidates" / "uva").glob("*/source.json")):

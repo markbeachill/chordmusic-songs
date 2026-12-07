@@ -153,6 +153,12 @@ def published_uva_ids() -> set[str]:
         filename = meta.get("sourceFile", "")
         if filename.lower().endswith((".xml", ".musicxml")):
             published.add(Path(filename).stem.casefold())
+    # Songs held back for copyright count as used, so a batch never drafts them again
+    held = ROOT / "held-back.json"
+    if held.exists():
+        for entry in json.loads(held.read_text(encoding="utf-8-sig"))["songs"]:
+            if entry.get("sourceFile"):
+                published.add(Path(entry["sourceFile"]).stem.casefold())
     return published
 
 
