@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 80}
+{D-UD-U}
+
+[N.C.:1]Let {6/8}[Bbx2]Bacchus to Venus libations pour forth, [Bb:3]Vive la [F7:3]compag[Bb]nie. And
+[Bbx2]let us make use of our time, while it lasts, [Bb:3]Vive la [F7:3]compag[Bb]nie. Oh!
+[Bb]Vive la vive la [Eb]vive l'amour, [F7]Vive la vive la [Bb]vive l'amour,
+[Gm]Vive la vive la [Cm]vive l'amour, [F:3]Vive la [F7:3]compag[Bb]nie.
+--END MUSIC--

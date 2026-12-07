@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 84}
+{D-DUDU}
+
+[D]Soft o'er the [A7x2]fountain, Ling'ring falls the [D]southern moon;
+[D]Far o'er the [A7x2]mountain Breaks the day too [D]soon.
+[D]In thy dark eyes' [G]splendor [A7]Where the warm light [D]loves to dwell,
+[D]Weary looks yet [G]tender, [Dx2]Speak their fond farewell.
+[D]Nita, Jua[A7x2]nita, Ask thy soul if [D]we should part.
+[D]Nita, Jua[A7x2]nita, Lean thou on my [D]heart.
+--END MUSIC--
