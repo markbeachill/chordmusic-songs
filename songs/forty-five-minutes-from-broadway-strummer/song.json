@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "forty-five-minutes-from-broadway",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 108}
 {D-DUDU}
 
 [Gx2]East side, [D7]West [G:2]side, [G7:1]

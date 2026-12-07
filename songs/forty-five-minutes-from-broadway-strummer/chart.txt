@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 116}
 {D-DUDU}
 
 [N.C.:2]Only {3/4}[Bb]forty-five [Gm]minutes from [C7x2]Broadway,

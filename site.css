@@ -47,3 +47,6 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 .sheet-head h2 { margin-right: auto; }
 .copy { font: inherit; border: 1px solid var(--line); background: var(--panel); color: inherit; padding: .45rem .7rem; border-radius: .3rem; cursor: pointer; }
 .copied { font-size: .9em; }
+.chordpro summary { cursor: pointer; font-weight: 600; margin: 1rem 0 .5rem; }
+.chordpro pre.sheet { white-space: pre-wrap; overflow-wrap: anywhere; font: .9em/1.4 ui-monospace, Consolas, monospace; margin: .5rem 0 0; }
+.chordpro .sheet-head a { border: 1px solid var(--line); padding: .45rem .7rem; border-radius: .3rem; }
