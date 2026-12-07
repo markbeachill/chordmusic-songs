@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[N.C.:1]The {3/4}[Ebx2]Bow'ry, the [Bb7x2]Bow'ry! They
+[Cmx2]say such things, and they [Bb7x2]do strange things on the
+[Ebx2]Bow'ry, the [Bb7x2]Bow'ry! I'll
+[Bb7x2]never go there any[Eb:5]more!
+--END MUSIC--

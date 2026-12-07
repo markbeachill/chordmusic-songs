@@ -38,6 +38,25 @@ class StrummerTests(unittest.TestCase):
         self.assertEqual(laid, ["[F]My native [C]country, thee, [F]Land of the",
                                 "[F]noble free, [C7]Thy name I [F]love;"])
 
+    def test_words_before_a_lines_first_chord_stay_under_the_last_chord(self):
+        chart = """--START MUSIC--
+{time: 3/4}
+[N.C.:3]Down in the [G:9]valley, valley so
+[D7:9]low. Hang your head [D7:9]over,
+hear the wind [G:9]blow.
+--END MUSIC--
+"""
+        self.assertEqual(strummer.simplify(chart)[1][2], "hear the wind [Gx3]blow.")
+
+    def test_an_opening_rest_longer_than_a_bar_holds_a_pickup(self):
+        chart = """--START MUSIC--
+{time: 3/4}
+[N.C.:4]On top of old [F:12]Smoky, All covered with
+[C:12]snow.
+--END MUSIC--
+"""
+        self.assertEqual(strummer.simplify(chart)[1][0], "[N.C.:4]On top of old [Fx4]Smoky, All covered with")
+
     def test_a_reviewed_draft_is_kept(self):
         with TemporaryDirectory() as temp:
             songs = Path(temp)

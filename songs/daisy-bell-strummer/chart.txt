@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 140}
+{D-DUDU}
+
+[Gx4]Daisy, Daisy,
+[Cx2]Give me your answer, [Gx2]do!
+[D7x4]I'm half crazy,
+[A7x2]All for the love of [Dx2]you! It
+[D7x2]won't be a stylish [Gx2]marriage, I
+[Em]can't af[C]ford a [G]carriage, [D7]But
+[G]you'll look [D7]sweet [G]on the [D7]seat Of a
+[G]bicycle [D7]built for [Gx2]two!
+--END MUSIC--

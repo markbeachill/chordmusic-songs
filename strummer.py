@@ -47,7 +47,7 @@ TIME_MARK = re.compile(r"\{\d+/\d+\}")
 # One bar of an ordinary strum for each time signature (beats in a bar -> pattern)
 STRUM = {2: "D-DU", 3: "D-DUDU", 4: "D-DU-UDU", 6: "D-UD-U", 9: "D-UD-UD-U", 12: "D-UD-UD-UD-U"}
 # A starting tempo by time signature; the review sets the song's own
-TEMPO = {"2/2": 80, "2/4": 104, "3/4": 100, "4/4": 100, "6/4": 100, "6/8": 66, "9/8": 66, "12/8": 60}
+TEMPO = {"3/8": 180, "2/2": 80, "2/4": 104, "3/4": 100, "4/4": 100, "6/4": 100, "6/8": 66, "9/8": 66, "12/8": 60}
 SLOW = re.compile(r"hymn|carol|lullaby|cradle|abide|ave maria|holy|silent|lord|god|jesus|gloaming|deep river",
                   re.IGNORECASE)
 
@@ -106,8 +106,8 @@ def segments(lines, beats):
     segs, t, bar0 = [], 0.0, 0.0
     for li, line in enumerate(lines):
         parts = TOKEN.split(line)
-        if parts[0]:
-            segs.append(dict(li=li, chord=None, start=t, dur=0.0, text=parts[0]))
+        if parts[0]:  # words before the line's first chord: still under the last line's chord
+            segs.append(dict(li=li, chord=None, start=t, dur=0.0, text=parts[0], pre=True))
         for i in range(1, len(parts), 2):
             tok, words = parts[i][1:-1], parts[i + 1]
             m = re.match(r"^(.+?):([\d.]+)$", tok)
@@ -120,6 +120,9 @@ def segments(lines, beats):
             t += dur
             if TIME_MARK.search(words):  # the pickup is over: bars count from here
                 bar0 = t
+    first = next((s for s in segs if s["chord"]), None)
+    if not bar0 and first and first["chord"].upper().startswith("N") and first["dur"] % beats:
+        bar0 = first["dur"] % beats  # an opening N.C. longer or shorter than a bar holds a pickup
     return segs, t, bar0
 
 
@@ -199,9 +202,14 @@ def simplify(text):
         ss = [s for s in segs if s["li"] == li]
         if not ss:
             continue
-        a, z = ss[0]["start"], ss[-1]["start"] + ss[-1]["dur"]
+        timed = [s for s in ss if not s.get("pre")]
+        a = timed[0]["start"] if timed else ss[0]["start"]
+        z = ss[-1]["start"] + ss[-1]["dur"]
         words = []
         for s in ss:
+            if s.get("pre"):  # sung before this line's first chord
+                words.append((-1.0, s["text"]))
+                continue
             pieces = re.findall(r"\S+\s*", s["text"]) or [""]
             lead = re.match(r"\s*", s["text"])[0]
             if lead and pieces != [""]:
@@ -210,7 +218,7 @@ def simplify(text):
                 words.append((s["start"] + s["dur"] * j / len(pieces), w))
         evs = [(max(ea, a), min(ea + ed, z) - max(ea, a), c) for ea, ed, c in merged if min(ea + ed, z) - max(ea, a) > 1e-6]
         line, wi = "", 0
-        while wi < len(words) and words[wi][0] < (evs[0][0] if evs else 1e9) - 1e-6:
+        while wi < len(words) and (words[wi][0] < 0 or words[wi][0] < (evs[0][0] if evs else 1e9) - 1e-6):
             line += words[wi][1]
             wi += 1
         for k, (ea, ed, c) in enumerate(evs):
@@ -347,7 +355,8 @@ def draft(song_id, force=False):
     if SLOW.search(meta["title"] + " " + meta.get("by", "")):
         tempo = round(tempo * 0.85)
     verses, source = later_verses(song_id)
-    out = ["--START MUSIC--", *head, "{tempo: %d}" % tempo, "{%s}" % STRUM.get(beats, STRUM[4]), ""]
+    strum = "D-U" if sig == "3/8" else STRUM.get(beats, STRUM[4])  # 3/8 is felt one to a bar
+    out = ["--START MUSIC--", *head, "{tempo: %d}" % tempo, "{%s}" % strum, ""]
     checks = []
     if verses:
         out += ["[[Verse 1]]", *lines, ""]

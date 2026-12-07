@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 76}
+{D-DU-UDU}
+
+[N.C.:3]I am a {4/4}[Emx4]poor wayfaring stranger While journ'ying
+[Amx2]through this world of [B7x2]woe, Yet there's no
+[Emx4]sickness, toil, nor danger In that bright
+[Amx2]world to which I [Emx2]go. I'm going
+[C:6]there to [D7:2]see my [Gx2]father, I'm going
+[C:6]there no [D7:2]more to [Emx2]roam; I'm just a-
+[Emx3]going over Jordan, [Em]I'm just a-
+[Amx2]going over [Em:5]home.
+--END MUSIC--

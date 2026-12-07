@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 100}
+{D-DU}
+
+[N.C.:1]Listen to the {2/4}[D7x2]mockingbird, Listen to the [Gx2]mockingbird. The
+[D7x2]mockingbird is singing o'er her [Gx2]grave. Listen to the
+[D7x2]mockingbird, Listen to the [Gx2]mockingbird. Still
+[C]singing where the [D7]weeping willows [G:3]wave.
+--END MUSIC--
