@@ -1,0 +1,62 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 108}
+{D-DU}
+
+[[Verse 1]]
+[Bbx2]London Bridge is falling down, [F7]falling down, [Bb]falling down.
+[Bbx2]London Bridge is falling down, [F7]my fair [Bb]lady.
+
+[[Verse 2]]
+[Bbx2]Build it up with sticks and stones, [F7]Sticks and stones, [Bb]sticks and stones,
+[Bbx2]Build it up with sticks and stones, [F7]My fair [Bb]lady.
+
+[[Verse 3]]
+[Bbx2]Sticks and stones will all fall down, [F7]All fall down, [Bb]all fall down,
+[Bbx2]Sticks and stones will all fall down, [F7]My fair [Bb]lady.
+
+[[Verse 4]]
+[Bbx2]Build it up with wood and clay, [F7]Wood and clay, [Bb]wood and clay,
+[Bbx2]Build it up with wood and clay, [F7]My fair [Bb]lady.
+
+[[Verse 5]]
+[Bbx2]Wood and clay will wash away, [F7]Wash away, [Bb]wash away,
+[Bbx2]Wood and clay will wash away, [F7]My fair [Bb]lady.
+
+[[Verse 6]]
+[Bbx2]Build it up with bricks and mortar, [F7]Bricks and mortar, [Bb]bricks and mortar,
+[Bbx2]Build it up with bricks and mortar, [F7]My fair [Bb]lady.
+
+[[Verse 7]]
+[Bbx2]Bricks and mortar will not stay, [F7]Will not stay, [Bb]will not stay,
+[Bbx2]Bricks and mortar will not stay, [F7]My fair [Bb]lady.
+
+[[Verse 8]]
+[Bbx2]Build it up with iron and steel, [F7]Iron and steel, [Bb]iron and steel,
+[Bbx2]Build it up with iron and steel, [F7]My fair [Bb]lady.
+
+[[Verse 9]]
+[Bbx2]Iron and steel will bend and bow, [F7]Bend and bow, [Bb]bend and bow,
+[Bbx2]Iron and steel will bend and bow, [F7]My fair [Bb]lady.
+
+[[Verse 10]]
+[Bbx2]Build it up with silver and gold, [F7]Silver and gold, [Bb]silver and gold,
+[Bbx2]Build it up with silver and gold, [F7]My fair [Bb]lady.
+
+[[Verse 11]]
+[Bbx2]Silver and gold will be stolen away, [F7]Stolen away, [Bb]stolen away,
+[Bbx2]Silver and gold will be stolen away, [F7]My fair [Bb]lady.
+
+[[Verse 12]]
+[Bbx2]Set a man to watch all night, [F7]Watch all night, [Bb]watch all night,
+[Bbx2]Set a man to watch all night, [F7]My fair [Bb]lady.
+
+[[Verse 13]]
+[Bbx2]Suppose the man should fall asleep, [F7]Fall asleep, [Bb]fall asleep,
+[Bbx2]Suppose the man should fall asleep? [F7]My fair [Bb]lady.
+
+[[Verse 14]]
+[Bbx2]Give him a pipe to smoke all night, [F7]Smoke all night, [Bb]smoke all night,
+[Bbx2]Give him a pipe to smoke all night, [F7]My fair [Bb]lady.
+
+--END MUSIC--

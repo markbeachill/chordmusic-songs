@@ -1,0 +1,30 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 112}
+{D-DU}
+
+[[Verse 1]]
+[N.C.:1]She'll be {2/4}[Gx4]comin' 'round the mountain when she comes. She'll be
+[Gx2]comin' 'round the mountain when she [D7x2]comes. She'll be
+[G]comin' 'round the [G7]mountain, she'll be [C]comin' 'round the [C#dim]mountain, she'll be
+[G]comin' 'round the [D7]mountain when she [G:3]comes.
+
+[[Verse 2]]
+[G:1]She’ll be {2/4}[Gx4]driving six white horses when she comes, She’ll be
+[Gx2]driving six white horses when she [D7x2]comes. She’ll be
+[G]driving six white [G7]horses, she’ll be [C]driving six white [C#dim]horses, She’ll be
+[G]driving six white [D7]horses when she [G:3]comes.
+
+[[Verse 3]]
+[G:1]Oh, we’ll {2/4}[Gx4]all go out to meet her when she comes. Oh, we’ll
+[Gx2]all go out to meet her when she [D7x2]comes, Oh, we’ll
+[G]all go out to [G7]meet her, Oh, we’ll [C]all go out to [C#dim]meet her, Oh, we’ll
+[G]all go out to [D7]meet her when she [G:3]comes.
+
+[[Verse 4]]
+[G:1]We’ll be {2/4}[Gx4]singin’ “Hallelujah” when she comes. We’ll be
+[Gx2]singin’ “Hallelujah” when she [D7x2]comes, We’ll be
+[G]singin’ “Halle[G7]lujah,” We’ll be [C]singin’ “Halle[C#dim]lujah,” We’ll be
+[G]singin’ “Halle[D7]lujah” when she [G:3]comes.
+
+--END MUSIC--

@@ -1,0 +1,53 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 112}
+{D-DU}
+
+[[Verse 1]]
+[N.C.:1]Oh, {2/4}[Bbx4]where have you been, Billy Boy, Billy Boy? Oh,
+[Bbx2]where have you been, charming [C7]Billy? [F7]I have
+[F7x2]been to seek a wife; she's the [Bbx2]joy of my life; She's a
+[Bb]young thing an' [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 2]]
+[Bb:1]Did she [Bbx4]bid you to come in, Billy Boy, Billy Boy? Did she
+[Bbx2]bid you to come in, charming [C7]Billy? [F7]Yes, she
+[F7x2]bade me to come in, There’s a [Bbx2]dimple in her chin. She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 3]]
+[Bb:1]Did she [Bbx4]set for you a chair, Billy Boy, Billy Boy? Did she
+[Bbx2]set for you a chair, charming [C7]Billy? [F7]Yes, she
+[F7x2]set for me a chair, She’s got [Bbx2]ringlets in her hair, She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 4]]
+[Bb:1]Can she [Bbx4]make a cherry pie, Billy Boy, Billy Boy? Can she
+[Bbx2]make a cherry pie, charming [C7]Billy? [F7]She can
+[F7x2]make a cherry pie, Quick’s a [Bbx2]cat can wink her eye, She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 5]]
+[Bb:1]Is she [Bbx4]often seen at church, Billy Boy, Billy Boy? Is she
+[Bbx2]often seen at church, charming [C7]Billy? [F7]Yes, she’s
+[F7x2]often seen at church, With a [Bbx2]bonnet white as birch, She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 6]]
+[Bb:1]How [Bbx4]tall is she, Billy Boy, Billy Boy? How
+[Bbx2]tall is she, charming [C7]Billy? [F7]She’s as
+[F7x2]tall as any pine, And as [Bbx2]straight as a pumpkin vine, She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 7]]
+[Bb:1]Are her [Bbx4]eyes very bright, Billy Boy, Billy Boy? Are her
+[Bbx2]eyes very bright, charming [C7]Billy? [F7]Yes, her
+[F7x2]eyes are very bright, But a[Bbx2]las, they’re minus sight, She’s a
+[Bb]young thing and [F7]cannot leave her [Bb:3]mother.
+
+[[Verse 8]]
+[Bb:1]How [Bbx4]old is she, Billy Boy, Billy Boy? How
+[Bbx2]old is she, charming [C7]Billy? [F7]Three times
+[F7x2]six, four times seven, Twenty-[Bbx2]eight and eleven, She’s a
+[Bb]young thing and [F7]cannot leave her [Bbx2]mother.
+--END MUSIC--

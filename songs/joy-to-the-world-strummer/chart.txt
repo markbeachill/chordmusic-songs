@@ -1,0 +1,33 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 104}
+{D-DU}
+
+[[Verse 1]]
+[Dx2]Joy to the world, the [A7]Lord is [D]come! Let
+[G]earth re[A]ceive her [Dx2]King; Let
+[Dx4]ev'ry heart prepare Him room, And
+[Dx2]heaven and nature sing, And [A]heaven and nature [A7]sing, And
+[Dx2]heaven, and heaven and [A7]nature [D]sing.
+
+[[Verse 2]]
+[Dx2]Joy to the earth, the [A7]Saviour [D]reigns! Let
+[G]men their [A]songs em[Dx2]ploy; While
+[Dx4]fields and floods, rocks, hills and plains Re-
+[Dx2]peat the sounding joy, Re[A]peat the sounding [A7]joy, Re-
+[Dx2]peat, repeat the [A7]sounding [D]joy.
+
+[[Verse 3]]
+[Dx2]No more let sins and [A7]sorrows [D]grow, Nor
+[G]thorns in[A]fest the [Dx2]ground; He
+[Dx4]comes to make His blessings flow Far
+[Dx2]as the curse is found, Far [A]as the curse is [A7]found, Far
+[Dx2]as, far as the [A7]curse is [D]found.
+
+[[Verse 4]]
+[Dx2]He rules the world with [A7]truth and [D]grace, And
+[G]makes the [A]nations [Dx2]prove The
+[Dx4]glories of His righteousness, And
+[Dx2]wonders of His love, And [A]wonders of His [A7]love, And
+[Dx2]wonders, wonders [A7]of His [D]love.
+--END MUSIC--
