@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/8}
+{tempo: 180}
+{D-U}
+
+[Fx4]Here we go 'round the mulberry bush, the
+[C7x2]mulberry bush, the [Fx2]mulberry bush,
+[Fx4]Here we go 'round the mulberry bush, all
+[C7x2]on a frosty [Fx2]morning.
+[Fx4]This is the way we sweep the floor,
+[C7x4]This is the way we sweep the floor,
+[Fx4]This is the way we sweep the floor, all
+[C7x2]on a frosty [Fx2]morning.
+--END MUSIC--

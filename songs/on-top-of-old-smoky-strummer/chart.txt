@@ -1,0 +1,15 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+{D-DUDU}
+
+[N.C.:4]On top of old [Fx4]Smoky, All covered with
+[Cx4]snow, I lost my true
+[G7x4]lover For courtin' too
+[Cx3]slow.
+
+[C7]Now, courtin's a [Fx4]pleasure, And partin' is
+[Cx4]grief, But a false-hearted
+[G7x4]lover Is worse than a
+[C:8]thief.
+--END MUSIC--

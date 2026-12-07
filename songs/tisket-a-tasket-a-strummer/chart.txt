@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[N.C.:1]A {4/4}[Dx3]tisket, a tasket, a green and yellow [D]basket, I
+[A7x3]wrote a letter to my mom, and on the way I [D]dropped it. I
+[Dx3]dropped it, I dropped it, and on the way I [D]dropped it. A
+[A7x3]little boy picked it up and put it in his [D:3]pocket.
+--END MUSIC--
