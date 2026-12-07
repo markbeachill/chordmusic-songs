@@ -1,0 +1,31 @@
+{
+  "title": "Aura Lee",
+  "by": "Poulton/Fosdick",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: AURA LEE.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=AURA+LEE"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verse 2: The Public Domain Song Anthology, page 50",
+      "url": "https://doi.org/10.32881/book2"
+    }
+  ],
+  "sourceFile": "AURA LEE.xml",
+  "settings": {
+    "song": {
+      "writer": "Poulton/Fosdick",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "aura-lee"
+}

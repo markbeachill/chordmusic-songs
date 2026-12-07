@@ -40,6 +40,21 @@ The first command validates the chart and previews a diff. The second writes the
 
 Songbook ZIPs have a `.songbook.json` file with the song ID, arrangement ID and revision. When that file is present, the script can select the arrangement and detect a stale export. When ChordMusic drops it during re-export, supply the ID explicitly. If you recorded the original revision when you downloaded the song, supply it as `--base-revision HASH` to get the same stale-update check.
 
+## Make Strummer arrangements
+
+The UVA anthology charts follow the melody: a chord on nearly every note, slash chords and jazz harmony, usually verse 1 only, and no strum or tempo, so ChordMusic strums once per chord. `strummer.py` drafts a second arrangement of a UVA song for ukulele and guitar players, in a folder beside it (`songs/<id>-strummer/`, `songId` set to the UVA folder, label **Strummer**). The UVA arrangement stays as it is and remains the song's main page.
+
+The draft has about one chord a bar (two in 4/4 when the harmony moves half way), plain chords instead of slash chords and extensions, a strum pattern for the time signature, a starting tempo and the later verses. Verses come from the song's `extra-verses.json` (the printed anthology), or from `strummer-verses/<id>.json` for another public-domain text. That file gives the verses from verse 2 on and a `source` with a label and HTTPS link, which is added to the credits. Use only texts that are public domain in both the UK and the US.
+
+Work in batches of about ten:
+
+```powershell
+python .\strummer.py list --limit 20       # UVA songs without a Strummer arrangement, easiest first
+python .\strummer.py make --next 10        # draft the next ten (or name the songs)
+```
+
+The draft is a starting point. `.strummer/review.md` lists each song's chords and what to check. For each chart, check the chords against the melody, move any chord that lands on the wrong word in the later verses, split verse and chorus where the song has one, set the tempo and fix typos from the source. Then play it in ChordMusic and run `npm test` and `npm run build`. The script never replaces a draft that already exists, so a reviewed chart is safe. Use `--force` to start a song again.
+
 ## Read the catalogue from ChordMusic
 
 Fetch `catalogue-v2.json` from the root of the published Songbook site. It has a top-level `version` of 2 and a `songs` array. Each song has an ID, title, alternate titles, main page and an `arrangements` array. Each arrangement has an ID, label, revision, source credits, key, time, tempo, `chordLevel` (`easy`, `some` or `jazz`) and both download paths. Unspecified key, time and tempo are `null`. Resolve relative download paths against the catalogue URL. Fetch the selected arrangement's `chordMusic` URL and pass the ZIP to the app's existing song importer. `catalogue.json` remains available as a flat list of arrangements for existing readers.

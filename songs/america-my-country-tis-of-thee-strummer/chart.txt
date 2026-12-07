@@ -1,0 +1,29 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 92}
+{D-DUDU}
+
+[[Verse 1]]
+[F]My country [C]'tis of thee, [F]Sweet land of
+[F]liberty, [C7]Of thee I [F]sing.
+[Fx2]Land where my fathers died! [C7x2]Land of the pilgrims' pride!
+[F:2]From ev[C7:1]ry [F]mountainside [C7]Let freedom [F]ring.
+
+[[Verse 2]]
+[F]My native [C]country, thee, [F]Land of the
+[F]noble free, [C7]Thy name I [F]love;
+[Fx2]I love thy rocks and rills, [C7x2]Thy woods and templed hills;
+[F:2]My heart [C7:1]with [F]rapture thrills, [C7]Like that a[F]bove.
+
+[[Verse 3]]
+[F]Let music [C]swell the breeze, [F]And ring from
+[F]all the trees [C7]Sweet freedom's [F]song;
+[Fx2]Let mortal tongues awake; [C7x2]Let all that breathe partake;
+[F:2]Let rocks [C7:1]their [F]silence break, [C7]The sound pro[F]long.
+
+[[Verse 4]]
+[F]Our fathers' [C]God, to Thee, [F]Author of
+[F]liberty, [C7]To Thee we [F]sing;
+[Fx2]Long may our land be bright [C7x2]With freedom's holy light;
+[F:2]Protect [C7:1]us [F]by Thy might, [C7]Great God, our [F]King!
+--END MUSIC--

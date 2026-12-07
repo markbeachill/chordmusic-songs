@@ -1,0 +1,31 @@
+{
+  "title": "Joy To The World",
+  "by": "English Hymn/Watts",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: JOY TO THE WORLD.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=JOY+TO+THE+WORLD"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–4: Isaac Watts's text, Hymnary.org (public domain)",
+      "url": "https://hymnary.org/text/joy_to_the_world_the_lord_is_come"
+    }
+  ],
+  "sourceFile": "JOY TO THE WORLD.xml",
+  "settings": {
+    "song": {
+      "writer": "English Hymn/Watts",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "joy-to-the-world"
+}

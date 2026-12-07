@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest test_import_songs
+      - run: python -m unittest test_import_songs test_strummer
       - run: npm test
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

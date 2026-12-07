@@ -1,0 +1,21 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[[Verse 1]]
+[Bb]As the blackbird [C7]in the spring [F7]'neath the willow [Bb]tree
+[Bb]sat and piped, I [C7]heard him sing, [F7]praising Aura [Bb]Lee.
+
+[[Chorus]]
+[Bb]Aura Lee! [D7]Aura Lee! [Gm]Maid with golden [D7]hair;
+[G7]Sunshine came a[C7]long with thee, and [F7]swallows in the [Bb]air.
+
+[[Verse 2]]
+[Bb]In thy blush the [C7]rose was born, [F7]music when you [Bb]spake,
+[Bb]In thine azure [C7]eye the morn, [F7]sparkling, seemed to [Bb]break.
+
+[[Chorus 2]]
+[Bb]Aura Lee! [D7]Aura Lee! [Gm]Take my golden [D7]ring;
+[G7]Love and life re[C7]turn with thee, and [F7]swallows in the [Bb]spring.
+--END MUSIC--
