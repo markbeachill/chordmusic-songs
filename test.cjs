@@ -73,9 +73,11 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /New Britain[^>]*">.*2 arrangements/);
   assert.match(fs.readFileSync(path.join(out, entries[0].page), 'utf8'), /\.\.\/amazing-grace-second\/index\.html/);
   assert.match(fs.readFileSync(path.join(out, entries[1].page), 'utf8'), /<h2>Additional verses<\/h2>.*A made-up line\./);
-  assert.match(fs.readFileSync(path.join(out, entries[1].chordPro), 'utf8'), /^# A made-up line\.$/m);
-
+  const portable = fs.readFileSync(path.join(out, entries[1].chordPro), 'utf8');
+  assert.match(portable, /^\{start_of_verse: Verse 2\}\nA made-up line\.\n\{end_of_verse\}$/m);
+  assert.doesNotMatch(portable, /^# A made-up line\.$/m);
   const app = appModules();
+  assert.match(app.chordPro.chordProToUkemusic(portable).text, /\[\[Verse 2\]\]\nA made-up line\./);
   const source = path.join(out, entries[1].chordMusic);
   assert.equal(prepareUpdate(source, { includeNotes: true }, root, app).changes.length, 0);
   const zipFiles = app.zip.readZip(fs.readFileSync(source));

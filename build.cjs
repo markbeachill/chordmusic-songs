@@ -152,12 +152,17 @@ function publishSong(song, group, app, output) {
       ...(song.sourceLicence ? { sourceLicence: song.sourceLicence } : {}) },
     ...(song.conversionNotes?.length ? { conversionNotes: song.conversionNotes } : {})
   };
-  const sourceComments = ['Credits: ' + song.by, song.credit, song.arrangement, ...sourceNames, ...additionalLyrics(song)]
+  const sourceComments = ['Credits: ' + song.by, song.credit, song.arrangement, ...sourceNames,
+    ...(song.extraVerses ? ['Additional verses: ' + song.extraVerses.book] : [])]
     .flatMap((line) => line.split(/\r?\n/)).map((line) => '# ' + line).join('\n') + '\n';
-  fs.writeFileSync(path.join(dir, song.id + '.chordpro'), sourceComments + app.chordPro.ukemusicToChordPro(ir, {
+  const chordPro = app.chordPro.ukemusicToChordPro(ir, {
     title: song.title, composer: song.by, arranger: song.arranger || (song.sourceFile ? 'David Berger and Chuck Israels' : 'ChordMusic'),
     tempo: entry.tempo, time: entry.time, key: entry.key || ''
-  }));
+  });
+  const verseSections = (song.extraVerses?.verses || []).map(({ number, lines }) =>
+    ['{start_of_verse: Verse ' + number + '}', ...lines, '{end_of_verse}'].join('\n'));
+  fs.writeFileSync(path.join(dir, song.id + '.chordpro'),
+    sourceComments + (verseSections.length ? [chordPro.trimEnd(), ...verseSections].join('\n\n') + '\n' : chordPro));
   const files = [
     { name: downloadTitle + '-song.txt', data: song.text },
     { name: 'notes.txt', data: publicNotes(song) },

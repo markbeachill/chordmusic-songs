@@ -135,4 +135,4 @@ python .\review_uva_verses.py --apply-review .song-import\uva-verse-review.json
 npm run build
 ```
 
-The apply step adds or updates `extra-verses.json` in each matching song folder. The build puts the verses on the song page, in the ChordMusic notes and in ChordPro comments. The original timed chart still plays the MusicXML arrangement. Review and commit the songbook changes before publishing.
+The apply step adds or updates `extra-verses.json` in each matching song folder. The build puts the lyrics on the song page, in the ChordMusic notes and in numbered verse sections in ChordPro. The extra verse sections have lyrics only. The original timed chart still plays the MusicXML arrangement. Review and commit the songbook changes before publishing.
