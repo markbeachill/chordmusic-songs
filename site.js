@@ -29,3 +29,20 @@ if (instrument) {
   instrument.addEventListener('change', update);
   update();
 }
+// The Copy button: copies the chord sheet as ChordMusic text (the chart and any extra verses)
+for (const button of document.querySelectorAll('button[data-copy]')) {
+  const source = document.getElementById(button.dataset.copy);
+  const status = button.parentElement.querySelector('.copied');
+  button.addEventListener('click', async () => {
+    const text = source ? source.textContent.replace(/<\\\//g, '</') : '';
+    let done = false;
+    try { await navigator.clipboard.writeText(text); done = true; } catch {
+      const area = document.createElement('textarea');
+      area.value = text; area.setAttribute('readonly', ''); area.style.position = 'fixed'; area.style.opacity = '0';
+      document.body.appendChild(area); area.select();
+      try { done = document.execCommand('copy'); } catch { done = false; }
+      area.remove();
+    }
+    if (status) status.textContent = done ? 'Copied' : 'Could not copy: select the sheet and copy it instead';
+  });
+}

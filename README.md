@@ -14,11 +14,11 @@ To offer another arrangement of an existing song, give it its own folder and set
 
 Push the update with GitHub Desktop or open a pull request. GitHub Actions validates the charts and builds the website, both downloads and `catalogue.json`. The revision in the catalogue changes when the song or its credits change. Links to already published songs stay the same.
 
-In GitHub, set **Settings → Pages → Source** to **GitHub Actions**. Run **Publish songbook** from the Actions tab after enabling Pages. The workflow uses the public ChordMusic converter pinned in `.github/workflows/pages.yml`.
+In GitHub, set **Settings → Pages → Source** to **GitHub Actions**. Run **Publish songbook** from the Actions tab after enabling Pages. The workflow uses the public ChordMusic converter pinned in `.github/workflows/pages.yml`, and also runs the Python importer's tests.
 
 ## Build locally
 
-Set `CHORDMUSIC_SOURCE` to a ChordMusic checkout with its npm dependencies installed. If it is unset, the builder looks for `chordmusic-app` alongside this README. Then run:
+Set `CHORDMUSIC_SOURCE` to a ChordMusic checkout (5.17.0 or later) with its npm dependencies installed. If it is unset, the builder looks for `chordmusic-app` alongside this README, then for a `chordmusic` folder beside this one. Then run:
 
 ```text
 npm test
@@ -42,11 +42,13 @@ Songbook ZIPs have a `.songbook.json` file with the song ID, arrangement ID and 
 
 ## Read the catalogue from ChordMusic
 
-Fetch `catalogue-v2.json` from the root of the published Songbook site. It has a top-level `version` of 2 and a `songs` array. Each song has an ID, title, alternate titles, main page and an `arrangements` array. Each arrangement has an ID, label, revision, source credits, key, time, tempo and both download paths. Unspecified key, time and tempo are `null`. Resolve relative download paths against the catalogue URL. Fetch the selected arrangement's `chordMusic` URL and pass the ZIP to the app's existing song importer. `catalogue.json` remains available as a flat list of arrangements for existing readers.
+Fetch `catalogue-v2.json` from the root of the published Songbook site. It has a top-level `version` of 2 and a `songs` array. Each song has an ID, title, alternate titles, main page and an `arrangements` array. Each arrangement has an ID, label, revision, source credits, key, time, tempo, `chordLevel` (`easy`, `some` or `jazz`) and both download paths. Unspecified key, time and tempo are `null`. Resolve relative download paths against the catalogue URL. Fetch the selected arrangement's `chordMusic` URL and pass the ZIP to the app's existing song importer. `catalogue.json` remains available as a flat list of arrangements for existing readers.
 
 Each song page also embeds its own arrangement record in the `application/json` element with ID `song-data`. Its paths are relative to the site root, like the paths in the catalogue.
 
 ## Credits
+
+Songs still in copyright in the UK or the US are held back; `held-back.json` lists them and why, and the importers skip them. For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.
 
 Each song page, ChordPro download and ChordMusic ZIP includes the available authorship and edition credits. The anthology arrangements credit David Berger and Chuck Israels, *The Public Domain Song Anthology*, University of Virginia (2020). The [UVA Dataverse dataset](https://doi.org/10.18130/V3/C4RD06) provides the MusicXML under CC0. The original archive remains with the university. The other charts come from the ChordMusic public-domain starter library and link to a historical source or related reference.
 
@@ -113,7 +115,7 @@ python consume_uva.py --apply
 
 The first command reports how many arrangements would be added. The second adds the successful UVA drafts from the translation log, keeps conversion warnings and UVA credits, and links each arrangement to its source score search. Previously added scores are skipped, so running it again preserves edits. Failures and scores without sung words stay in the import log.
 
-GitHub Actions applies `chordmusic-converter.patch` to the pinned ChordMusic converter before building. It carries the timing changes needed for the anthology charts until they are available in the pinned upstream revision.
+The anthology charts use half-beat chord lengths (`[F:1.5]`) and 9/8 or 12/8, which need ChordMusic 5.17.0 or later. The build stops if the ChordMusic it uses can't read them, or if ChordMusic reports a problem with any chart, so a download never drops a chord.
 
 ## Review extra anthology verses
 

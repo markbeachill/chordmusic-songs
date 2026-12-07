@@ -13,10 +13,31 @@ const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) =>
 const slurp = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
+// How hard the chords are, for players choosing a song: plain major, minor and seventh chords
+// (and their slash chords), a few harder ones (sus, 6, maj7, dim…), or jazz harmony throughout.
+const EASY_CHORD = /^[A-G][#b]?(m|7|m7)?$/;
+const JAZZ_CHORD = /(b5|#5|b9|#9|9|11|13|m7b5|ø|dim7|aug|\+)/;
+const LEVEL_LABELS = { easy: 'Easy chords', some: 'Some harder chords', jazz: 'Jazz chords' };
+function chordLevel(names) {
+  const bases = names.map((name) => String(name).split('/')[0]);
+  const jazz = bases.filter((name) => JAZZ_CHORD.test(name.replace(/^[A-G][#b]?/, ''))).length;
+  const hard = bases.filter((name) => !EASY_CHORD.test(name)).length;
+  if (jazz >= 3 || jazz > bases.length / 4) return { id: 'jazz', label: 'Jazz chords' };
+  if (hard) return { id: 'some', label: 'Some harder chords' };
+  return { id: 'easy', label: 'Easy chords' };
+}
 const validId = (id) => typeof id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
 
+// The ChordMusic checkout: CHORDMUSIC_SOURCE, or chordmusic-app here (as GitHub builds it), or a
+// chordmusic folder beside this one (as on Mark's PC: cowork\chordmusic\chordmusic and \chordmusic-songs)
+function appFolder() {
+  if (process.env.CHORDMUSIC_SOURCE) return path.resolve(process.env.CHORDMUSIC_SOURCE);
+  const candidates = [path.join(root, 'chordmusic-app'), path.join(root, '..', 'chordmusic')];
+  return candidates.find((folder) => fs.existsSync(path.join(folder, 'src', 'chordpro.js'))) || candidates[0];
+}
+
 function appModules() {
-  const app = path.resolve(process.env.CHORDMUSIC_SOURCE || path.join(root, 'chordmusic-app'));
+  const app = appFolder();
   if (!fs.existsSync(path.join(app, 'src', 'chordpro.js'))) {
     throw new Error('Set CHORDMUSIC_SOURCE to a ChordMusic checkout with its dependencies installed. See README.md.');
   }
@@ -126,17 +147,30 @@ function additionalLyrics(song) {
     ...verses.flatMap(({ number, lines }) => ['Verse ' + number, ...lines, ''])];
 }
 
+// The chart with the extra verses added before --END MUSIC--, each as a [[Verse N]] section
+function sheetWithVerses(song) {
+  if (!song.extraVerses) return song.text;
+  const clean = (line) => line.replace(/[\[\]{}]/g, '');
+  const verses = song.extraVerses.verses.map(({ number, lines }) => ['[[Verse ' + number + ']]', ...lines.map(clean)].join('\n'));
+  return song.text.replace(/\n?--END MUSIC--/, '\n\n' + verses.join('\n\n') + '\n--END MUSIC--');
+}
+
 function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
   fs.mkdirSync(dir, { recursive: true });
   if (/\[[^\]\r\n]+:\s*\d+\.\d+\s*\]/.test(song.text) && !app.syntax.parseChordToken('C:0.5')?.beats) {
-    throw new Error(song.id + ': update the pinned ChordMusic converter to publish fractional chord lengths.');
+    throw new Error(song.id + ': half-beat chord lengths need ChordMusic 5.17.0 or later. Update the pinned commit.');
   }
-  const ir = app.parse(song.text, { useDelimiters: true, rhythmEnabled: true, tablatureEnabled: true });
+  const parseOptions = { useDelimiters: true, rhythmEnabled: true, tablatureEnabled: true };
+  const ir = app.parse(song.text, parseOptions);
+  // Every chart must read cleanly in ChordMusic: a warning there is a chord or line the app drops
+  const warnings = ir.flatMap((node) => node.warnings || []);
+  if (warnings.length) throw new Error(song.id + ': ChordMusic reports ' + warnings.join(' '));
   const header = app.header.readSongHeader(song.text);
   const { slots } = app.schedule.songSlots(ir, { beatsPerBar: header.beats || song.settings.song.beats_per_bar || 4 });
   const chordNames = [...new Set(slots.filter((slot) => slot.chord && !slot.rest).map((slot) => slot.chord))];
   if (!chordNames.length) throw new Error(song.id + ': no playable chords.');
+  const level = chordLevel(chordNames);
   const sourceNames = song.links.map(({ label, url }) => label + ' | ' + url);
   const alternateLabel = (song.arrangementLabel || song.id).replace(/[/\\:*?"<>|\x00-\x1f]/g, '').trim() || song.id;
   const downloadTitle = song.id === group.id || group.arrangements.length === 1 ? song.title : `${song.title} (${alternateLabel})`;
@@ -146,6 +180,7 @@ function publishSong(song, group, app, output) {
     id: song.id, ...identity, title: song.title, by: song.by, label: song.arrangementLabel || song.arrangement,
     key: song.settings.song.key === 'auto' ? null : song.settings.song.key || null,
     time: header.time || null, tempo: header.tempo || song.settings.song.tempo || null,
+    chordLevel: level.id,
     page: base + 'index.html', chordPro: base + song.id + '.chordpro', chordMusic: base + song.id + '.zip',
     source: { credit: song.credit, arrangement: song.arrangement, links: song.links, licence: song.settings.song.licence,
       ...(song.sourceFile ? { file: song.sourceFile } : {}),
@@ -182,15 +217,21 @@ function publishSong(song, group, app, output) {
   const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>';
   const conversion = song.conversionNotes?.length ? '<section><h2>Notes on this conversion</h2><ul>'
     + song.conversionNotes.map((note) => '<li>' + esc(note) + '</li>').join('') + '</ul></section>' : '';
-  const extra = song.extraVerses ? '<section><h2>Additional verses</h2>'
-    + '<p>Follow the same tune for each verse. <a href="' + esc(song.extraVerses.book) + '">Printed anthology</a></p>'
-    + song.extraVerses.verses.map(({ number, lines }) => '<h3>Verse ' + number + '</h3><p>'
-      + lines.map(esc).join('<br>') + '</p>').join('') + '</section>' : '';
-  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + versions + '<p class="actions">'
+  // The chord sheet on screen: the chart, then any extra verses from the printed anthology as
+  // sections of their own (sung to the same tune). The Copy button copies this text, ready to
+  // paste into ChordMusic.
+  const sheetText = sheetWithVerses(song);
+  const sheetIr = sheetText === song.text ? ir : app.parse(sheetText, parseOptions);
+  const verseNote = song.extraVerses ? '<p class="muted">Verses ' + song.extraVerses.verses.map(({ number }) => number).join(', ')
+    + ' are from the <a href="' + esc(song.extraVerses.book) + '">printed anthology</a>. Sing them to the same tune.</p>' : '';
+  const copyText = '<script type="text/plain" id="sheet-text">' + sheetText.replace(/<\//g, '<\\/') + '</script>';
+  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>'
+    + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + versions + '<p class="actions">'
     + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
-    + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><h2>Chord sheet</h2><div class="sheet">'
-    + app.html(ir, { diagrams: { enable: false } }) + '</div></section>'
-    + diagrams(chordNames, app) + extra + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
+    + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><div class="sheet-head"><h2>Chord sheet</h2>'
+    + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
+    + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
+    + diagrams(chordNames, app) + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
     + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + conversion + data;
   fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
   return entry;
@@ -204,13 +245,16 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
   const works = groups.map((group) => {
     const { id, title, by, alternateTitles } = group;
     const arrangements = group.arrangements.map((song) => publishSong(song, group, app, output));
-    return { id, title, by, alternateTitles, page: arrangements[0].page, arrangements };
+    return { id, title, by, alternateTitles, page: arrangements[0].page, chordLevel: arrangements[0].chordLevel, arrangements };
   });
   const entries = works.flatMap((work) => work.arrangements);
   const items = works.map((work) => '<li data-song="' + esc([work.title, work.by, ...work.alternateTitles].join(' ')) + '"><div class="row">'
     + '<a class="song-title" href="' + work.page + '">' + esc(work.title) + '</a><span>'
-    + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by)) + '</span></div></li>').join('\n');
+    + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by))
+    + ' · ' + esc(LEVEL_LABELS[work.chordLevel]) + '</span></div></li>').join('\n');
   const main = '<h1>Public-domain songs</h1><p class="lead">Browse chord sheets for guitar and ukulele. Read them online or download them in ChordPro or ChordMusic format.</p>'
+    + '<p class="muted">A song is here only when it is out of copyright in the UK, where the songbook is made, and in the US, where it is hosted. '
+    + 'If you think a song shouldn\'t be here, <a href="https://github.com/markbeachill/chordmusic-songs/issues">tell us on GitHub</a> and it will be taken down.</p>'
     + '<label for="filter">Find a song</label><input id="filter" type="search" placeholder="Song title or writer">'
     + '<p id="count" class="muted" aria-live="polite">' + works.length + ' songs</p><ul class="catalogue">' + items + '</ul>';
   fs.writeFileSync(path.join(output, 'index.html'), page('Public-domain songs | ChordMusic Songbook', main));
@@ -223,4 +267,4 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
 }
 
 if (require.main === module) console.log('Published ' + build().length + ' songs to dist/.');
-module.exports = { build, appModules, readSong, validId, publicNotes, publishSong };
+module.exports = { build, appModules, appFolder, chordLevel, sheetWithVerses, readSong, validId, publicNotes, publishSong };

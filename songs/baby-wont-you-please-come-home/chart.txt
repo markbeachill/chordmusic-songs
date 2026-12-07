@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[Ab:2]Baby, won't you [C7:2]please come home? [F7:4][Bb7:8]'Cause your mama's all alone.
-[Eb7:3]I have tried [Edim:1]in [Fm:4]vain never no [Bb7:2]more to [Bb7b5:2]call your name. [Eb7:3][Ebaug:1]
-[Ab:2]When you left, you [C7:2]broke my [F7:4]heart, be[Bbm:2.5]cause I never thought [Db7:1.5]we'd [C7:4]part. Ev'ry
-[Db:2]hour in the day [E7:2]you will [Ab:0.5]hear [C7:1]me [F7:2.5]say, [Bb7:2]"Baby, won't you [Eb7:2]please come home?" [Ab:4]
---END MUSIC--

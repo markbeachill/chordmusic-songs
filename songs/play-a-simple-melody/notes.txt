@@ -1,2 +1,0 @@
-Uses the lead-sheet part with chord symbols.
-No usable opening tempo. Playback uses your default.

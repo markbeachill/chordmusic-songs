@@ -72,7 +72,14 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   assert.deepEqual(catalogue.songs[0].arrangements.map((entry) => entry.id), [id, other]);
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /New Britain[^>]*">.*2 arrangements/);
   assert.match(fs.readFileSync(path.join(out, entries[0].page), 'utf8'), /\.\.\/amazing-grace-second\/index\.html/);
-  assert.match(fs.readFileSync(path.join(out, entries[1].page), 'utf8'), /<h2>Additional verses<\/h2>.*A made-up line\./);
+  const versePage = fs.readFileSync(path.join(out, entries[1].page), 'utf8');
+  // The extra verse is part of the chord sheet on screen, and of the text the Copy button copies
+  const sheet = versePage.match(/<div class="sheet">([^]*?)<\/div><script type="text\/plain" id="sheet-text">([^]*?)<\/script>/);
+  assert.ok(sheet, 'the sheet and its copy text');
+  assert.match(sheet[1], /Verse 2[^]*A&nbsp;made-up&nbsp;line\./);
+  assert.match(sheet[2], /\[\[Verse 2\]\]\nA made-up line\.\n--END MUSIC--/);
+  assert.match(versePage, /<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet<\/button>/);
+  assert.doesNotMatch(versePage, /<h2>Additional verses<\/h2>/);
   const portable = fs.readFileSync(path.join(out, entries[1].chordPro), 'utf8');
   assert.match(portable, /^\{start_of_verse: Verse 2\}\nA made-up line\.\n\{end_of_verse\}$/m);
   assert.doesNotMatch(portable, /^# A made-up line\.$/m);
@@ -113,4 +120,21 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   assert.throws(() => prepareUpdate(oldExport, {}, root, app), /--arrangement/);
   const latest = readSong(root, other).revision;
   assert.equal(prepareUpdate(oldExport, { arrangement: other, baseRevision: latest }, root, app).id, other);
+});
+
+test('chord levels tell easy songs from jazz harmony', () => {
+  const { chordLevel } = require('./build.cjs');
+  assert.equal(chordLevel(['C', 'F', 'G7', 'Am', 'D/F#']).id, 'easy');
+  assert.equal(chordLevel(['C', 'F', 'G7', 'Fmaj7', 'Csus4']).id, 'some');
+  assert.equal(chordLevel(['Cm', 'Gb7', 'Fm7b5', 'Bb7b9', 'Edim7']).id, 'jazz');
+});
+
+test('a chart ChordMusic warns about stops the build', (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-warning-'));
+  t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
+  const root = path.join(temp, 'songs');
+  fs.cpSync(path.join(__dirname, 'songs', 'amazing-grace'), path.join(root, 'amazing-grace'), { recursive: true });
+  const chart = path.join(root, 'amazing-grace', 'chart.txt');
+  fs.writeFileSync(chart, fs.readFileSync(chart, 'utf8').replace('--END MUSIC--', '[G:0]oops\n--END MUSIC--'));
+  assert.throws(() => build(path.join(temp, 'site'), root), /amazing-grace: ChordMusic reports .*\[G:0\]/);
 });

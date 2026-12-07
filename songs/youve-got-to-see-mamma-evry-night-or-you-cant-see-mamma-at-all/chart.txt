@@ -1,7 +1,0 @@
---START MUSIC--
-{time: 4/4}
-[N.C.:1.5]You've got to {4/4}[C:2]see [Gaug:2]Mamma [C:2]ev'ry night, [A7:2]Or you [D7:2]can't see [G7:2]Mamma at all, [C:2][Ebdim:1]You've [G7/D:1]got to
-[C:2]kiss [Gaug:2]Mamma, [C:3]treat her right, [Eb7:1]Or she [G/D:1]won't [E7/G#:1]be [D7:2]home when you call. [G:1][Gdim:1][G7:2]
-[C7:8]If you want my company, [F7:7]You can't fifty fifty me. You've [Gaug:1]got to
-[C:2]see [Gaug:2]Mamma [C:2]ev'ry night, [A7:2]Or you [D7:2]can't see [G7:2]Mamma at all. [C:2.5]
---END MUSIC--
