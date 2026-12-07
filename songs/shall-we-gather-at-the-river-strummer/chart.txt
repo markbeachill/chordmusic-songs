@@ -3,9 +3,41 @@
 {tempo: 92}
 {D-DU-UDU}
 
-[[Verse]]
+[[Verse 1]]
 [Dx2]Shall we gather at the river, [A7x2]where bright angel feet have trod,
 [Dx2]With its crystal tide forever flowing [A7]by the throne of [D]God?
+
+[[Chorus]]
+[G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;
+[G]Gather with the saints at the [D]river that [A7]flows by the throne of [D]God.
+
+[[Verse 2]]
+[Dx2]On the margin of the river, [A7x2]washing up its silver spray,
+[Dx2]We will walk and worship ever, all the [A7]happy golden [D]day.
+
+[[Chorus]]
+[G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;
+[G]Gather with the saints at the [D]river that [A7]flows by the throne of [D]God.
+
+[[Verse 3]]
+[Dx2]Ere we reach the shining river, [A7x2]lay we every burden down;
+[Dx2]Grace our spirits will deliver, and pro[A7]vide a robe and [D]crown.
+
+[[Chorus]]
+[G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;
+[G]Gather with the saints at the [D]river that [A7]flows by the throne of [D]God.
+
+[[Verse 4]]
+[Dx2]At the smiling of the river, [A7x2]mirror of the Saviour's face,
+[Dx2]Saints whom death will never sever, lift their [A7]songs of saving [D]grace.
+
+[[Chorus]]
+[G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;
+[G]Gather with the saints at the [D]river that [A7]flows by the throne of [D]God.
+
+[[Verse 5]]
+[Dx2]Soon we'll reach the shining river, [A7x2]soon our pilgrimage will cease;
+[Dx2]Soon our happy hearts will quiver with the [A7]melody of [D]peace.
 
 [[Chorus]]
 [G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;

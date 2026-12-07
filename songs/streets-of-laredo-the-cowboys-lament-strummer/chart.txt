@@ -3,6 +3,7 @@
 {tempo: 108}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]As {3/4}[D]I walked [G]out in the [D]streets of Lar[A7]edo, As
 [Bm]I walked [A]out in Lar[D]edo one [A7]day, I
 [D]spied a young [G]cowboy all [D]wrapped in white [A]linen, All
@@ -11,4 +12,64 @@
 [D]Play the dead [Bm]march as you [Em]carry me a[A7]long; Take me
 [D]to the green [D7]valley, [Gx2]lay the sod o'er me,
 [Dx2]I'm a young cowboy, and I [A7]know I've done [D:2]wrong."
+
+[[Verse 2]]
+[D:1]"I [D]see by your [G]outfit that [D]you are a [A7]cowboy," These
+[Bm]words he did [A]say as I [D]boldly stepped [A7]by. "Come
+[D]sit down be[G]side me and [D]hear my sad [A]story; I was
+[Bm]shot in the [Em]breast and I [A7]know I must [D]die. "Let
+[Dx2]sixteen gamblers come [Gx2]handle my coffin, Let
+[D]sixteen [Bm]cowboys come [Em]sing me a [A7]song, Take me
+[D]to the grave[D7]yard and [Gx2]lay the sod o'er me, For
+[Dx2]I'm a poor cowboy and I [A7]know I've done [D:2]wrong.
+
+[[Verse 3]]
+[D:1]"My [D]friends and re[G]lations, they [D]live in the [A7]Nation, They
+[Bm]know not where [A]their boy has [D]gone. [A7]He
+[D]first came to [G]Texas and [D]hired to a [A]ranchman, Oh,
+[Bm]I'm a young [Em]cowboy and I [A7]know I've done [D]wrong. "Go
+[Dx2]write a letter to my [Gx2]gray-haired mother, And
+[D]carry the [Bm]same to my [Em]sister so [A7]dear; But
+[D]not a word [D7]of this [Gx2]shall you mention When a
+[Dx2]crowd gathers round you my [A7]story to [D:2]hear.
+
+[[Verse 4]]
+[D:1]"Then [D]beat your drum [G]lowly and [D]play your fife [A7]slowly,
+[Bm]Beat the Dead [A]March as you [D]carry me a[A7]long; We
+[D]all love our [G]cowboys so [D]young and so [A]handsome, We
+[Bm]all love our [Em]cowboys al[A7]though they've done [D]wrong. "There
+[Dx2]is another more [Gx2]dear than a sister,
+[D]She'll bitterly [Bm]weep when she [Em]hears I am [A7]gone. There is
+[D]another [D7]who will [Gx2]win her affections, For
+[Dx2]I'm a young cowboy and they [A7]say I've done [D:2]wrong.
+
+[[Verse 5]]
+[D:1]"Go [D]gather a[G]round you a [D]crowd of young [A7]cowboys, And
+[Bm]tell them the [A]story of [D]this my sad [A7]fate; Tell
+[D]one and the [G]other be[D]fore they go [A]further To
+[Bm]stop their wild [Em]roving be[A7]fore 'tis too [D]late. "Oh,
+[Dx2]muffle your drums, then [Gx2]play your fifes merrily;
+[D]Play the Dead [Bm]March as you [Em]go a[A7]long. And
+[D]fire your [D7]guns right [Gx2]over my coffin; There
+[Dx2]goes an unfortunate [A7]boy to his [D:2]home.
+
+[[Verse 6]]
+[D:1]"It was [D]once in the [G]saddle I [D]used to go [A7]dashing, It was
+[Bm]once in the [A]saddle I [D]used to go [A7]gay;
+[D]First to the [G]dram-house, [D]then to the [A]card-house, Got
+[Bm]shot in the [Em]breast, I am [A7]dying to[D]day. "Get
+[Dx2]six jolly cowboys to [Gx2]carry my coffin; Get
+[D]six pretty [Bm]maidens to [Em]bear up my [A7]pall. Put
+[D]bunches of [D7]roses all [Gx2]over my coffin, Put
+[Dx2]roses to deaden the [A7]clods as they [D:2]fall.
+
+[[Verse 7]]
+[D:1]"Then [D]swing your rope [G]slowly and [D]rattle your spurs [A7]lowly, And
+[Bm]give a wild [A]whoop as you [D]carry me a[A7]long; And
+[D]in the grave [G]throw me and [D]roll the sod [A]o'er me, For
+[Bm]I'm a young [Em]cowboy and I [A7]know I've done [D]wrong. "Go
+[Dx2]bring me a cup, a [Gx2]cup of cold water, To
+[D]cool my parched [Bm]lips," the [Em]cowboy [A7]said; Be-
+[D]fore I turned, the [D7]spirit had [Gx2]left him And
+[Dx2]gone to its Giver,—the [A7]cowboy was [D:2]dead.
 --END MUSIC--

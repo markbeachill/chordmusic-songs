@@ -3,10 +3,73 @@
 {tempo: 96}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]Oh, {3/4}[G]give me a [G7]home where the [C]buffalo [Cm]roam, And the
 [G]deer and the [A7]antelope [D]play, [D7]Where
 [G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
 [G]skies are not [D7]cloudy all [G]day. [D7]
+
+[[Chorus]]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+
+[[Verse 2]]
+[G:1]Where the [G]air is so [G7]pure, the [C]zephyrs so [Cm]free, The
+[G]breezes so [A7]balmy and [D]light, [D7]That I
+[G]would not ex[G7]change my [C]home on the [Cm]range For
+[G]all of the [D7]cities so [G]bright. [D7]
+
+[[Chorus]]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+
+[[Verse 3]]
+[G:1]How [G]often at [G7]night when the [C]heavens are [Cm]bright With the
+[G]light from the [A7]glittering [D]stars, [D7]Have I
+[G]stood here a[G7]mazed and [C]asked as I [Cm]gazed If their
+[G]glory ex[D7]ceeds that of [G]ours. [D7]
+
+[[Chorus]]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+
+[[Verse 4]]
+[G:1]Oh, I [G]love these wild [G7]flowers in this [C]dear land of [Cm]ours, The
+[G]curlew I [A7]love to hear [D]scream, [D7]And I
+[G]love the white [G7]rocks and the [C]antelope [Cm]flocks That
+[G]graze on the [D7]mountain-tops [G]green. [D7]
+
+[[Chorus]]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+
+[[Verse 5]]
+[G:1]Oh, [G]give me a [G7]land where the [C]bright diamond [Cm]sand Flows
+[G]leisurely [A7]down the [D]stream; [D7]Where the
+[G]graceful white [G7]swan goes [C]gliding a[Cm]long Like a
+[G]maid in a [D7]heavenly [G]dream. [D7]
+
+[[Chorus]]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+
+[[Verse 6]]
+[G:1]Then I [G]would not ex[G7]change my [C]home on the [Cm]range, Where the
+[G]deer and the [A7]antelope [D]play; [D7]Where
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word And the
+[G]skies are not [D7]cloudy all [G]day. [D7]
+
+[[Chorus]]
 [G]Home, [D7]home on the [Gx2]range, Where the
 [G]deer and the [A7]antelope [D]play, [D7]And
 [G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
