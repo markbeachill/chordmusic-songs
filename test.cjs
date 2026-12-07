@@ -12,6 +12,8 @@ test('every download carries the chart and credits and each page and catalogue l
   const songs = build(out);
   const { zip } = appModules();
   const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue.json'), 'utf8'));
+  const css = fs.readFileSync(path.join(out, 'site.css'), 'utf8');
+  const diagramStyles = css.match(/\.diagram-grid\s*\{([^}]+)\}/)[1];
   assert.deepEqual(catalogue.songs, songs);
   assert.ok(songs.length >= 20);
   assert.ok(new Set(songs.map(({ revision }) => revision)).size === songs.length);
@@ -19,6 +21,10 @@ test('every download carries the chart and credits and each page and catalogue l
     const read = (name) => fs.readFileSync(path.join(out, name), 'utf8');
     const page = read(song.page);
     for (const id of ['soprano', 'baritone', 'guitar']) assert.ok(page.includes('data-instrument="' + id + '"'));
+    const diagram = page.match(/<div class="chord-diagram"[^>]*>(<svg[^]*?<\/svg>)/);
+    assert.ok(diagram, song.title + ' has a chord diagram');
+    const diagramVariables = new Set([...diagram[1].matchAll(/var\((--[\w-]+)\)/g)].map(([, name]) => name));
+    for (const name of diagramVariables) assert.ok(diagramStyles.includes(name + ':'), 'Missing diagram style ' + name);
     assert.match(page, /Sources and credits/);
     const portable = read(song.chordPro);
     assert.match(portable, /\{title:/);
