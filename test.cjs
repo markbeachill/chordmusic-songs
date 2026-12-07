@@ -114,3 +114,20 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   const latest = readSong(root, other).revision;
   assert.equal(prepareUpdate(oldExport, { arrangement: other, baseRevision: latest }, root, app).id, other);
 });
+
+test('chord levels tell easy songs from jazz harmony', () => {
+  const { chordLevel } = require('./build.cjs');
+  assert.equal(chordLevel(['C', 'F', 'G7', 'Am', 'D/F#']).id, 'easy');
+  assert.equal(chordLevel(['C', 'F', 'G7', 'Fmaj7', 'Csus4']).id, 'some');
+  assert.equal(chordLevel(['Cm', 'Gb7', 'Fm7b5', 'Bb7b9', 'Edim7']).id, 'jazz');
+});
+
+test('a chart ChordMusic warns about stops the build', (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-warning-'));
+  t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
+  const root = path.join(temp, 'songs');
+  fs.cpSync(path.join(__dirname, 'songs', 'amazing-grace'), path.join(root, 'amazing-grace'), { recursive: true });
+  const chart = path.join(root, 'amazing-grace', 'chart.txt');
+  fs.writeFileSync(chart, fs.readFileSync(chart, 'utf8').replace('--END MUSIC--', '[G:0]oops\n--END MUSIC--'));
+  assert.throws(() => build(path.join(temp, 'site'), root), /amazing-grace: ChordMusic reports .*\[G:0\]/);
+});

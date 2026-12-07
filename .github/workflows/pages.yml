@@ -18,14 +18,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: markbeachill/chordmusic
-          ref: eb85bd3c27f91ea7d9bb9d3e0dc871c795746d5e
+          # ChordMusic 5.17.0 (markbeachill/chordmusic PR #1): reads half-beat chords and 9/8, 12/8.
+          # Move this to the merge commit (or a release tag) once that PR is merged.
+          ref: 108f26c0965073d5ff73cde8828ce78283fb52e7
           path: chordmusic-app
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: git -C chordmusic-app apply "$GITHUB_WORKSPACE/chordmusic-converter.patch"
       - run: npm ci --omit=dev --prefix chordmusic-app
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_import_songs
       - run: npm test
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

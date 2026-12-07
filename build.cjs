@@ -13,10 +13,31 @@ const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) =>
 const slurp = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
+// How hard the chords are, for players choosing a song: plain major, minor and seventh chords
+// (and their slash chords), a few harder ones (sus, 6, maj7, dim…), or jazz harmony throughout.
+const EASY_CHORD = /^[A-G][#b]?(m|7|m7)?$/;
+const JAZZ_CHORD = /(b5|#5|b9|#9|9|11|13|m7b5|ø|dim7|aug|\+)/;
+const LEVEL_LABELS = { easy: 'Easy chords', some: 'Some harder chords', jazz: 'Jazz chords' };
+function chordLevel(names) {
+  const bases = names.map((name) => String(name).split('/')[0]);
+  const jazz = bases.filter((name) => JAZZ_CHORD.test(name.replace(/^[A-G][#b]?/, ''))).length;
+  const hard = bases.filter((name) => !EASY_CHORD.test(name)).length;
+  if (jazz >= 3 || jazz > bases.length / 4) return { id: 'jazz', label: 'Jazz chords' };
+  if (hard) return { id: 'some', label: 'Some harder chords' };
+  return { id: 'easy', label: 'Easy chords' };
+}
 const validId = (id) => typeof id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
 
+// The ChordMusic checkout: CHORDMUSIC_SOURCE, or chordmusic-app here (as GitHub builds it), or a
+// chordmusic folder beside this one (as on Mark's PC: cowork\chordmusic\chordmusic and \chordmusic-songs)
+function appFolder() {
+  if (process.env.CHORDMUSIC_SOURCE) return path.resolve(process.env.CHORDMUSIC_SOURCE);
+  const candidates = [path.join(root, 'chordmusic-app'), path.join(root, '..', 'chordmusic')];
+  return candidates.find((folder) => fs.existsSync(path.join(folder, 'src', 'chordpro.js'))) || candidates[0];
+}
+
 function appModules() {
-  const app = path.resolve(process.env.CHORDMUSIC_SOURCE || path.join(root, 'chordmusic-app'));
+  const app = appFolder();
   if (!fs.existsSync(path.join(app, 'src', 'chordpro.js'))) {
     throw new Error('Set CHORDMUSIC_SOURCE to a ChordMusic checkout with its dependencies installed. See README.md.');
   }
@@ -130,13 +151,17 @@ function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
   fs.mkdirSync(dir, { recursive: true });
   if (/\[[^\]\r\n]+:\s*\d+\.\d+\s*\]/.test(song.text) && !app.syntax.parseChordToken('C:0.5')?.beats) {
-    throw new Error(song.id + ': update the pinned ChordMusic converter to publish fractional chord lengths.');
+    throw new Error(song.id + ': half-beat chord lengths need ChordMusic 5.17.0 or later. Update the pinned commit.');
   }
   const ir = app.parse(song.text, { useDelimiters: true, rhythmEnabled: true, tablatureEnabled: true });
+  // Every chart must read cleanly in ChordMusic: a warning there is a chord or line the app drops
+  const warnings = ir.flatMap((node) => node.warnings || []);
+  if (warnings.length) throw new Error(song.id + ': ChordMusic reports ' + warnings.join(' '));
   const header = app.header.readSongHeader(song.text);
   const { slots } = app.schedule.songSlots(ir, { beatsPerBar: header.beats || song.settings.song.beats_per_bar || 4 });
   const chordNames = [...new Set(slots.filter((slot) => slot.chord && !slot.rest).map((slot) => slot.chord))];
   if (!chordNames.length) throw new Error(song.id + ': no playable chords.');
+  const level = chordLevel(chordNames);
   const sourceNames = song.links.map(({ label, url }) => label + ' | ' + url);
   const alternateLabel = (song.arrangementLabel || song.id).replace(/[/\\:*?"<>|\x00-\x1f]/g, '').trim() || song.id;
   const downloadTitle = song.id === group.id || group.arrangements.length === 1 ? song.title : `${song.title} (${alternateLabel})`;
@@ -146,6 +171,7 @@ function publishSong(song, group, app, output) {
     id: song.id, ...identity, title: song.title, by: song.by, label: song.arrangementLabel || song.arrangement,
     key: song.settings.song.key === 'auto' ? null : song.settings.song.key || null,
     time: header.time || null, tempo: header.tempo || song.settings.song.tempo || null,
+    chordLevel: level.id,
     page: base + 'index.html', chordPro: base + song.id + '.chordpro', chordMusic: base + song.id + '.zip',
     source: { credit: song.credit, arrangement: song.arrangement, links: song.links, licence: song.settings.song.licence,
       ...(song.sourceFile ? { file: song.sourceFile } : {}),
@@ -186,7 +212,8 @@ function publishSong(song, group, app, output) {
     + '<p>Follow the same tune for each verse. <a href="' + esc(song.extraVerses.book) + '">Printed anthology</a></p>'
     + song.extraVerses.verses.map(({ number, lines }) => '<h3>Verse ' + number + '</h3><p>'
       + lines.map(esc).join('<br>') + '</p>').join('') + '</section>' : '';
-  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + versions + '<p class="actions">'
+  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>'
+    + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + versions + '<p class="actions">'
     + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
     + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><h2>Chord sheet</h2><div class="sheet">'
     + app.html(ir, { diagrams: { enable: false } }) + '</div></section>'
@@ -204,12 +231,13 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
   const works = groups.map((group) => {
     const { id, title, by, alternateTitles } = group;
     const arrangements = group.arrangements.map((song) => publishSong(song, group, app, output));
-    return { id, title, by, alternateTitles, page: arrangements[0].page, arrangements };
+    return { id, title, by, alternateTitles, page: arrangements[0].page, chordLevel: arrangements[0].chordLevel, arrangements };
   });
   const entries = works.flatMap((work) => work.arrangements);
   const items = works.map((work) => '<li data-song="' + esc([work.title, work.by, ...work.alternateTitles].join(' ')) + '"><div class="row">'
     + '<a class="song-title" href="' + work.page + '">' + esc(work.title) + '</a><span>'
-    + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by)) + '</span></div></li>').join('\n');
+    + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by))
+    + ' · ' + esc(LEVEL_LABELS[work.chordLevel]) + '</span></div></li>').join('\n');
   const main = '<h1>Public-domain songs</h1><p class="lead">Browse chord sheets for guitar and ukulele. Read them online or download them in ChordPro or ChordMusic format.</p>'
     + '<label for="filter">Find a song</label><input id="filter" type="search" placeholder="Song title or writer">'
     + '<p id="count" class="muted" aria-live="polite">' + works.length + ' songs</p><ul class="catalogue">' + items + '</ul>';
@@ -223,4 +251,4 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
 }
 
 if (require.main === module) console.log('Published ' + build().length + ' songs to dist/.');
-module.exports = { build, appModules, readSong, validId, publicNotes, publishSong };
+module.exports = { build, appModules, appFolder, chordLevel, readSong, validId, publicNotes, publishSong };

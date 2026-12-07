@@ -1,10 +1,10 @@
 --START MUSIC--
 {time: 4/4}
-[N.C.:1]Ack, {4/4}[Dm:6]värmeland, du skö[A7:2]na, du [Dm:2]här [Gm7:1]li[C7:1]ga [F:4]land, du
-[A7:4]krona bland [Dm:4]Svearikets [A7:4]län [Dm:4]der. Och
-[Dm:6]kommer jag än mitt i [A7:2]det för[Dm:2]lo [Gm7:1]va[C7:1]de [F:4]land, till
-[A7:4]Värmland jag [Dm:4]ändock åter[A7:4]vän [Dm:4]der. Ja,
-[F:4]där vill jag [C7:4]le va, ja, [Dm:4]där vill jag [A7:4]dö. Om
+[N.C.:1]Ack, {4/4}[Dm:6]Värmeland, du skö[A7:2]na, du [Dm:2]här[Gm7:1]li[C7:1]ga [F:4]land, du
+[A7:4]krona bland [Dm:4]Svearikets [A7:4]län[Dm:4]der. Och
+[Dm:6]kommer jag än mitt i [A7:2]det för[Dm:2]lo[Gm7:1]va[C7:1]de [F:4]land, till
+[A7:4]Värmland jag [Dm:4]ändock åter[A7:4]vän[Dm:4]der. Ja,
+[F:4]där vill jag [C7:4]leva, ja, [Dm:4]där vill jag [A7:4]dö. Om
 [Dm:6]en gång ifrån Värm[A7:2]land jag [Dm:2]tager [Gm7:1]mig [C7:1]en [F:4]man, så
-[A7:4]vet jag att [Dm:4]aldrig jag mig [A7:4]ån [Dm:3]grar.
+[A7:4]vet jag att [Dm:4]aldrig jag mig [A7:4]ån[Dm:3]grar.
 --END MUSIC--

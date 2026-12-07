@@ -1,5 +1,5 @@
 --START MUSIC--
 {time: 4/4}
-[N.C.:0.5]A{4/4}[Bb:4]loha 'oe, a[F:4]loha 'oe E ke [C7:4]onano na noho ika [F:4]lipo A
+[N.C.:0.5]A{4/4}[Bb:4]loha 'oe, a[F:4]loha 'oe E ke [C7:4]onaona noho i ka [F:4]lipo A
 [Bb:4]fond embrace, A [F:4]ho'i a'e au Un[C7:4]til we meet a[F:4]gain.
 --END MUSIC--
