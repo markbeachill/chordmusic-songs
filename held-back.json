@@ -603,6 +603,48 @@
       "by": "Conrad/Rose",
       "sourceFile": "YOU_VE GOT TO SEE MAMMA EV_RY NIGHT (or you can_t see Mamma at all).xml",
       "reason": "Still in UK copyright: Billy Rose (1966)"
+    },
+    {
+      "id": "she-is-ma-daisy",
+      "title": "She Is Ma Daisy",
+      "by": "Lauder/Lauder & Harper",
+      "sourceFile": "SHE IS MA DAISY.xml",
+      "reason": "Doubtful on the UK rule: J. D. Harper (writer of the music); Mark chose to remove it on 7 Dec 2026"
+    },
+    {
+      "id": "therell-be-some-changes-made",
+      "title": "There’Ll Be Some Changes Made",
+      "by": "Overstreet/Higgins",
+      "sourceFile": "THERE_LL BE SOME CHANGES MADE.xml",
+      "reason": "Doubtful on the UK rule: Higgins; Mark chose to remove it on 7 Dec 2026"
+    },
+    {
+      "id": "i-dont-want-to-play-in-your-yard",
+      "title": "I Don’T Want To Play In Your Yard",
+      "by": "Petrie/Wingate",
+      "sourceFile": "I DON_T WANT TO PLAY IN YOUR YARD.xml",
+      "reason": "Doubtful on the UK rule: Philip Wingate; Mark chose to remove it on 7 Dec 2026"
+    },
+    {
+      "id": "three-oclock-in-the-morning",
+      "title": "Three O’Clock In The Morning",
+      "by": "Robledo/Terriss",
+      "sourceFile": "THREE O_CLOCK IN THE MORNING.xml",
+      "reason": "Doubtful on the UK rule: Dorothy Terriss; Mark chose to remove it on 7 Dec 2026"
+    },
+    {
+      "id": "macnamaras-band",
+      "title": "Macnamara’S Band",
+      "by": "O'Connor/Stamford, Latham, Carlson, Bonham",
+      "sourceFile": "MACNAMARA_S BAND.xml",
+      "reason": "Doubtful on the UK rule: one of the credited writers; Mark chose to remove it on 7 Dec 2026"
+    },
+    {
+      "id": "make-me-a-pallet-on-the-floor-atlanta-blues",
+      "title": "Make Me A Pallet On The Floor (Atlanta Blues)",
+      "by": "Traditional Blues",
+      "sourceFile": "MAKE ME A PALLET ON THE FLOOR (ATLANTA BLUES).xml",
+      "reason": "Held back on 7 Dec 2026: credited elsewhere to W. C. Handy's Atlanta Blues (1923; Handy died 1958), so possibly still in UK copyright; the UVA file says traditional"
     }
   ]
 }

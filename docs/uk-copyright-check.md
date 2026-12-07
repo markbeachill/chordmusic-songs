@@ -73,9 +73,11 @@ Death years are from my own knowledge, not looked up one by one. Check any you w
 | world-is-waiting-for-the-sunrise | Ernest Seitz (1978), Gene Lockhart (1957) |
 | youve-got-to-see-mamma-evry-night-or-you-cant-see-mamma-at-all | Billy Rose (1966) |
 
-## Still published, not sure: check these (19 songs)
+## Still published, not sure: check these (14 songs)
 
-buddy-boldens-blues (Jelly Roll Morton died 1941, but first published around 1939, so the US question matters), dark-eyes, three-oclock-in-the-morning (Dorothy Terriss), toot-toot-tootsie-goodbye (Ted Fiorito, 1971, is often credited), wang-wang-blues, when-hearts-are-young, ida-sweet-as-apple-cider (Eddie Munson), macnamaras-band, has-anybody-here-seen-kelly, lil-liza-jane (Ada de Lachau), she-is-ma-daisy (J. D. Harper), ta-ra-ra-boom-de-ay (Angelo Asher), taint-nobodys-bizness-if-i-do, therell-be-some-changes-made, to-a-wild-rose (lyricist Long), washington-and-lee-swing, you-tell-me-your-dream-ill-tell-you-mine, i-never-knew-i-could-love-anybody, i-dont-want-to-play-in-your-yard (Philip Wingate).
+buddy-boldens-blues (Jelly Roll Morton died 1941, but first published around 1939, so the US question matters), dark-eyes, toot-toot-tootsie-goodbye (Ted Fiorito, 1971, is often credited), wang-wang-blues, when-hearts-are-young, ida-sweet-as-apple-cider (Eddie Munson), has-anybody-here-seen-kelly, lil-liza-jane (Ada de Lachau), ta-ra-ra-boom-de-ay (Angelo Asher), taint-nobodys-bizness-if-i-do, to-a-wild-rose (lyricist Long), washington-and-lee-swing, you-tell-me-your-dream-ill-tell-you-mine, i-never-knew-i-could-love-anybody, .
+
+_Removed 7 Dec 2026 (Mark's decision): three-oclock-in-the-morning, macnamaras-band, she-is-ma-daisy, therell-be-some-changes-made, i-dont-want-to-play-in-your-yard, and make-me-a-pallet-on-the-floor-atlanta-blues (Handy question). They are now in held-back.json._
 
 ## Everything else
 
