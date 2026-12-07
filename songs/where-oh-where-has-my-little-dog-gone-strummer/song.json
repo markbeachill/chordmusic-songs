@@ -2,7 +2,7 @@
   "title": "Where Oh Where Has My Little Dog Gone",
   "by": "Septimus Winner",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: WHERE OH WHERE HAS MY LITTLE DOG GONE.xml.",
-  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
   "links": [
     {
       "label": "Find the original MusicXML on UVA Dataverse",
@@ -11,6 +11,10 @@
     {
       "label": "UVA dataset and CC0 source terms",
       "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–4 as printed in “Dutch Warbler”, Song Book of the Harvard Club of San Francisco (1909): mock-German dialect kept; its “Tra la” chorus is left out because the chart has no chorus",
+      "url": "https://archive.org/details/songbook00harvrich"
     }
   ],
   "sourceFile": "WHERE OH WHERE HAS MY LITTLE DOG GONE.xml",

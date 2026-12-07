@@ -3,8 +3,27 @@
 {tempo: 120}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]Oh {3/4}[F]where, oh [Dm]where has my [Gm]little dog [C7]gone? Oh
 [Gm]where, oh [C7]where can he [F]be? [C7]With his
 [F]ears cut [Dm]short and his [Gm]tail cut [C7]long, Oh
 [Gm]where, oh [C7]where can he [F:5]be?
+
+[[Verse 2]]
+[F:1]I [F]loves mine [Dm]lager, 'tish [Gm]very goot [C7]beer, Oh
+[Gm]where, oh [C7]where can he [F]be? [C7]But
+[F]mit no [Dm]money I [Gm]cannot drink [C7]here. Oh
+[Gm]where, oh [C7]where ish [F:5]he?
+
+[[Verse 3]]
+[F:1]A[F]cross the [Dm]ocean in [Gm]Garma[C7]nie, Oh
+[Gm]where, oh [C7]where can he [F]be? [C7]Der
+[F]deitcher's dog [Dm]ish der [Gm]best compa[C7]nie. Oh
+[Gm]where, oh [C7]where ish [F:5]he?
+
+[[Verse 4]]
+[F:1]Un [F]sasage ish [Dm]goot, bo[Gm]lonie, of [C7]course, Oh
+[Gm]where, oh [C7]where can he [F]be? [C7]Dey
+[F]makes um mit [Dm]dog und dey [Gm]makes em mit [C7]horse, I
+[Gm]guess dey [C7]makes em mit [F:5]he!
 --END MUSIC--
