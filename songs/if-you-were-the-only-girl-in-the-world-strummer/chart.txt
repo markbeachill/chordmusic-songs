@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 120}
+{tempo: 96}
 {D-DUDU}
 
 [N.C.:1]If {3/4}[C]you were the [A7]only [D7x2]girl in the world, And

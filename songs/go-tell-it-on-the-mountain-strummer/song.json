@@ -28,5 +28,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "go-tell-it-on-the-mountain",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

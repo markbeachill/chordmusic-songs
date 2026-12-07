@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 140}
+{tempo: 112}
 {D-DUDU}
 
 [Gx4]Daisy, Daisy,

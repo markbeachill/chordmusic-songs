@@ -28,5 +28,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "where-oh-where-has-my-little-dog-gone",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

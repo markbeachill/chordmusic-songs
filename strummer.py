@@ -401,6 +401,7 @@ def draft(song_id, force=False):
         "links": links,
         "arrangementLabel": LABEL,
         "songId": song_id,
+        "tempoSuggested": True,  # the tempo is a rule-based guess until someone has played it
         "main": True,  # the song list and catalogue open this one; the UVA chart stays as an arrangement
     })
     new.pop("conversionNotes", None)

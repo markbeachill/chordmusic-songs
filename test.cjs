@@ -185,6 +185,14 @@ test('a song page shows the ChordPro text, links to ChordMusic and ends with the
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   assert.match(page, /<details class="chordpro">[\s\S]*\{title: On Top Of Old Smoky\}/);
   assert.match(page, /id="chordpro-text"/);
-  assert.match(page, /href="https:\/\/markbeachill\.github\.io\/chordmusic\/app\/">Open ChordMusic/);
+  assert.match(page, /href="https:\/\/markbeachill\.github\.io\/chordmusic\/app\/#import=https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/on-top-of-old-smoky-strummer\/on-top-of-old-smoky-strummer\.zip">Play in ChordMusic/);
   assert.ok(page.indexOf('class="credit"') > page.indexOf('<details class="chordpro">'));
+});
+
+test('a Strummer page shows time, tempo (marked as suggested) and strum', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-timing-'));
+  const out = path.join(temp, 'site');
+  build(out, path.join(__dirname, 'songs'));
+  const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
+  assert.match(page, /Time 3\/4 \(3 beats a bar\) · Tempo 88 bpm \(suggested; adjust to taste\) · Strum D-DUDU/);
 });

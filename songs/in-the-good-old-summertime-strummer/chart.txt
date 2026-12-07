@@ -1,6 +1,6 @@
 --START MUSIC--
 {time: 3/4}
-{tempo: 132}
+{tempo: 108}
 {D-DUDU}
 
 [N.C.:1]In the {3/4}[Bbx3]good old summertime, [Bb7]In the
