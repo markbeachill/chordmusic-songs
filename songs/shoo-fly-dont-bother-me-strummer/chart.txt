@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 112}
+{D-DU}
+
+[Fx2]Shoo, fly, don't bother me, [C7x2]Shoo, fly, don't bother me,
+[Fx2]Shoo, fly, don't bother me, [C7]For I belong to [F]somebody. I
+[Fx3]feel, I feel, I feel like a morning [C7]star, I
+[C7x3]feel, I feel, I feel like a morning [F]star. Oh,
+[Fx2]Shoo, fly, don't bother me, [C7x2]Shoo, fly, don't bother me,
+[Fx2]Shoo, fly, don't bother me, [C7]For I belong to [F]somebody.
+--END MUSIC--

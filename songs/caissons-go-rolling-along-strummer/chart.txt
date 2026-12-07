@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 100}
+{D-DU}
+
+[N.C.:1]Over {2/2}[Cx4]hill, over dale, We have hit the dusty trail, And those
+[G7x2]caissons go rolling a[Cx2]long. "Counter
+[Cx4]march! Right about!" Hear those wagon soldiers shout, While those
+[G7x2]caissons go rolling a[C]long. [G7]For it's
+[Cx2]Hi! Hi! Hee! in the [F]Field Artille[C]ry,
+[Am]Call off your [D7]numbers loud and [G7x2]strong, And where[C]e'er
+we [E7]go, [F]You will always [C]know That those
+[G7x2]caissons are rolling a[Cx2]long.
+--END MUSIC--

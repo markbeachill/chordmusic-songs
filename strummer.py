@@ -314,7 +314,9 @@ def uva_songs():
         if not meta_file.exists():
             continue
         meta = json.loads(meta_file.read_text(encoding="utf-8"))
-        if meta.get("arrangementLabel") == "UVA Anthology" and not folder.name.endswith(SUFFIX):
+        # a UVA chart that is already the second arrangement of a starter song is left alone:
+        # the starter chart is the strummable one
+        if meta.get("arrangementLabel") == "UVA Anthology" and not folder.name.endswith(SUFFIX) and not meta.get("songId"):
             yield folder.name, meta
 
 
@@ -335,8 +337,14 @@ def score(song_id):
                 verses=len(verses), time="%d/%d" % time_signature(text))
 
 
+def skipped():
+    """Songs left out of the queue for now, with why (strummer-skip.json)."""
+    path = ROOT / "strummer-skip.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def candidates():
-    done = {p.name[:-len(SUFFIX)] for p in SONGS.iterdir() if p.name.endswith(SUFFIX)}
+    done = {p.name[:-len(SUFFIX)] for p in SONGS.iterdir() if p.name.endswith(SUFFIX)} | set(skipped())
     rows = [score(song_id) for song_id, _ in uva_songs() if song_id not in done]
     return sorted(rows, key=lambda r: (r["score"], r["id"]))
 
@@ -344,6 +352,8 @@ def candidates():
 def draft(song_id, force=False):
     src = SONGS / song_id
     meta = json.loads((src / "song.json").read_text(encoding="utf-8"))
+    if meta.get("songId"):
+        raise ValueError(song_id + " is already an arrangement of " + meta["songId"] + "; draft from that song instead.")
     text = (src / "chart.txt").read_text(encoding="utf-8")
     dest = SONGS / (song_id + SUFFIX)
     if dest.exists() and not force:
