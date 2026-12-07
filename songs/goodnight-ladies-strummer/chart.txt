@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[Bbx3]Goodnight, ladies! Goodnight, [F7]ladies!
+[Bb]Goodnight, [Eb]ladies! We're [F7]going to leave you [Bb]now.
+
+[[Chorus]]
+[Bb]Merrily we roll along, [F7:2]Roll along, [Bb:6]roll along,
+Merrily we roll along, [F7:2]O'er the dark blue [Bb:2]sea.
+--END MUSIC--

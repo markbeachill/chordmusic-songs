@@ -1,0 +1,19 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 80}
+{D-DU}
+
+[[Verse 1]]
+[Cx4]There is a tavern in the town, in the town, And
+[Cx2]there my true love sits him [G7x2]down, sits him down And
+[Cx2]drinks his wine, as [Fx2]merry as can be, And
+[G7x2]never, never thinks of [Cx2]me. Fare thee
+
+[[Chorus]]
+[G7x2]well, for I must leave thee, Do not [Cx2]let the parting grieve thee, And re-
+[G7x2]member that the best of friends must [C:1]part, [F:1]must [C:2]part. A-
+[Cx4]dieu, adieu, kind friends, adieu, Yes, adieu, I
+[Cx2]can no longer stay with [G7x2]you, stay with you, I'll
+[Cx2]hang my heart on a [Fx2]weeping willow tree, Fare thee[G7x2]well,
+fare thee well, fare thee[Cx2]well!
+--END MUSIC--

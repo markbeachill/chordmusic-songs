@@ -1,0 +1,42 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[[Chorus]]
+[Gx2]Go tell it on the mountain, [D7]over the hills and [G:2]ev'ry[D7:2]where.
+[G:6]Go tell it on the moun[Em:2]tain that [D7]Jesus Christ is [G]born!
+
+[[Verse 1]]
+[G]In the time of [G7]David, [Am:2]some called [Cm:2]Him a [G]king; and
+[Em:2]if a [Am:2]child is [D]true born, Lord [Am]Jesus will hear him [D]sing. Oh!
+
+[[Chorus]]
+[Gx2]Go tell it on the mountain, [D7]over the hills and [G:2]ev'ry[D7:2]where.
+[G:6]Go tell it on the moun[Em:2]tain that [D7]Jesus Christ is [G]born!
+
+[[Verse 2]]
+[G]He made me a [G7]watchman, up[Am:2]on the [Cm:2]city [G]wall, An'
+[Em:2]if I [Am:2]am a [D]Christian, I [Am]am the least of [D]all. Oh!
+
+[[Chorus]]
+[Gx2]Go tell it on the mountain, [D7]over the hills and [G:2]ev'ry[D7:2]where.
+[G:6]Go tell it on the moun[Em:2]tain that [D7]Jesus Christ is [G]born!
+
+[[Verse 3]]
+[G]The shepherds kept their [G7]watching, O'er [Am:2]wand'ring [Cm:2]flock by [G]night; Be-
+[Em:2]hold! From [Am:2]out the [D]heavens, There [Am]shone a holy [D]light. Oh!
+
+[[Chorus]]
+[Gx2]Go tell it on the mountain, [D7]over the hills and [G:2]ev'ry[D7:2]where.
+[G:6]Go tell it on the moun[Em:2]tain that [D7]Jesus Christ is [G]born!
+
+[[Verse 4]]
+[G]And lo! When they had [G7]seen it, They [Am:2]all bowed [Cm:2]down and [G]prayed, Then
+[Em:2]traveled [Am:2]on to[D]gether, To [Am]where the Babe was [D]laid. Oh!
+
+[[Chorus]]
+[Gx2]Go tell it on the mountain, [D7]over the hills and [G:2]ev'ry[D7:2]where.
+[G:6]Go tell it on the moun[Em:2]tain that [D7]Jesus Christ is [G]born!
+
+--END MUSIC--

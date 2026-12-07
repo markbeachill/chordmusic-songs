@@ -1,0 +1,19 @@
+--START MUSIC--
+{time: 3/8}
+{tempo: 150}
+{D-U}
+
+[[Verse 1]]
+[D]Sul mare [A7x2]luccica l'astro d'ar[D]gento.
+[B7]Placida è [Em]l'onda, [A7]prospero è il [D]vento
+[D]Sul mare [A7x2]luccica l'astro d'ar[D]gento.
+[B7]Placida è [Em]l'onda, [A7]prospero è il [D]vento
+
+[[Chorus]]
+[D]Venite all'[A7x2]agile barchetta [D]mia;
+[D]Santa Lu[A7x2]cia! Santa Lu[D]cia.
+
+[[Chorus]]
+[D]Venite all'[A7x2]agile barchetta [D]mia;
+[D]Santa Lu[A7x2]cia! Santa Lu[D]cia.
+--END MUSIC--

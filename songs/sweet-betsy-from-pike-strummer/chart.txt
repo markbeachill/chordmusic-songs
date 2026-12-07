@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+{D-DUDU}
+
+[N.C.:1]Did you {3/4}[C]ever hear [G7x2]tell of Sweet Betsy from [C]Pike, who
+[C]crossed the wide [F]prairie with [G7x2]her lover Ike, With
+[C]two yoke of [Em]cattle and a [F]one-spotted [G7]hog, A
+[C]tall Shanghai [G7]rooster and an [F]old yellow [C:2]dog?
+--END MUSIC--

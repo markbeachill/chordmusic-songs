@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 66}
+{D-UD-U}
+
+[N.C.:2]As I {6/8}[D7x2]walk along the Bois de Boulogne with an [Gx2]independent air, You can
+[D7x2]hear the girls declare, "He must [G:9]be a millionaire." [E7:3]You can
+[Am]hear them sigh, and [D7]wish to die, You can [G]see them wink the [Em:3]other [E7:3]eye At the
+[Am]man who broke the [D7x2]bank at Monte Car[G:4]lo.
+--END MUSIC--

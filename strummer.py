@@ -226,6 +226,9 @@ def simplify(text):
             on_bar = ea >= bar0 and abs((ea - bar0) % beats) < 1e-6
             if on_bar and ed >= beats and abs(ed % beats) < 1e-6:
                 tok = "[%s]" % c if ed == beats else "[%sx%d]" % (c, ed // beats)
+            elif on_bar and ed > beats:  # whole bars, then the rest: the app reads at most 12 beats in one chord
+                n = int(ed // beats)
+                tok = ("[%s]" % c if n == 1 else "[%sx%d]" % (c, n)) + "[%s:%s]" % (c, fmt(ed - n * beats))
             else:
                 tok = "[%s:%s]" % (c, fmt(ed))
             line += tok
