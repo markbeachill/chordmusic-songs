@@ -3,8 +3,21 @@
 {tempo: 112}
 {D-DU-UDU}
 
+[[Verse 1]]
 [Gx2]Mary had a little lamb, [D7]little lamb, [G]little lamb,
 [Gx2]Mary had a little lamb whose [D7]fleece was white as [G]snow, and
 [Gx2]ev'rywhere that Mary went, [D7]Mary went, [G]Mary went, And
 [Gx2]ev'rywhere that Mary went the [D7]lamb was sure to [G]go.
+
+[[Verse 2]]
+[Gx2]He followed her to school one day, [D7]school one day, [G]school one day,
+[Gx2]He followed her to school one day; that [D7]was against the [G]rule. It
+[Gx2]made the children laugh and play, [D7]laugh and play, [G]laugh and play, It
+[Gx2]made the children laugh and play to [D7]see a lamb at [G]school.
+
+[[Verse 3]]
+[Gx2]"What makes the lamb love Mary so? [D7]Mary so, [G]Mary so?
+[Gx2]What makes the lamb love Mary so?" The [D7]eager children [G]cry. "O,
+[Gx2]Mary loves the lamb, you know, [D7]lamb, you know, [G]lamb, you know, O,
+[Gx2]Mary loves the lamb, you know," the [D7]Teacher did re[G]ply.
 --END MUSIC--

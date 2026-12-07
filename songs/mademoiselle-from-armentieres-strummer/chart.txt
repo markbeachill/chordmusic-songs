@@ -3,8 +3,39 @@
 {tempo: 88}
 {D-UD-U}
 
+[[Verse 1]]
 [Fx2]Mademoiselle from Armentières, [C7x2]Parlez-vous?
 [C7x2]Mademoiselle from Armentières, [Fx2]Parlez-vous?
 [F]Mademoiselle from [C7]Armentières, She [F:3]hasn't been [G7:3]kissed in [C7]forty years,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+
+[[Verse 2]]
+[Fx2]The Forty Thieves they have a good time, [C7x2]Parlez-vous,
+[C7x2]The Forty Thieves they have a good time, [Fx2]Parlez-vous,
+[F]The Forty Thieves they [C7]have a good time, They [F:3]steal our [G7:3]rations be[C7]hind the line,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+
+[[Verse 3]]
+[Fx2]Oh, Landlord, have you any good wine, [C7x2]Parlez-vous,
+[C7x2]Oh, Landlord, have you any good wine, [Fx2]Parlez-vous,
+[F]Oh, Landlord, have you [C7]any good wine, [F:3]Fit for a [G7:3]soldier [C7]of the line,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+
+[[Verse 4]]
+[Fx2]Oh yes, I have some very good wine, [C7x2]Parlez-vous,
+[C7x2]Oh yes, I have some very good wine, [Fx2]Parlez-vous,
+[F]Oh yes, I have some [C7]very good wine, To [F:3]cheer the [G7:3]soldiers [C7]of the line,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+
+[[Verse 5]]
+[Fx2]Oh, Landlord, you have a daughter fine, [C7x2]Parlez-vous,
+[C7x2]Oh, Landlord, you have a daughter fine, [Fx2]Parlez-vous,
+[F]Oh, Landlord, you have a [C7]daughter fine, She [F:3]breaks our [G7:3]hearts while [C7]up the line,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+
+[[Verse 6]]
+[Fx2]Oh yes, I have a daughter fine, [C7x2]Parlez-vous,
+[C7x2]Oh yes, I have a daughter fine, [Fx2]Parlez-vous,
+[F]Oh yes, I have a [C7]daughter fine, But [F:3]not to [G7:3]waste up[C7]on the line,
 [F]Hinky-dinky, [C7]parlez-[Fx2]vous.
 --END MUSIC--

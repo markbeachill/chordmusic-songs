@@ -3,8 +3,25 @@
 {tempo: 100}
 {D-DU-UDU}
 
+[[Verse 1]]
 [Bbx3]Goodnight, ladies! Goodnight, [F7]ladies!
 [Bb]Goodnight, [Eb]ladies! We're [F7]going to leave you [Bb]now.
+
+[[Chorus]]
+[Bb]Merrily we roll along, [F7:2]Roll along, [Bb:6]roll along,
+Merrily we roll along, [F7:2]O'er the dark blue [Bb:2]sea.
+
+[[Verse 2]]
+[Bbx3]Farewell, ladies! Farewell, [F7]ladies!
+[Bb]Farewell, [Eb]ladies! We're [F7]going to leave you [Bb]now.
+
+[[Chorus]]
+[Bb]Merrily we roll along, [F7:2]Roll along, [Bb:6]roll along,
+Merrily we roll along, [F7:2]O'er the dark blue [Bb:2]sea.
+
+[[Verse 3]]
+[Bbx3]Sweet dreams, ladies! Sweet dreams, [F7]ladies!
+[Bb]Sweet dreams, [Eb]ladies! We're [F7]going to leave you [Bb]now.
 
 [[Chorus]]
 [Bb]Merrily we roll along, [F7:2]Roll along, [Bb:6]roll along,

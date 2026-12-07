@@ -3,8 +3,35 @@
 {tempo: 80}
 {D-UD-U}
 
+[[Verse 1]]
 [N.C.:1]Let {6/8}[Bbx2]Bacchus to Venus libations pour forth, [Bb:3]Vive la [F7:3]compag[Bb]nie. And
 [Bbx2]let us make use of our time, while it lasts, [Bb:3]Vive la [F7:3]compag[Bb]nie. Oh!
+
+[[Chorus]]
+[Bb]Vive la vive la [Eb]vive l'amour, [F7]Vive la vive la [Bb]vive l'amour,
+[Gm]Vive la vive la [Cm]vive l'amour, [F:3]Vive la [F7:3]compag[Bb:5]nie.
+
+[[Verse 2]]
+[Bb:1]Let [Bbx2]every old bachelor fill up his glass, [Bb:3]Vive la [F7:3]compag[Bb]nie. And
+[Bbx2]drink to the health of his favorite lass, [Bb:3]Vive la [F7:3]compag[Bb]nie. Oh!
+
+[[Chorus]]
+[Bb]Vive la vive la [Eb]vive l'amour, [F7]Vive la vive la [Bb]vive l'amour,
+[Gm]Vive la vive la [Cm]vive l'amour, [F:3]Vive la [F7:3]compag[Bb:5]nie.
+
+[[Verse 3]]
+[Bb:1]Let [Bbx2]every married man drink to his wife, [Bb:3]Vive la [F7:3]compag[Bb]nie. The
+[Bbx2]friend of his bosom and comfort of life, [Bb:3]Vive la [F7:3]compag[Bb]nie. Oh!
+
+[[Chorus]]
+[Bb]Vive la vive la [Eb]vive l'amour, [F7]Vive la vive la [Bb]vive l'amour,
+[Gm]Vive la vive la [Cm]vive l'amour, [F:3]Vive la [F7:3]compag[Bb:5]nie.
+
+[[Verse 4]]
+[Bb:1]Come, [Bbx2]fill up your glasses—I'll give you a toast, [Bb:3]Vive la [F7:3]compag[Bb]nie. Here's a
+[Bbx2]health to our friend—our kind, worthy host, [Bb:3]Vive la [F7:3]compag[Bb]nie. Oh!
+
+[[Chorus]]
 [Bb]Vive la vive la [Eb]vive l'amour, [F7]Vive la vive la [Bb]vive l'amour,
 [Gm]Vive la vive la [Cm]vive l'amour, [F:3]Vive la [F7:3]compag[Bb]nie.
 --END MUSIC--

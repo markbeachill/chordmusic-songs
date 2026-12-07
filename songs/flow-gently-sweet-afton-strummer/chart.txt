@@ -3,6 +3,7 @@
 {tempo: 88}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]Flow {3/4}[Ax2]gently, sweet Afton, a[D]mong thy green [A]braes, Flow
 [A:8]gently, I'll sing thee a song in [B7:1]thy [E]praise: My
 [Ax2]Mary's asleep by thy [D]murmuring [A]stream; Flow
@@ -10,5 +11,25 @@
 [Ex2]stockdove, whose echo re[B7]sounds through the [Ex3]glen, Ye
 wild whistling blackbirds in [B7]yon thorny [E]den, Thou
 [Ax2]green crested lapwing, thy [D]screaming for[A]bear, I
-[A:2]charge you [E7:1]dis[A]turb not my [E7]slumbering [A]fair.
+[A:2]charge you [E7:1]dis[A]turb not my [E7]slumbering [A:2]fair.
+
+[[Verse 2]]
+[A:1]How [Ax2]lofty, sweet Afton, thy [D]neighbouring [A]hills, Far
+[A:8]mark'd with the courses of clear, wind[B7:1]ing [E]rills; There
+[Ax2]daily I wander as [D]noon rises [A]high, My
+[A:2]flocks and [E7:1]my [A]Mary's sweet [E7]cot in my [A]eye. How
+[Ex2]pleasant thy banks and green [B7]valleys be[Ex3]low, Where
+wild in the woodlands the [B7]primroses [E]blow; There
+[Ax2]oft as mild ev'ning weeps [D]over the [A]lea, The
+[A:2]sweet-scent[E7:1]ed [A]birk shades my [E7]Mary and [A:2]me.
+
+[[Verse 3]]
+[A:1]Thy [Ax2]crystal stream, Afton, how [D]lovely it [A]glides, And
+[A:8]winds by the cot where my Mary [B7:1]re[E]sides; How
+[Ax2]wanton thy waters her [D]snowy feet [A]lave, As
+[A:2]gathering [E7:1]sweet [A]flow'rets she [E7]stems thy clear [A]wave. Flow
+[Ex2]gently, sweet Afton, a[B7]mong thy green [Ex3]braes, Flow
+gently, sweet river, the [B7]theme of my [E]lays; My
+[Ax2]Mary's asleep by thy [D]murmuring [A]stream; Flow
+[A:2]gently, [E7:1]sweet [A]Afton, dis[E7]turb not her [A]dream.
 --END MUSIC--

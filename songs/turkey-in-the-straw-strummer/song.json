@@ -2,7 +2,7 @@
   "title": "Turkey In The Straw",
   "by": "American Folk Song",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: TURKEY IN THE STRAW.xml.",
-  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
   "links": [
     {
       "label": "Find the original MusicXML on UVA Dataverse",
@@ -11,6 +11,10 @@
     {
       "label": "UVA dataset and CC0 source terms",
       "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–5: “Turkey in the Straw” (anonymous), The World's One Thousand Best Poems, vol. 1 (1929)",
+      "url": "https://archive.org/details/worldsonethousan0001bert"
     }
   ],
   "sourceFile": "TURKEY IN THE STRAW.xml",

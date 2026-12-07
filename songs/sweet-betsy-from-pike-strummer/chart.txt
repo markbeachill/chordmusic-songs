@@ -3,8 +3,45 @@
 {tempo: 108}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]Did you {3/4}[C]ever hear [G7x2]tell of Sweet Betsy from [C]Pike, who
 [C]crossed the wide [F]prairie with [G7x2]her lover Ike, With
 [C]two yoke of [Em]cattle and a [F]one-spotted [G7]hog, A
 [C]tall Shanghai [G7]rooster and an [F]old yellow [C:2]dog?
+
+[[Verse 2]]
+[C:1]One [C]evening quite [G7x2]early they camped on the [C]Platte, 'Twas
+[C]near by the [F]road on a [G7x2]green shady flat; Where
+[C]Betsy, quite [Em]tired, lay [F]down to re[G7]pose, While with
+[C]wonder Ike [G7]gazed on his [F]Pike County [C:2]rose.
+
+[[Verse 3]]
+[C:1]They [C]soon reached the [G7x2]desert, where Betsy gave [C]out, And
+[C]down in the [F]sand she lay [G7x2]rolling about; While
+[C]Ike in great [Em]terror looked [F]on in sur[G7]prise, Saying
+[C]"Betsy, get [G7]up, you'll get [F]sand in your [C:2]eyes."
+
+[[Verse 4]]
+[C:1]Sweet [C]Betsy got [G7x2]up in a great deal of [C]pain And de-
+[C]clared she'd go [F]back to [G7x2]Pike County again; Then
+[C]Ike heaved a [Em]sigh and they [F]fondly em[G7]braced, And she
+[C]traveled a[G7]long with his [F]arm around her [C:2]waist.
+
+[[Verse 5]]
+[C:1]The [C]wagon tipped [G7x2]over with a terrible [C]crash, And
+[C]out on the [F]prairie rolled [G7x2]all sorts of trash; A
+[C]few little [Em]baby clothes [F]done up with [G7]care Looked
+[C]rather sus[G7]picious,—though [F]'twas all on the [C:2]square.
+
+[[Verse 6]]
+[C:1]The [C]shanghai ran [G7x2]off and the cattle all [C]died, The
+[C]last piece of [F]bacon that [G7x2]morning was fried; Poor
+[C]Ike got dis[Em]couraged, and [F]Betsy got [G7]mad, The
+[C]dog wagged his [G7]tail and looked [F]wonderfully [C:2]sad.
+
+[[Verse 7]]
+[C:1]One [C]morning they [G7x2]climbed up a very high [C]hill, And with
+[C]wonder looked [F]down into [G7x2]old Placerville;
+[C]Ike shouted and [Em]said, as he [F]cast his eyes [G7]down, "Sweet
+[C]Betsy, my [G7]darling, we've [F]got to Hang[C:2]town."
 --END MUSIC--
