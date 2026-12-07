@@ -42,7 +42,7 @@ Songbook ZIPs have a `.songbook.json` file with the song ID, arrangement ID and 
 
 ## Make Strummer arrangements
 
-The UVA anthology charts follow the melody: a chord on nearly every note, slash chords and jazz harmony, usually verse 1 only, and no strum or tempo, so ChordMusic strums once per chord. `strummer.py` drafts a second arrangement of a UVA song for ukulele and guitar players, in a folder beside it (`songs/<id>-strummer/`, `songId` set to the UVA folder, label **Strummer**). The UVA arrangement stays as it is and remains the song's main page.
+The UVA anthology charts follow the melody: a chord on nearly every note, slash chords and jazz harmony, usually verse 1 only, and no strum or tempo, so ChordMusic strums once per chord. `strummer.py` drafts a second arrangement of a UVA song for ukulele and guitar players, in a folder beside it (`songs/<id>-strummer/`, `songId` set to the UVA folder, label **Strummer**, `"main": true`). The song list and the catalogue open the Strummer chart first. The UVA arrangement stays as it is, at its own link, and points players to the Strummer one. In any song, `"main": true` in one arrangement's `song.json` makes it the one the song list opens.
 
 The draft has about one chord a bar (two in 4/4 when the harmony moves half way), plain chords instead of slash chords and extensions, a strum pattern for the time signature, a starting tempo and the later verses. Verses come from the song's `extra-verses.json` (the printed anthology), or from `strummer-verses/<id>.json` for another public-domain text. That file gives the verses from verse 2 on and a `source` with a label and HTTPS link, which is added to the credits. Use only texts that are public domain in both the UK and the US.
 

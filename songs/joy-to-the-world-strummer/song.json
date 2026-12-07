@@ -27,5 +27,6 @@
   "arranger": "David Berger and Chuck Israels",
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
-  "songId": "joy-to-the-world"
+  "songId": "joy-to-the-world",
+  "main": true
 }
