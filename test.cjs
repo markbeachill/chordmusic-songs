@@ -196,3 +196,18 @@ test('a Strummer page shows time, tempo (marked as suggested) and strum', () => 
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   assert.match(page, /Time 3\/4 \(3 beats a bar\) · Tempo 88 bpm \(suggested; adjust to taste\) · Strum D-DUDU/);
 });
+
+test('wikipedia.json links only matched English Wikipedia articles and the page shows them', (t) => {
+  const store = JSON.parse(fs.readFileSync(path.join(__dirname, 'wikipedia.json'), 'utf8'));
+  for (const [id, entry] of Object.entries(store)) {
+    assert.ok(['matched', 'review', 'none'].includes(entry.status), id);
+    if (entry.status === 'matched') assert.match(entry.url, /^https:\/\/en\.wikipedia\.org\/wiki\/[^\s"<>]+$/, id);
+  }
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'chordmusic-songbook-'));
+  t.after(() => fs.rmSync(out, { recursive: true, force: true }));
+  build(out);
+  for (const [id, entry] of Object.entries(store).filter(([, e]) => e.status === 'matched')) {
+    const pageFile = path.join(out, 'songs', id, 'index.html');
+    if (fs.existsSync(pageFile)) assert.ok(fs.readFileSync(pageFile, 'utf8').includes(entry.url), id);
+  }
+});

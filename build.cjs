@@ -13,6 +13,14 @@ const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) =>
 const slurp = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
+// wikipedia.py records one article per song. Only matched entries with a Wikipedia address show.
+const WIKIPEDIA = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(root, 'wikipedia.json'), 'utf8')); } catch { return {}; }
+})();
+function wikipediaFor(song) {
+  const found = WIKIPEDIA[song.songId || song.id];
+  return found && found.status === 'matched' && /^https:\/\/en\.wikipedia\.org\/wiki\//.test(found.url) ? found : null;
+}
 // How hard the chords are, for players choosing a song: plain major, minor and seventh chords
 // (and their slash chords), a few harder ones (sus, 6, maj7, dim…), or jazz harmony throughout.
 const EASY_CHORD = /^[A-G][#b]?(m|7|m7)?$/;
@@ -261,10 +269,15 @@ function publishSong(song, group, app, output) {
     + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
     + diagrams(chordNames, app) + chordProSection + conversion
-    + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
+    + '<section class="credit"><h2>Sources and credits</h2>' + aboutSong(song) + '<p>' + esc(song.credit) + '</p><p>'
     + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + data;
   fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
   return entry;
+}
+
+function aboutSong(song) {
+  const found = wikipediaFor(song);
+  return found ? '<p class="about-song">About this song: <a href="' + esc(found.url) + '">' + esc(found.title) + ' on Wikipedia</a> (Wikipedia is written by volunteers and is not part of this songbook).</p>' : '';
 }
 
 function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'songs')) {
