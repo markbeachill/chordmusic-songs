@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 144}
+{D-DUDU}
+
+[Ax4]Casey would waltz with a strawberry blond, And the
+[E7x4]Band played on. He'd
+[E7x4]glide 'cross the floor with the girl he adored, and the
+[Ax4]Band played on, But his
+[A]brain was so [E7]loaded, it [A]nearly ex[D]ploaded, The
+[D:5]poor girl would shake with [F#7:1]a[Bmx2]larm. He'd
+[Bm]ne'er leave the [D#dim]girl with the [A]strawberry [F#m]curl, And the
+[B7]Band [E7]played [Ax2]on.
+--END MUSIC--

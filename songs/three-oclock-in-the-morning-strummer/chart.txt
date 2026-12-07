@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:1]It's {3/4}[Cx4]three o'clock in the morning,
+[Cx2]We've danced the whole night [G7x2]through, And
+[G7x4]daylight soon will be dawning,
+[C]Just one more [F#dim]waltz for [C]you, [G7]That
+[Cx4]melody so entrancing,
+[Cx2]Seems to be made for us [F]two, [A7]
+[Dm]I could just [F#dim]keep right on [Cx2]dancing forever,
+[D7]dear, [G7]with [Cx2]you.
+--END MUSIC--

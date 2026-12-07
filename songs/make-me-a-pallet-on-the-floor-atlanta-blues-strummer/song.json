@@ -1,0 +1,28 @@
+{
+  "title": "Make Me A Pallet On The Floor (Atlanta Blues)",
+  "by": "Traditional Blues",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: MAKE ME A PALLET ON THE FLOOR (ATLANTA BLUES).xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=MAKE+ME+A+PALLET+ON+THE+FLOOR+%28ATLANTA+BLUES%29"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "MAKE ME A PALLET ON THE FLOOR (ATLANTA BLUES).xml",
+  "settings": {
+    "song": {
+      "writer": "Traditional Blues",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "make-me-a-pallet-on-the-floor-atlanta-blues",
+  "main": true
+}

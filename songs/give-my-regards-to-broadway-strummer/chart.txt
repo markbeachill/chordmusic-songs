@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 100}
+{D-DU}
+
+[Bbx2]Give my regards to [Cm]Broad[F7]way. Re[Cm]member
+me to [F7]Herald [Bb]Square. [F7]
+[Bb]Tell all the [C7x2]gang at Forty-[F]Second Street that
+[Gm]I will [C7]soon be [Fx2]there.
+[Bbx2]Whisper of how I'm [Cm]yearn[F7]ing to
+[Cm]mingle with the [F7]old time [Bbx2]throng.
+[G7x3]Give my regards to old Broad[Cm]way, And say that
+[Bb]I'll be [F7]there ere [Bbx2]long.
+--END MUSIC--
