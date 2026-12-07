@@ -28,5 +28,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "home-on-the-range",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }

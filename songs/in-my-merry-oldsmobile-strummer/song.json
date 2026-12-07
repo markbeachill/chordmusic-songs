@@ -24,5 +24,6 @@
   "arrangementLabel": "Strummer",
   "sourceLicence": "CC0-1.0",
   "songId": "in-my-merry-oldsmobile",
-  "main": true
+  "main": true,
+  "tempoSuggested": true
 }
