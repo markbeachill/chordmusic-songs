@@ -160,6 +160,8 @@ function sheetWithVerses(song) {
   return song.text.replace(/\n?--END MUSIC--/, '\n\n' + verses.join('\n\n') + '\n--END MUSIC--');
 }
 
+const CHORDMUSIC_APP = 'https://markbeachill.github.io/chordmusic/app/';
+
 function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
   fs.mkdirSync(dir, { recursive: true });
@@ -201,8 +203,8 @@ function publishSong(song, group, app, output) {
   });
   const verseSections = (song.extraVerses?.verses || []).map(({ number, lines }) =>
     ['{start_of_verse: Verse ' + number + '}', ...lines, '{end_of_verse}'].join('\n'));
-  fs.writeFileSync(path.join(dir, song.id + '.chordpro'),
-    sourceComments + (verseSections.length ? [chordPro.trimEnd(), ...verseSections].join('\n\n') + '\n' : chordPro));
+  const chordProFile = sourceComments + (verseSections.length ? [chordPro.trimEnd(), ...verseSections].join('\n\n') + '\n' : chordPro);
+  fs.writeFileSync(path.join(dir, song.id + '.chordpro'), chordProFile);
   const files = [
     { name: downloadTitle + '-song.txt', data: song.text },
     { name: 'notes.txt', data: publicNotes(song) },
@@ -237,14 +239,22 @@ function publishSong(song, group, app, output) {
   const verseNote = song.extraVerses ? '<p class="muted">Verses ' + song.extraVerses.verses.map(({ number }) => number).join(', ')
     + ' are from the <a href="' + esc(song.extraVerses.book) + '">printed anthology</a>. Sing them to the same tune.</p>' : '';
   const copyText = '<script type="text/plain" id="sheet-text">' + sheetText.replace(/<\//g, '<\\/') + '</script>';
+  const chordProText = '<script type="text/plain" id="chordpro-text">' + chordProFile.replace(/<\//g, '<\\/') + '</script>';
+  const chordProSection = '<section><details class="chordpro"><summary>ChordPro text</summary>'
+    + '<div class="sheet-head"><p class="muted">The same song as a ChordPro file, for other chord apps.</p>'
+    + '<button type="button" class="copy" data-copy="chordpro-text">Copy ChordPro</button><a href="' + song.id + '.chordpro" download>Download ChordPro</a>'
+    + '<span class="copied" role="status"></span></div><pre class="sheet">' + esc(chordProFile) + '</pre></details></section>' + chordProText;
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + versions + '<p class="actions">'
-    + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
-    + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><div class="sheet-head"><h2>Chord sheet</h2>'
+    + '<a href="' + CHORDMUSIC_APP + '">Open ChordMusic</a>'
+    + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
+    + '<p class="muted">In ChordMusic choose Import songs and open the ZIP. ChordMusic plays this song with the beats, strum and tempo in the chart.</p>'
+    + '<section><div class="sheet-head"><h2>Chord sheet</h2>'
     + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
-    + diagrams(chordNames, app) + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
-    + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + conversion + data;
+    + diagrams(chordNames, app) + chordProSection + conversion
+    + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
+    + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + data;
   fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
   return entry;
 }
