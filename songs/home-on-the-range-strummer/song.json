@@ -1,0 +1,28 @@
+{
+  "title": "Home On The Range",
+  "by": "Kelley/Higley",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: HOME ON THE RANGE.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=HOME+ON+THE+RANGE"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "HOME ON THE RANGE.xml",
+  "settings": {
+    "song": {
+      "writer": "Kelley/Higley",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "home-on-the-range",
+  "main": true
+}

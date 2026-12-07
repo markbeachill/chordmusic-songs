@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D---D-DU}
+
+[Em]Hushaby, [Am]don't you cry, [Bm]Go to sleepy little [Em]baby.
+[Em]When you wake [Am]you shall have [Bm]All the pretty little [Em]horses.
+[Bm]Black and bays, [Em]dapples and grays, [Bm]All the pretty little [Em]horses.
+[Em]Hushaby, [Am]don't you cry, [Bm]Go to sleep my little [Em]baby.
+[Em]When you wake [Am]you shall have [Bm]All the pretty little [Em]horses.
+--END MUSIC--

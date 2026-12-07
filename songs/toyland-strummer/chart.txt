@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 96}
+{D-DUDU}
+
+[Fx4]Toyland! Toyland!
+[Gm]Little [C7]girl and [Fx2]boyland,
+[Bb]While you [Bbm]dwell with[Fx2]in it, You are
+[G7x2]ever happy [C7x2]then.
+[Fx4]Childhood's joyland,
+[Gm]Mystic [C7]merry [Fx2]Toyland!
+[Dm]Once you [G7]pass its [F]borders, [D7]you can
+[Gm]ne'er re[C7]turn a[Fx2]gain.
+--END MUSIC--

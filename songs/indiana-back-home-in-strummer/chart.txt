@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{swing D-DU-UDU}
+
+[N.C.:3]Back home a{4/4}[G:6]gain in [E7:2]Indi[A7x2]ana, and it
+[D7x2]seems that I can [G:6]see. The gleam[G7:2]ing
+[C:6]candlelight [C#dim:2]still [Gx2]shining bright thru the
+[A7x2]sycamores for [D7x2]me. The new mown
+[G:6]hay sends [E7:2]all its [A7x2]fragrance from the
+[D7x2]fields I used to [Em]roam. [Eb7]When I
+[G]dream about the [B7]moonlight on the [Em]Wabash, [C#dim]then I
+[D7x2]long for my Indiana [Gx2]home.
+--END MUSIC--
