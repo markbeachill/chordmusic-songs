@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "Up to the walls of Jericho,",
+        "He marched with spear in hand.",
+        "“Go blow them rams’ horns,” Joshua cried,",
+        "“Cause the battle is in my hand.”",
+        "(Chorus)"
+      ],
+      "pdfPage": 191
+    },
+    {
+      "number": 3,
+      "lines": [
+        "Then the lam’ ram sheep horns begin to blow,",
+        "The trumpets begin to soun’.",
+        "Joshua commanded the children to shout,",
+        "An’ the walls came tumblin’ down (that mornin’),",
+        "(Chorus)"
+      ],
+      "pdfPage": 191
+    }
+  ]
+}

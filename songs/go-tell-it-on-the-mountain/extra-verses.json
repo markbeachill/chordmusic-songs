@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "He made me a watchman,",
+        "Upon the city wall,",
+        "An’ if I am a Christian,",
+        "I am the least of all.",
+        "(Chorus)"
+      ],
+      "pdfPage": 123
+    },
+    {
+      "number": 3,
+      "lines": [
+        "The shepherds kept their watching,",
+        "O’er wand’ring flock by night;",
+        "Behold! From out the heavens,",
+        "There shone a holy light.",
+        "(Chorus)"
+      ],
+      "pdfPage": 123
+    },
+    {
+      "number": 4,
+      "lines": [
+        "And lo! When they had seen it,",
+        "They all bowed down and prayed,",
+        "Then traveled on together,",
+        "To where the Babe was laid.",
+        "(Chorus)"
+      ],
+      "pdfPage": 123
+    }
+  ]
+}

@@ -59,8 +59,19 @@ function readSong(songRoot, id) {
     if (!/^--START MUSIC--\s*$/m.test(text) || !/^--END MUSIC--\s*$/m.test(text)) throw new Error(id + ': incomplete native chart.');
     const notes = optional(path.join(folder, 'notes.txt'));
     const plan = optional(path.join(folder, 'practice-plan.txt'));
-    const revision = crypto.createHash('sha256').update(json({ meta, text, notes, plan })).digest('hex').slice(0, 16);
-    return { ...meta, meta, id, songId: meta.songId || id, text, notes, plan, revision };
+    const verseText = optional(path.join(folder, 'extra-verses.json'));
+    const extraVerses = verseText ? JSON.parse(verseText) : undefined;
+    if (verseText && (extraVerses?.version !== 1 || extraVerses.book !== 'https://doi.org/10.32881/book2'
+      || !Array.isArray(extraVerses.verses) || !extraVerses.verses.length
+      || extraVerses.verses.some((verse, i) => !Number.isInteger(verse?.number) || verse.number < 2
+        || (i > 0 && verse.number <= extraVerses.verses[i - 1].number)
+        || !Number.isInteger(verse.pdfPage) || verse.pdfPage < 1
+        || !Array.isArray(verse.lines) || !verse.lines.length
+        || verse.lines.some((line) => typeof line !== 'string' || !line.trim() || /[\r\n]/.test(line))))) {
+      throw new Error(id + ': invalid extra-verses.json.');
+    }
+    const revision = crypto.createHash('sha256').update(json({ meta, text, notes, plan, extraVerses })).digest('hex').slice(0, 16);
+    return { ...meta, meta, id, songId: meta.songId || id, text, notes, plan, revision, extraVerses };
 }
 
 function groupSongs(songRoot) {
@@ -105,7 +116,14 @@ function diagrams(chordNames, app) {
 
 function publicNotes(song) {
   const sources = song.links.map(({ label, url }) => label + ' | ' + url);
-  return [song.title, '', song.by, song.credit, song.arrangement, '', ...sources, '', song.notes].join('\n').trim() + '\n';
+  return [song.title, '', song.by, song.credit, song.arrangement, '', ...sources, '', ...additionalLyrics(song), song.notes].join('\n').trim() + '\n';
+}
+
+function additionalLyrics(song) {
+  if (!song.extraVerses) return [];
+  const { book, verses } = song.extraVerses;
+  return ['Additional verses from the printed anthology. Follow the tune above for each verse.', book, '',
+    ...verses.flatMap(({ number, lines }) => ['Verse ' + number, ...lines, ''])];
 }
 
 function publishSong(song, group, app, output) {
@@ -134,7 +152,7 @@ function publishSong(song, group, app, output) {
       ...(song.sourceLicence ? { sourceLicence: song.sourceLicence } : {}) },
     ...(song.conversionNotes?.length ? { conversionNotes: song.conversionNotes } : {})
   };
-  const sourceComments = ['Credits: ' + song.by, song.credit, song.arrangement, ...sourceNames]
+  const sourceComments = ['Credits: ' + song.by, song.credit, song.arrangement, ...sourceNames, ...additionalLyrics(song)]
     .flatMap((line) => line.split(/\r?\n/)).map((line) => '# ' + line).join('\n') + '\n';
   fs.writeFileSync(path.join(dir, song.id + '.chordpro'), sourceComments + app.chordPro.ukemusicToChordPro(ir, {
     title: song.title, composer: song.by, arranger: song.arranger || (song.sourceFile ? 'David Berger and Chuck Israels' : 'ChordMusic'),
@@ -155,15 +173,19 @@ function publishSong(song, group, app, output) {
     + group.arrangements.map((other) => '<li><a href="../' + other.id + '/index.html"'
     + (other.id === song.id ? ' aria-current="page"' : '') + '>'
     + esc(other.arrangementLabel || other.arrangement) + '</a></li>').join('') + '</ul></nav>' : '';
-  const record = { ...entry, songTitle: group.title, alternateTitles: group.alternateTitles };
+  const record = { ...entry, songTitle: group.title, alternateTitles: group.alternateTitles, extraVerses: song.extraVerses };
   const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>';
   const conversion = song.conversionNotes?.length ? '<section><h2>Notes on this conversion</h2><ul>'
     + song.conversionNotes.map((note) => '<li>' + esc(note) + '</li>').join('') + '</ul></section>' : '';
+  const extra = song.extraVerses ? '<section><h2>Additional verses</h2>'
+    + '<p>Follow the same tune for each verse. <a href="' + esc(song.extraVerses.book) + '">Printed anthology</a></p>'
+    + song.extraVerses.verses.map(({ number, lines }) => '<h3>Verse ' + number + '</h3><p>'
+      + lines.map(esc).join('<br>') + '</p>').join('') + '</section>' : '';
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + versions + '<p class="actions">'
     + '<a href="' + song.id + '.chordpro" download>Download ChordPro</a><a href="' + song.id + '.zip" download>Download ChordMusic</a></p>'
     + '<p class="muted">Use Import songs in ChordMusic to open the ZIP.</p><section><h2>Chord sheet</h2><div class="sheet">'
     + app.html(ir, { diagrams: { enable: false } }) + '</div></section>'
-    + diagrams(chordNames, app) + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
+    + diagrams(chordNames, app) + extra + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
     + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + conversion + data;
   fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
   return entry;

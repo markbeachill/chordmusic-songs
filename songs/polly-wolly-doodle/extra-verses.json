@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "Oh, my Sal she am a maiden fair,",
+        "Sing Polly wolly doodle all the day,",
+        "With laughing eyes and curly hair,",
+        "Sing Polly wolly doodle all the day,",
+        "(Chorus)"
+      ],
+      "pdfPage": 271
+    },
+    {
+      "number": 3,
+      "lines": [
+        "Oh, a grasshopper sittin’ on a railroad track,",
+        "Sing Polly wolly doodle all the day,",
+        "A=pickin’ his teeth wid a carpet tack,",
+        "Sing Polly wolly doodle all the day,",
+        "(Chorus)"
+      ],
+      "pdfPage": 271
+    },
+    {
+      "number": 4,
+      "lines": [
+        "Behind de barn, down on my knees,",
+        "Sing Polly wolly doodle all the day,",
+        "I thought I heard a chicken sneeze,",
+        "Sing Polly wolly doodle all the day,",
+        "(Chorus)"
+      ],
+      "pdfPage": 271
+    },
+    {
+      "number": 5,
+      "lines": [
+        "He sneezed so hard with the hoopin’ cough,",
+        "Sing Polly wolly doodle all the day,",
+        "He sneezed his head and tail right off,",
+        "Sing Polly wolly doodle all the day,",
+        "(Chorus)"
+      ],
+      "pdfPage": 271
+    }
+  ]
+}

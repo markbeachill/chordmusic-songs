@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "In my Christ abiding, I shall not be moved;",
+        "In His love I’m hiding, I shall not be moved,",
+        "Just like a tree that’s planted by the waters,",
+        "Lord, I shall not be moved.",
+        "(Chorus)"
+      ],
+      "pdfPage": 157
+    },
+    {
+      "number": 3,
+      "lines": [
+        "If I trust Him ever, I shall not be moved;",
+        "He will fail me never, I shall not be moved,",
+        "Just like a tree that’s planted by the waters,",
+        "Lord, I shall not be moved.",
+        "(Chorus)"
+      ],
+      "pdfPage": 157
+    },
+    {
+      "number": 4,
+      "lines": [
+        "On His word I’m feeding, I shall not be moved;",
+        "He’s the One that’s leading, I shall not be moved,",
+        "Just like a tree that’s planted by the waters,",
+        "Lord, I shall not be moved.",
+        "(Chorus)"
+      ],
+      "pdfPage": 157
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "Her brow is like the snaw-drift,",
+        "Her neck is like the swan,",
+        "Her face it is the fairest,",
+        "That e’er the sun shone on.",
+        "That e’er the sun shone on,",
+        "And dark blue is her e’e,",
+        "And for bonnie Annie Laurie,",
+        "I’d lay me doon and dee."
+      ],
+      "pdfPage": 40
+    },
+    {
+      "number": 3,
+      "lines": [
+        "Like dew on th’ gowans lying,",
+        "Is the fa’ o’ her fairy feet,",
+        "And like winds, in simmer sighing,",
+        "Her voice is low and sweet.",
+        "Her voice is low and sweet -",
+        "And she’s a’ the world to me;",
+        "And for bonnie Annie Laurie",
+        "I’d lay me doon and dee."
+      ],
+      "pdfPage": 40
+    }
+  ]
+}

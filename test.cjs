@@ -62,6 +62,9 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   meta.arrangementLabel = 'Second edition';
   meta.alternateTitles = ['New Britain'];
   fs.writeFileSync(file, JSON.stringify(meta));
+  fs.writeFileSync(path.join(root, other, 'extra-verses.json'), JSON.stringify({
+    version: 1, book: 'https://doi.org/10.32881/book2', verses: [{ number: 2, lines: ['A made-up line.'], pdfPage: 66 }]
+  }));
   const entries = build(out, root);
   const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue-v2.json')));
   assert.equal(catalogue.version, 2);
@@ -69,12 +72,15 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   assert.deepEqual(catalogue.songs[0].arrangements.map((entry) => entry.id), [id, other]);
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /New Britain[^>]*">.*2 arrangements/);
   assert.match(fs.readFileSync(path.join(out, entries[0].page), 'utf8'), /\.\.\/amazing-grace-second\/index\.html/);
+  assert.match(fs.readFileSync(path.join(out, entries[1].page), 'utf8'), /<h2>Additional verses<\/h2>.*A made-up line\./);
+  assert.match(fs.readFileSync(path.join(out, entries[1].chordPro), 'utf8'), /^# A made-up line\.$/m);
 
   const app = appModules();
   const source = path.join(out, entries[1].chordMusic);
   assert.equal(prepareUpdate(source, { includeNotes: true }, root, app).changes.length, 0);
   const zipFiles = app.zip.readZip(fs.readFileSync(source));
   assert.ok(zipFiles.some(({ name }) => name.endsWith('Amazing Grace (Second edition)-song.txt')));
+  assert.ok(zipFiles.some(({ name, data }) => name.endsWith('/notes.txt') && data.toString().includes('A made-up line.')));
   for (const entry of zipFiles) {
     if (entry.name.endsWith('-song.txt')) entry.data = entry.data.toString().replace('{tempo: 84}', '{tempo: 90}');
     if (entry.name.endsWith('song.ini')) {

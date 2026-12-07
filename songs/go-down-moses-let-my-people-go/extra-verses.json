@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "“Thus spoke the Lord”, bold Moses said,",
+        "“Let my people go.",
+        "If not, I’ll smite your first born dead,",
+        "Let my people go.” (Refrain)"
+      ],
+      "pdfPage": 121
+    }
+  ]
+}

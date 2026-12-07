@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "Did she bid you to come in,",
+        "Billy Boy, Billy Boy,",
+        "Did she bid you to come in, charming Billy?",
+        "Yes, she bade me to come in,",
+        "There’s a dimple in her chin.",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 3,
+      "lines": [
+        "Did she set for you a chair,",
+        "Billy Boy, Billy Boy,",
+        "Did she set for you a chair, charming Billy?",
+        "Yes, she set for me a chair,",
+        "She’s got ringlets in her hair,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 4,
+      "lines": [
+        "Can she make a cherry pie,",
+        "Billy Boy, Billy Boy,",
+        "Can she make a cherry pie, charming Billy?",
+        "She can make a cherry pie,",
+        "Quick’s a cat can wink her eye,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 5,
+      "lines": [
+        "Is she often seen at church,",
+        "Billy Boy, Billy Boy,",
+        "Is she often seen at church, charming Billy?",
+        "Yes, she’s often seen at church,",
+        "With a bonnet white as birch,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 6,
+      "lines": [
+        "How tall is she,",
+        "Billy Boy, Billy Boy,",
+        "How tall is she, charming Billy?",
+        "She’s as tall as any pine,",
+        "And as straight as a pumpkin vine,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 7,
+      "lines": [
+        "Are her eyes very bright,",
+        "Billy Boy, Billy Boy,",
+        "Are her eyes very bright, charming Billy?",
+        "Yes, her eyes are very bright,",
+        "But alas, they’re minus sight,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    },
+    {
+      "number": 8,
+      "lines": [
+        "How old is she,",
+        "Billy Boy, Billy Boy,",
+        "How old is she, charming Billy?",
+        "Three times six, four times seven,",
+        "Twenty eight and eleven,",
+        "She’s a young thing and cannot leave her mother."
+      ],
+      "pdfPage": 65
+    }
+  ]
+}

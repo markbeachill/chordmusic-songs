@@ -106,6 +106,7 @@ function validateUpdate(update, staging, app) {
   fs.writeFileSync(path.join(folder, 'song.json'), toJSON(meta));
   fs.writeFileSync(path.join(folder, 'notes.txt'), notes);
   if (current.plan) fs.writeFileSync(path.join(folder, 'practice-plan.txt'), current.plan);
+  if (current.extraVerses) fs.writeFileSync(path.join(folder, 'extra-verses.json'), toJSON(current.extraVerses));
   const song = readSong(staging, id);
   publishSong(song, { title: song.title, alternateTitles: [], arrangements: [song] }, app, path.join(staging, 'preview'));
 }

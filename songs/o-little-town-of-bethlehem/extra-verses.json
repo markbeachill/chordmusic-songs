@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "How silently, how silently",
+        "The wondrous gift is given!",
+        "So God imparts to human hearts",
+        "The blessings of His heaven.",
+        "No ear may hear His coming,",
+        "But in this world of sin,",
+        "Where meek souls will receive him still,",
+        "The dear Christ enters in."
+      ],
+      "pdfPage": 244
+    },
+    {
+      "number": 3,
+      "lines": [
+        "O holy Child of Bethlehem,",
+        "Descend to us, we pray.",
+        "Cast out our sin and enter in,",
+        "Be born to us today.",
+        "We hear the Christmas angels",
+        "The great glad tidings tell,",
+        "O come to us, abide with us",
+        "Our Lord Emmanuel."
+      ],
+      "pdfPage": 244
+    }
+  ]
+}

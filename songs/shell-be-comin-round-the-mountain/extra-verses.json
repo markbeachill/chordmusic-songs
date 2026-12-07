@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "She’ll be driving six white horses when she comes,",
+        "She’ll be driving six white horses when she comes.",
+        "She’ll be driving six white horses,",
+        "She’ll be driving six white horses,",
+        "She’ll be driving six white horses when she comes."
+      ],
+      "pdfPage": 296
+    },
+    {
+      "number": 3,
+      "lines": [
+        "Oh, we’ll all go out to meet her when she comes.",
+        "Oh, we’ll all go out to meet her when she comes,",
+        "Oh, we’ll all go out to meet her,",
+        "Oh, we’ll all go out to meet her,",
+        "Oh, we’ll all go out to meet her when she comes."
+      ],
+      "pdfPage": 296
+    },
+    {
+      "number": 4,
+      "lines": [
+        "We’ll be singin’ “Hallelujah” when she comes.",
+        "We’ll be singin’ “Hallelujah” when she comes,",
+        "We’ll be singin’ “Hallelujah,”",
+        "We’ll be singin’ “Hallelujah,”",
+        "We’ll be singin’ “Hallelujah” when she comes."
+      ],
+      "pdfPage": 296
+    }
+  ]
+}

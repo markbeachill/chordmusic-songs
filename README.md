@@ -114,3 +114,25 @@ python consume_uva.py --apply
 The first command reports how many arrangements would be added. The second adds the successful UVA drafts from the translation log, keeps conversion warnings and UVA credits, and links each arrangement to its source score search. Previously added scores are skipped, so running it again preserves edits. Failures and scores without sung words stay in the import log.
 
 GitHub Actions applies `chordmusic-converter.patch` to the pinned ChordMusic converter before building. It carries the timing changes needed for the anthology charts until they are available in the pinned upstream revision.
+
+## Review extra anthology verses
+
+Download the [full anthology book PDF](https://doi.org/10.32881/book2). The individual score PDFs in the Dataverse archive can omit the separately printed verses. Use the MusicXML files from the extracted archive alongside the full book.
+
+```powershell
+python -m pip install pdfplumber
+python .\review_uva_verses.py --pdf "C:\path\to\anthology.pdf" --uva-dir "C:\path\to\doi-10.18130-v3-c4rd06" --song blow-the-man-down
+```
+
+Omit `--song` to check the whole dataset. To check an exact page, add `--page` with the PDF viewer's one-based page number. In the linked Wikimedia edition, use `--page 66` for *Blow the Man Down*.
+
+The script writes `.song-import/uva-verse-review.json`, with the MusicXML lyric streams, matched PDF pages, candidate verse lines and warnings. It marks verse numbers already present in the MusicXML and flags repeated-line shorthand for review. Page matching uses printed headings and looks for numbered verse blocks. Unnumbered verses and unlabelled continuation pages can need a manual check.
+
+Check each verse you want to add against the PDF, correct its `lines` and set `"approved": true` for that verse. Write out any omitted refrain lines before approving. Apply the checked verses and rebuild:
+
+```powershell
+python .\review_uva_verses.py --apply-review .song-import\uva-verse-review.json
+npm run build
+```
+
+The apply step adds or updates `extra-verses.json` in each matching song folder. The build puts the verses on the song page, in the ChordMusic notes and in ChordPro comments. The original timed chart still plays the MusicXML arrangement. Review and commit the songbook changes before publishing.

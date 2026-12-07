@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "book": "https://doi.org/10.32881/book2",
+  "verses": [
+    {
+      "number": 2,
+      "lines": [
+        "In this world of toil and snares,",
+        "If I falter, Lord, who cares?",
+        "Who but Thee my burden shares?",
+        "None but Thee, oh Lord, none but Thee.",
+        "(Refrain)"
+      ],
+      "pdfPage": 194
+    },
+    {
+      "number": 3,
+      "lines": [
+        "When my feeble life is o’er,",
+        "Time for me will be no more,",
+        "Guide me gently, safely o’er",
+        "To Thy kingdom’s shore, to Thy shore.",
+        "(Refrain)"
+      ],
+      "pdfPage": 194
+    }
+  ]
+}
