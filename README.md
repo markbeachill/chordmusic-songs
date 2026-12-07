@@ -48,6 +48,8 @@ Each song page also embeds its own arrangement record in the `application/json` 
 
 ## Credits
 
+For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.
+
 Each song page, ChordPro download and ChordMusic ZIP includes the available authorship and edition credits. The anthology arrangements credit David Berger and Chuck Israels, *The Public Domain Song Anthology*, University of Virginia (2020). The [UVA Dataverse dataset](https://doi.org/10.18130/V3/C4RD06) provides the MusicXML under CC0. The original archive remains with the university. The other charts come from the ChordMusic public-domain starter library and link to a historical source or related reference.
 
 The website and the ChordMusic app are separate projects. See the [ChordMusic source repo](https://github.com/markbeachill/chordmusic) for the converter and its licence.
