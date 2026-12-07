@@ -3,10 +3,33 @@
 {tempo: 72}
 {D-UD-U}
 
+[[Chorus]]
 [Cx2]Oh, dear! What can the matter be? [G7x2]Oh, dear! What can the matter be?
 [Cx2]Oh, dear! What can the matter be? [G7]Johnny's so long at the [C]fair. He
+
+[[Verse 1]]
 [Cx2]promised to buy me a trinket to please me, And
 [G7x2]then for a smile, oh, he vowed he would tease me, He
 [Cx2]promised to bring me a bunch of red roses to
 [G7]tie up my bonnie brown [C]hair.
+
+[[Chorus]]
+[Cx2]Oh, dear! What can the matter be? [G7x2]Oh, dear! What can the matter be?
+[Cx2]Oh, dear! What can the matter be? [G7]Johnny's so long at the [C]fair. He
+
+[[Verse 2]]
+[Cx2]promised to bring me a basket of roses, A
+[G7x2]basket of pinks, and a basket of posies, A
+[Cx2]little straw hat, and a bunch of blue ribbon To
+[G7]tie up my bonny brown [C]hair.
+
+[[Chorus]]
+[Cx2]Oh, dear! What can the matter be? [G7x2]Oh, dear! What can the matter be?
+[Cx2]Oh, dear! What can the matter be? [G7]Johnny's so long at the [C]fair. He
+
+[[Verse 3]]
+[Cx2]promised to bring me a ring and a locket, A
+[G7x2]few little things to put in my pocket, A
+[Cx2]little fur cap, and a bunch of blue ribbon To
+[G7]tie up my bonny brown [C]hair.
 --END MUSIC--

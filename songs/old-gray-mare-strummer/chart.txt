@@ -3,10 +3,24 @@
 {tempo: 112}
 {D-DU-UDU}
 
+[[Verse 1]]
 [N.C.:0.5]The {4/4}[Dx2]old gray mare, she ain't what she used to be,
 [A7]Ain't what she used to be, [D]ain't what she used to be. The
 [Dx2]old gray mare, she ain't what she used to be,
 [A7]Many long years a[D]go.
+
+[[Chorus]]
+[D:2]Many long [G:2]years a[D:6]go, Many long [A7:2]years a[D]go. The
+[Dx2]old gray mare, she ain't what she used to be,
+[A7]Many long years a[D:3.5]go.
+
+[[Verse 2]]
+[D:0.5]The [Dx2]old gray mare come a-tearin' out o' the wilderness,
+[A7]Tearin' out o' the wilderness, [D]tearin' out o' the wilderness. The
+[Dx2]old gray mare come a-tearin' out o' the wilderness,
+[A7]Down in Ala[D]bam'.
+
+[[Chorus]]
 [D:2]Many long [G:2]years a[D:6]go, Many long [A7:2]years a[D]go. The
 [Dx2]old gray mare, she ain't what she used to be,
 [A7]Many long years a[D:3.5]go.
