@@ -230,7 +230,10 @@ function publishSong(song, group, app, output) {
   // sections of their own (sung to the same tune). The Copy button copies this text, ready to
   // paste into ChordMusic.
   const sheetText = sheetWithVerses(song);
-  const sheetIr = sheetText === song.text ? ir : app.parse(sheetText, parseOptions);
+  // On screen the chords read as plain names: the bar and beat counts ([Fx4], [C:2]) stay in the
+  // Copy text and downloads, where ChordMusic plays them.
+  const shownText = sheetText.replace(/\[([^\]\r\n]+?)(?:x\d+|:\d+(?:\.\d+)?)\]/g, '[$1]');
+  const sheetIr = shownText === song.text ? ir : app.parse(shownText, parseOptions);
   const verseNote = song.extraVerses ? '<p class="muted">Verses ' + song.extraVerses.verses.map(({ number }) => number).join(', ')
     + ' are from the <a href="' + esc(song.extraVerses.book) + '">printed anthology</a>. Sing them to the same tune.</p>' : '';
   const copyText = '<script type="text/plain" id="sheet-text">' + sheetText.replace(/<\//g, '<\\/') + '</script>';
