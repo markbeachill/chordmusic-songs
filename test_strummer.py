@@ -55,7 +55,7 @@ hear the wind [G:9]blow.
 [C:12]snow.
 --END MUSIC--
 """
-        self.assertEqual(strummer.simplify(chart)[1][0], "[N.C.:4]On top of old [Fx4]Smoky, All covered with")
+        self.assertEqual(strummer.simplify(chart)[1][0], "[N.C.:4]On top of old {3/4}[Fx4]Smoky, All covered with")
 
     def test_a_chord_longer_than_a_bar_is_written_as_bars_then_beats(self):
         chart = """--START MUSIC--

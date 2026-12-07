@@ -129,7 +129,7 @@ def segments(lines, beats):
 def simplify(text):
     """The chart's lines with bar-level strummer chords, and the chords before and after."""
     head, lines = split_chart(text)
-    beats, _ = time_signature(text)
+    beats, bottom = time_signature(text)
     flats = bool(re.search(r"\[[A-G]b|\[F[:\]m7]|\[Dm|\[Gm|\[Cm", text))
     segs, end, bar0 = segments(lines, beats)
     chords = [s for s in segs if s["chord"]]
@@ -236,6 +236,12 @@ def simplify(text):
                 line += words[wi][1]
                 wi += 1
         result.append(line.rstrip())
+    if result and not any(TIME_MARK.search(l) for l in result):
+        # The app counts bars from the start of the song unless a {n/m} follows the pickup, so a
+        # pickup of 4 beats in 3/4 would put every bar a beat out of step.
+        m = re.match(r"^(\[N\.?C\.?:[\d.]+\][^\[]*)(\[)", result[0])
+        if m and float(re.search(r":([\d.]+)\]", m[1])[1]) % beats:
+            result[0] = m[1] + "{%d/%d}" % (beats, bottom) + result[0][len(m[1]):]
     before = [s["chord"] for s in chords]
     after = [c for _, _, c in merged if c]
     return head, result, before, after

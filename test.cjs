@@ -167,3 +167,13 @@ test('an arrangement marked main is the one the song list and catalogue open', (
   fs.writeFileSync(file, JSON.stringify(meta));
   assert.throws(() => build(path.join(temp, 'again'), root), /main must be true or false/);
 });
+
+test('the chord sheet on screen shows plain chord names, the Copy text keeps the counts', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-sheet-'));
+  const out = path.join(temp, 'site');
+  build(out, path.join(__dirname, 'songs'));
+  const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
+  const shown = page.slice(page.indexOf('<div class="sheet">'), page.indexOf('id="sheet-text"'));
+  assert.doesNotMatch(shown, /class="chord">[^<]*(×|:\d)/);
+  assert.match(page, /\[Fx4\]/);
+});
