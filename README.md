@@ -46,6 +46,8 @@ The UVA anthology charts follow the melody: a chord on nearly every note, slash 
 
 The draft has about one chord a bar (two in 4/4 when the harmony moves half way), plain chords instead of slash chords and extensions, a strum pattern for the time signature, a starting tempo and the later verses. Verses come from the song's `extra-verses.json` (the printed anthology), or from `strummer-verses/<id>.json` for another public-domain text. That file gives the verses from verse 2 on and a `source` with a label and HTTPS link, which is added to the credits. Use only texts that are public domain in both the UK and the US.
 
+Later verses are copied from a downloaded copy of a period source, never from memory, and keep the wording and dialect as printed (historical accuracy matters more than modern spelling). A racial slur in a period text is kept with the first letter and asterisks for the rest (d*****), and the PR that adds it lists the word. The label of each `source` says which verses it covers and any change made. Songs with no verifiable text, no verse tune in the chart (chorus-only charts), or a rights problem are left with verse 1 only; [docs/strummer-verses-status.md](docs/strummer-verses-status.md) lists them and why.
+
 Work in batches of about ten:
 
 ```powershell
