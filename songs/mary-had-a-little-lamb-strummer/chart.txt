@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[Gx2]Mary had a little lamb, [D7]little lamb, [G]little lamb,
+[Gx2]Mary had a little lamb whose [D7]fleece was white as [G]snow, and
+[Gx2]ev'rywhere that Mary went, [D7]Mary went, [G]Mary went, And
+[Gx2]ev'rywhere that Mary went the [D7]lamb was sure to [G]go.
+--END MUSIC--

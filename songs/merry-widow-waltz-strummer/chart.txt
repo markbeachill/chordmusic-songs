@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[Gx4]Golden glowing Lamps are throwing
+[D7x4]Light above,
+[Gx4]While the swaying Tune is saying
+[G]Love, [D7]love, [Gx2]love!
+[C]And the [Am]feet of [G]danc[Em]ers
+[Am]Sound it [D7]as they [Bx2]go.
+[Dm]Don't you [D7]hear them [G]say My [C]dear, I
+[Am]love [D7]you [Gx2]so!
+--END MUSIC--

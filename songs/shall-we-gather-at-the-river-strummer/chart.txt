@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 92}
+{D-DU-UDU}
+
+[[Verse]]
+[Dx2]Shall we gather at the river, [A7x2]where bright angel feet have trod,
+[Dx2]With its crystal tide forever flowing [A7]by the throne of [D]God?
+
+[[Chorus]]
+[G]Yes, we'll gather at the [D]river, the [A7]beautiful, the beautiful [D]river;
+[G]Gather with the saints at the [D]river that [A7]flows by the throne of [D]God.
+--END MUSIC--

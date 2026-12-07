@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[Gx2]East side, [D7]West [G:2]side, [G7:1]
+[C:5]all around [D7:1]the [G:5]town, [G7:1]The
+[Cx2]tots sang "Ring-a-[Gx2]rosie," "London
+[A7x2]Bridge is falling [D7x2]down."
+[G]Boys and [D7]girls to[G:5]gether, [G7:1]
+[Cx2]Me and Mamie O'[Gx2]Rourke,
+[Cx2]Tripped the light fan[G]tastic [E7]on the
+[A7]sidewalks [D7]of New [Gx2]York.
+--END MUSIC--

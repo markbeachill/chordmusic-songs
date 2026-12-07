@@ -1,0 +1,17 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 92}
+{D-DU-UDU}
+
+[[Verse]]
+[N.C.:1]'Tis the {4/4}[Fx2]gift to be simple, 'Tis the gift to be free, 'Tis the
+[Cx2]gift to come down where we ought to be, And
+[Fx2]when we find ourselves in the place just right, It will
+[C]be in the valley of [F]love and delight.
+
+[[Chorus]]
+[Fx3]When true simplicity is gained, To bow and to bend we
+[Bb:2]shan't be a[C:2]shamed. To
+[Fx2]turn and to turn will be our delight, Till by
+[C]turning, turning, we [Bb:2]come 'round [F]right.
+--END MUSIC--
