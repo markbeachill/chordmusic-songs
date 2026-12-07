@@ -1,0 +1,17 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 72}
+{D-UD-U}
+
+[[Verse]]
+[F]Once a jolly [C7]swagman [F]camped by a [Bb]billabong
+[Fx3]Under the shade of a coolibah [C7]tree, And he
+[F]sang as he [C7]watched and [F]waited till his [Bb]"Billy" boiled,
+[Fx2]"You'll come a-waltzing Ma[C7]tilda with [F]me."
+
+[[Chorus]]
+[Fx2]"Waltzing Matilda, [Bbx2]waltzing Matilda,
+[Fx3]You'll come a-waltzing Matilda with [C7]me." And he
+[F]sang as he [C7]watched and [F]waited till his [Bb]"Billy" boiled,
+[Fx2]"You'll come a-waltzing Ma[C7]tilda with [F]me."
+--END MUSIC--

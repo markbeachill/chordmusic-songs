@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 96}
+{D-UD-U}
+
+[Gx4]Hail! Hail! The gang's all here,
+[D7]What the deuce do [Am:3]we [D7:9]care, What the deuce do [Am:3]we [D7:3]care,
+[Gx4]Hail! Hail! The gang's all here,
+[D7]What the deuce do [Am:3]we [D7:3]care, [Gx2]Bill!
+--END MUSIC--

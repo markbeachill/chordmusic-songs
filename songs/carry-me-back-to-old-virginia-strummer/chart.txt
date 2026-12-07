@@ -1,0 +1,29 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 72}
+{D-DU}
+
+[[Verse]]
+[Abx2]Carry me back to [Db]old Vir[Ab]ginny,
+[Abx2]There's where the cotton and the [Bb7]corn and taters [Eb7]grow,
+[Abx2]There's where the birds warble [Db]sweet in the [Ab]springtime,
+[Abx2]There's where this old fellow's [Eb7]heart am longed to [Ab]go.
+
+[[Instrumental]]
+[Eb7x2][Abx2]
+[Abx2][Bb7][Eb7]
+[Abx2][Db][Ab]
+[Abx2][Eb7][Ab]
+
+[[Verse]]
+[Abx2]Carry me back to [Db]old Vir[Ab]ginny,
+[Abx2]There's where the cotton and the [Bb7]corn and taters [Eb7]grow,
+[Abx2]There's where the birds warble [Db]sweet in the [Ab]springtime,
+[Abx2]There's where this old fellow's [Eb7]heart am longed to [Ab]go.
+
+[[Instrumental]]
+[Eb7x2][Abx2]
+[Abx2][Bb7][Eb7]
+[Abx2][Db][Ab]
+[Abx2][Eb7][Ab]
+--END MUSIC--

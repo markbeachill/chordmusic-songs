@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 132}
+{D-DUDU}
+
+[A]After the [D]ball is [Ax2]over,
+[Ax2]after the break of [E7x2]morn,
+[Bmx2]after the dancers' [F#7]leav[Bm]ing,
+[E7x2]after the stars are [A]gone, [E7]
+[A]Many a [D]heart is [Ax2]aching,
+[F#7x2]if you could read them [B7x2]all,
+[E7x2]many the hopes that have [A]van[F#7]ished,
+[B7]af[E7]ter the [Ax2]ball.
+--END MUSIC--
