@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 96}
+{D-DUDU}
+
+[N.C.:1]Oh, {3/4}[G]give me a [G7]home where the [C]buffalo [Cm]roam, And the
+[G]deer and the [A7]antelope [D]play, [D7]Where
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G]day. [D7]
+[G]Home, [D7]home on the [Gx2]range, Where the
+[G]deer and the [A7]antelope [D]play, [D7]And
+[G]seldom is [G7]heard a dis[C]couraging [Cm]word, And the
+[G]skies are not [D7]cloudy all [G:5]day.
+--END MUSIC--

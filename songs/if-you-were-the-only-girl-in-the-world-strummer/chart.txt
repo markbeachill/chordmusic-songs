@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:1]If {3/4}[C]you were the [A7]only [D7x2]girl in the world, And
+[G7x2]I were the only [Cx2]boy,
+[Cx2]Nothing else would matter in the [Dmx2]world today,
+[G7x2]We could go on loving in the [Cx2]same old way. A
+[C]Garden of [A7]Eden [D7x2]just made for two. With
+[G7x2]nothing to mar our [Cx2]joy.
+[Amx2]I would say such [Emx2]wonderful things to you,
+[F]There would [G7]be such [C]wonderful things to [A7]do. If
+[Dm]you were the [Fm]only [C]girl in the [A7]world, And
+[D7]I were the [Dm:2]on[G7:1]ly [C:5]boy.
+--END MUSIC--

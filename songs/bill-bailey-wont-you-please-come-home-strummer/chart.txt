@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{swing D-DU-UDU}
+
+[Fx4]"Won't you come home, Bill Bailey, won't you come home?"
+[Fx2]She moans the whole day [C7x2]long.
+[C7x4]I'll do the cookin' honey, I'll pay the rent;
+[C7x2]I know I've done you [F:6]wrong. [C7:2]Re-
+[Fx4]member that rainy evenin' I threw you out with
+[F]nothin' but a [F7]fine tooth [Bbx2]comb? I
+[Bb]know I'm to [G]blame, well [F]ain't that a [D7]shame, Bill
+[G7]Bailey won't you [C7]please come [Fx2]home.
+--END MUSIC--
