@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:1]Oh {3/4}[F]where, oh [Dm]where has my [Gm]little dog [C7]gone? Oh
+[Gm]where, oh [C7]where can he [F]be? [C7]With his
+[F]ears cut [Dm]short and his [Gm]tail cut [C7]long, Oh
+[Gm]where, oh [C7]where can he [F:5]be?
+--END MUSIC--

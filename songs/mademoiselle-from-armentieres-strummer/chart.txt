@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 88}
+{D-UD-U}
+
+[Fx2]Mademoiselle from Armentières, [C7x2]Parlez-vous?
+[C7x2]Mademoiselle from Armentières, [Fx2]Parlez-vous?
+[F]Mademoiselle from [C7]Armentières, She [F:3]hasn't been [G7:3]kissed in [C7]forty years,
+[F]Hinky-dinky, [C7]parlez-[Fx2]vous.
+--END MUSIC--

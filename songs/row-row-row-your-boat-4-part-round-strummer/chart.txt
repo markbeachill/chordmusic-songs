@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 72}
+{D-UD-U}
+
+[Bbx4]Row, row, row your boat gently down the stream.
+[Bb]Merrily, merrily, [Gm]merrily, merrily; [Cm:3]life is [F7:3]but a [Bb]dream.
+--END MUSIC--

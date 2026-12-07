@@ -1,0 +1,29 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 80}
+{D-DUDU}
+
+[[Verse 1]]
+[Cx4]Silent night! Holy night!
+[G7x2]All is calm, [Cx2]all is bright.
+[Fx2]Round yon Virgin [Cx2]Mother and Child,
+[Fx2]Holy Infant, so [Cx2]tender and mild.
+[G7]Sleep in [G#dim]heavenly [Am]peace, [D7]
+[G7x2]Sleep in heavenly [Cx2]peace.
+
+[[Verse 2]]
+[Cx4]Silent night! Holy night!
+[G7x2]Shepherds quake [Cx2]at the sight;
+[Fx2]Glories stream from [Cx2]heaven afar,
+[Fx2]Heav'nly hosts sing [Cx2]Alleluia!
+[G7]Christ the [G#dim]Saviour is [Am]born! [D7]
+[G7x2]Christ the Saviour is [Cx2]born!
+
+[[Verse 3]]
+[Cx4]Silent night! Holy night!
+[G7x2]Son of God, [Cx2]love's pure light;
+[Fx2]Radiant beams from [Cx2]Thy holy face,
+[Fx2]With the dawn of re[Cx2]deeming grace,
+[G7]Jesus, [G#dim]Lord, at Thy [Am]birth, [D7]
+[G7x2]Jesus, Lord, at Thy [Cx2]birth.
+--END MUSIC--
