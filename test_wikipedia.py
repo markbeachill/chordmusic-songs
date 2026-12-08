@@ -52,4 +52,37 @@ class Variants(unittest.TestCase):
 
     def test_older_unmatched_entries_are_redone(self):
         import wikipedia as w
-        self.assertEqual(w.VERSION, 2)
+        self.assertEqual(w.VERSION, 3)
+
+
+class Leads(unittest.TestCase):
+    def page(self, title, extract):
+        return {'title': title, 'extract': extract, 'disambig': False}
+
+    def test_title_words_do_not_count_against_a_song(self):
+        p = self.page('Deep River (song)', '"Deep River" is an African-American spiritual. It was sung widely.')
+        self.assertEqual(judge(['Deep River'], 'Spiritual', p)[0], 'matched')
+
+    def test_same_long_title_matches_without_writer(self):
+        p = self.page('Annie Laurie', '"Annie Laurie" is an old Scottish song based on a poem.')
+        self.assertEqual(judge(['Annie Laurie'], 'Lady John Scott', p)[0], 'matched')
+
+    def test_one_word_title_without_writer_is_reviewed(self):
+        p = self.page('Avalon', '"Avalon" is a popular song.')
+        self.assertEqual(judge(['Avalon'], 'Al Jolson', p)[0], 'review')
+
+    def test_person_page_via_redirect_is_not_a_match(self):
+        p = dict(self.page('Edmund L. Gruber', 'Edmund Louis Gruber was an American army officer who wrote a song.'), asked='Caissons Go Rolling Along')
+        self.assertEqual(judge(['Caissons Go Rolling Along'], 'Edmund L. Gruber', p)[0], 'review')
+
+    def test_list_page_is_not_a_match(self):
+        p = dict(self.page('List of school songs', 'This is a list of school songs.'), asked='Alma Mater')
+        self.assertNotEqual(judge(['Alma Mater'], 'Thompson', p)[0], 'matched')
+
+    def test_writers_split_on_slash(self):
+        p = self.page('The Band Played On', '"The Band Played On" is a song written by John F. Palmer.')
+        self.assertEqual(judge(['Band Played On'], 'Ward/Palmer', p)[0], 'matched')
+
+    def test_modern_song_of_same_name_is_reviewed(self):
+        p = self.page('Do It Again (The Beach Boys song)', '"Do It Again" is a 1968 song by the Beach Boys.')
+        self.assertEqual(judge(['Do It Again'], 'Gershwin/DeSylva', p)[0], 'review')

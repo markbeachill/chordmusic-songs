@@ -22,11 +22,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 API = 'https://en.wikipedia.org/w/api.php'
 AGENT = 'ChordMusicSongbook-wikipedia-lookup/1.0 (public-domain songbook script)'
-SONG_WORDS = r'(song|hymn|carol|ballad|folk song|march|waltz|spiritual|nursery rhyme|lullaby|anthem|shanty|chanty|tune|melody|ditty|round|air|rag|polka|lyric)'
-NOT_SONG = r'^(?:[^.]{0,120}?)\b(film|movie|album|band|novel|television|tv series|opera|play|musical|company|village|town|river|person|footballer|painter|poet|singer)\b'
+SONG_WORDS = r'(songs?|hymn|carol|ballad|march|waltz|spiritual|nursery rhyme|lullaby|anthem|shanty|chanty|tune|melody|ditty|round|air|rag|polka|lyric|foxtrot|poem|composition|standard|piece)'
+NOT_SONG = r'(film|movie|album|band|novel|television|tv series|opera|operetta|play|musical|company|village|town|city|river|person|footballer|painter|poet|singer|dance|hero|officer|disc jockey|producer|list)'
 
 
-VERSION = 2  # songs recorded by an older version without a match are looked up again
+VERSION = 3  # songs recorded by an older version without a match are looked up again
 STATS = {'requests': 0, 'waits': 0, 'waited': 0}
 
 
@@ -43,7 +43,7 @@ def norm(text):
 
 
 def surname(name):
-    parts = re.split(r'[,;&]| and ', name or '')
+    parts = re.split(r'[,;&/]| and ', name or '')
     return [p.split()[-1].lower() for p in parts if p.split()]
 
 
@@ -55,20 +55,27 @@ def judge(titles, by, page):
     got = norm(page['title'])
     extract = page.get('extract', '')
     first = re.split(r'(?<=[a-z\)])\.\s', extract, maxsplit=1)[0].lower()
-    title_ok = got in want or norm(page.get('asked', '')) in want  # a redirect from the song's own title counts
-    song_ok = bool(re.search(r'\b' + SONG_WORDS + r'\b', first))
-    other = re.search(NOT_SONG, first) and not re.search(r'\b(song|hymn|carol|ballad)\b', first[:first.find(' is ') + 1 or 0])
-    names = [n for n in surname(by) if len(n) > 2 and n not in ('traditional', 'anonymous', 'unknown')]
+    said = re.search(r'\b(?:is|was|are|were)\b(.*)', first)
+    what = said.group(1) if said else first  # what the lead says the page is about, not its title
+    direct = got in want
+    title_ok = direct or norm(page.get('asked', '')) in want  # a redirect from the song's own title counts
+    song = re.search(r'\b' + SONG_WORDS + r'\b', what)
+    other = re.search(r'\b' + NOT_SONG + r'\b', what)
+    song_ok = bool(song) and not (other and other.start() < song.start())
+    names = [n for n in surname(by) if len(n) > 2 and n not in ('traditional', 'anonymous', 'unknown', 'spiritual')]
     by_ok = any(n in extract.lower() for n in names)
-    trad = bool(re.search(r'traditional|folk|anonymous|unknown|public domain', (by or '').lower())) or 'traditional' in first or 'folk' in first
+    trad = bool(re.search(r'traditional|folk|anonymous|unknown|public domain|spiritual', (by or '').lower())) or 'traditional' in first or 'folk' in first
     if not title_ok:
         return 'no', 'title differs'
-    if song_ok and not other and (by_ok or trad or '(' in page['title']):
+    modern = re.search(r'\b(19[3-9]\d|20\d\d)\b', what[:60])  # "is a 1967 song": another song of that name
+    long_title = len(got.split()) >= 2
+    if song_ok and (by_ok or trad or ('(' in page['title'] and long_title and not modern)):
         return 'matched', 'title and lead sentence fit'
-    if song_ok and not other:
+    if song_ok and direct and long_title and not modern:
+        return 'matched', 'same title and the lead reads as a song'
+    if song_ok:
         return 'review', 'title fits but the writer is not named in the lead'
     return 'review', 'title fits but the lead does not read as a song'
-
 
 def fetch(params):
     url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': '2', 'maxlag': 5})
