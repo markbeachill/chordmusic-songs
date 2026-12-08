@@ -581,7 +581,7 @@
   },
   "juanita": {
     "status": "none",
-    "v": 2
+    "v": 3
   },
   "just-a-closer-walk-with-thee": {
     "status": "matched",
@@ -608,8 +608,10 @@
     "v": 2
   },
   "let-me-call-you-sweetheart": {
-    "status": "review",
-    "v": 2
+    "status": "matched",
+    "title": "Let Me Call You Sweetheart",
+    "url": "https://en.wikipedia.org/wiki/Let_Me_Call_You_Sweetheart",
+    "v": 3
   },
   "lil-liza-jane": {
     "status": "matched",
@@ -618,8 +620,10 @@
     "v": 2
   },
   "listen-to-the-mockingbird": {
-    "status": "review",
-    "v": 2
+    "status": "matched",
+    "title": "Listen to the Mocking Bird",
+    "url": "https://en.wikipedia.org/wiki/Listen_to_the_Mocking_Bird",
+    "v": 3
   },
   "little-brown-jug": {
     "status": "matched",
@@ -646,8 +650,10 @@
     "v": 2
   },
   "look-for-the-silver-lining": {
-    "status": "review",
-    "v": 2
+    "status": "matched",
+    "title": "Look for the Silver Lining",
+    "url": "https://en.wikipedia.org/wiki/Look_for_the_Silver_Lining",
+    "v": 3
   },
   "low-bridge-everybody-down-fifteen-years-on-the-erie-canal": {
     "status": "matched",
@@ -657,6 +663,312 @@
   },
   "m-o-t-h-e-r": {
     "status": "none",
-    "v": 2
+    "v": 3
+  },
+  "mademoiselle-from-armentieres": {
+    "status": "matched",
+    "title": "Mademoiselle from Armenti\u00e8res",
+    "url": "https://en.wikipedia.org/wiki/Mademoiselle_from_Armenti%C3%A8res",
+    "v": 3
+  },
+  "man-who-broke-the-bank-at-monte-carlo": {
+    "status": "matched",
+    "title": "The Man Who Broke the Bank at Monte Carlo (song)",
+    "url": "https://en.wikipedia.org/wiki/The_Man_Who_Broke_the_Bank_at_Monte_Carlo_(song)",
+    "v": 3
+  },
+  "mary-had-a-little-lamb": {
+    "status": "matched",
+    "title": "Mary Had a Little Lamb",
+    "url": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+    "v": 3
+  },
+  "marys-a-grand-old-name": {
+    "status": "review",
+    "v": 3
+  },
+  "meet-me-in-st-louis-louis": {
+    "status": "review",
+    "v": 3
+  },
+  "memories": {
+    "status": "review",
+    "v": 3
+  },
+  "merry-widow-waltz": {
+    "status": "review",
+    "v": 3
+  },
+  "michael-row-the-boat-ashore": {
+    "status": "matched",
+    "title": "Michael, Row the Boat Ashore",
+    "url": "https://en.wikipedia.org/wiki/Michael,_Row_the_Boat_Ashore",
+    "v": 3
+  },
+  "moonlight-bay": {
+    "status": "matched",
+    "title": "Moonlight Bay",
+    "url": "https://en.wikipedia.org/wiki/Moonlight_Bay",
+    "v": 3
+  },
+  "mother-machree": {
+    "status": "matched",
+    "title": "Mother Machree (song)",
+    "url": "https://en.wikipedia.org/wiki/Mother_Machree_(song)",
+    "v": 3
+  },
+  "my-bonnie-lies-over-the-ocean": {
+    "status": "matched",
+    "title": "My Bonnie Lies over the Ocean",
+    "url": "https://en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean",
+    "v": 3
+  },
+  "my-buddy": {
+    "status": "matched",
+    "title": "My Buddy (song)",
+    "url": "https://en.wikipedia.org/wiki/My_Buddy_(song)",
+    "v": 3
+  },
+  "my-gal-sal": {
+    "status": "review",
+    "v": 3
+  },
+  "my-love-is-like-a-red-red-rose": {
+    "status": "matched",
+    "title": "A Red, Red Rose",
+    "url": "https://en.wikipedia.org/wiki/A_Red,_Red_Rose",
+    "v": 3
+  },
+  "my-old-kentucky-home": {
+    "status": "matched",
+    "title": "My Old Kentucky Home",
+    "url": "https://en.wikipedia.org/wiki/My_Old_Kentucky_Home",
+    "v": 3
+  },
+  "my-wild-irish-rose": {
+    "status": "review",
+    "v": 3
+  },
+  "nearer-my-god-to-thee": {
+    "status": "matched",
+    "title": "Nearer, My God, to Thee",
+    "url": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee",
+    "v": 3
+  },
+  "nobody": {
+    "status": "review",
+    "v": 3
+  },
+  "nobody-knows-you-when-youre-down-and-out": {
+    "status": "matched",
+    "title": "Nobody Knows You When You're Down and Out",
+    "url": "https://en.wikipedia.org/wiki/Nobody_Knows_You_When_You're_Down_and_Out",
+    "v": 3
+  },
+  "nobodys-fault-but-mine": {
+    "status": "matched",
+    "title": "It's Nobody's Fault but Mine",
+    "url": "https://en.wikipedia.org/wiki/It's_Nobody's_Fault_but_Mine",
+    "v": 3
+  },
+  "o-little-town-of-bethlehem": {
+    "status": "matched",
+    "title": "O Little Town of Bethlehem",
+    "url": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem",
+    "v": 3
+  },
+  "o-tannenbaum-o-christmas-tree": {
+    "status": "matched",
+    "title": "O Tannenbaum",
+    "url": "https://en.wikipedia.org/wiki/O_Tannenbaum",
+    "v": 3
+  },
+  "ode-to-joy": {
+    "status": "review",
+    "v": 3
+  },
+  "oh-dear-what-can-the-matter-be": {
+    "status": "matched",
+    "title": "Oh Dear! What Can the Matter Be?",
+    "url": "https://en.wikipedia.org/wiki/Oh_Dear!_What_Can_the_Matter_Be%3F",
+    "v": 3
+  },
+  "oh-dem-golden-slippers": {
+    "status": "matched",
+    "title": "Oh, Dem Golden Slippers",
+    "url": "https://en.wikipedia.org/wiki/Oh,_Dem_Golden_Slippers",
+    "v": 3
+  },
+  "oh-my-darling-clementine": {
+    "status": "matched",
+    "title": "Oh My Darling, Clementine",
+    "url": "https://en.wikipedia.org/wiki/Oh_My_Darling,_Clementine",
+    "v": 3
+  },
+  "oh-promise-me": {
+    "status": "matched",
+    "title": "Oh Promise Me",
+    "url": "https://en.wikipedia.org/wiki/Oh_Promise_Me",
+    "v": 3
+  },
+  "oh-susanna": {
+    "status": "matched",
+    "title": "Oh! Susanna",
+    "url": "https://en.wikipedia.org/wiki/Oh!_Susanna",
+    "v": 3
+  },
+  "oh-you-beautiful-doll": {
+    "status": "matched",
+    "title": "Oh, You Beautiful Doll",
+    "url": "https://en.wikipedia.org/wiki/Oh,_You_Beautiful_Doll",
+    "v": 3
+  },
+  "old-folks-at-home-swanee-river": {
+    "status": "matched",
+    "title": "Old Folks at Home",
+    "url": "https://en.wikipedia.org/wiki/Old_Folks_at_Home",
+    "v": 3
+  },
+  "old-gray-mare": {
+    "status": "matched",
+    "title": "The Old Gray Mare",
+    "url": "https://en.wikipedia.org/wiki/The_Old_Gray_Mare",
+    "v": 3
+  },
+  "old-macdonald-had-a-farm": {
+    "status": "matched",
+    "title": "Old MacDonald Had a Farm",
+    "url": "https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm",
+    "v": 3
+  },
+  "on-the-banks-of-the-wabash": {
+    "status": "matched",
+    "title": "On the Banks of the Wabash, Far Away",
+    "url": "https://en.wikipedia.org/wiki/On_the_Banks_of_the_Wabash,_Far_Away",
+    "v": 3
+  },
+  "on-top-of-old-smoky": {
+    "status": "matched",
+    "title": "On Top of Old Smoky",
+    "url": "https://en.wikipedia.org/wiki/On_Top_of_Old_Smoky",
+    "v": 3
+  },
+  "onward-christian-soldiers": {
+    "status": "matched",
+    "title": "Onward, Christian Soldiers",
+    "url": "https://en.wikipedia.org/wiki/Onward,_Christian_Soldiers",
+    "v": 3
+  },
+  "over-there": {
+    "status": "matched",
+    "title": "Over There",
+    "url": "https://en.wikipedia.org/wiki/Over_There",
+    "v": 3
+  },
+  "pack-up-your-troubles-in-your-old-kit-bag-and-smile-smile-smile": {
+    "status": "none",
+    "v": 3
+  },
+  "parade-of-the-wooden-soldiers": {
+    "status": "review",
+    "v": 3
+  },
+  "perfect-day-a": {
+    "status": "matched",
+    "title": "A Perfect Day (song)",
+    "url": "https://en.wikipedia.org/wiki/A_Perfect_Day_(song)",
+    "v": 3
+  },
+  "polly-wolly-doodle": {
+    "status": "matched",
+    "title": "Polly Wolly Doodle",
+    "url": "https://en.wikipedia.org/wiki/Polly_Wolly_Doodle",
+    "v": 3
+  },
+  "pomp-and-circumstance": {
+    "status": "matched",
+    "title": "Pomp and Circumstance Marches",
+    "url": "https://en.wikipedia.org/wiki/Pomp_and_Circumstance_Marches",
+    "v": 3
+  },
+  "poor-butterfly": {
+    "status": "matched",
+    "title": "Poor Butterfly",
+    "url": "https://en.wikipedia.org/wiki/Poor_Butterfly",
+    "v": 3
+  },
+  "pop-goes-the-weasel": {
+    "status": "matched",
+    "title": "Pop Goes the Weasel",
+    "url": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+    "v": 3
+  },
+  "pretty-baby": {
+    "status": "matched",
+    "title": "Pretty Baby (Tony Jackson song)",
+    "url": "https://en.wikipedia.org/wiki/Pretty_Baby_(Tony_Jackson_song)",
+    "v": 3
+  },
+  "put-on-your-old-grey-bonnet": {
+    "status": "review",
+    "v": 3
+  },
+  "red-river-valley": {
+    "status": "matched",
+    "title": "Red River Valley (song)",
+    "url": "https://en.wikipedia.org/wiki/Red_River_Valley_(song)",
+    "v": 3
+  },
+  "reuben-and-rachel": {
+    "status": "matched",
+    "title": "Reuben and Rachel",
+    "url": "https://en.wikipedia.org/wiki/Reuben_and_Rachel",
+    "v": 3
+  },
+  "rock-a-bye-baby": {
+    "status": "matched",
+    "title": "Rock-a-bye Baby",
+    "url": "https://en.wikipedia.org/wiki/Rock-a-bye_Baby",
+    "v": 3
+  },
+  "rose-of-washington-square": {
+    "status": "review",
+    "v": 3
+  },
+  "rose-room": {
+    "status": "matched",
+    "title": "Rose Room",
+    "url": "https://en.wikipedia.org/wiki/Rose_Room",
+    "v": 3
+  },
+  "row-row-row-your-boat-4-part-round": {
+    "status": "matched",
+    "title": "Row, Row, Row Your Boat",
+    "url": "https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat",
+    "v": 3
+  },
+  "santa-lucia": {
+    "status": "matched",
+    "title": "Santa Lucia (song)",
+    "url": "https://en.wikipedia.org/wiki/Santa_Lucia_(song)",
+    "v": 3
+  },
+  "scarborough-fair": {
+    "status": "matched",
+    "title": "Scarborough Fair (ballad)",
+    "url": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
+    "v": 3
+  },
+  "school-days": {
+    "status": "matched",
+    "title": "School Days (Will D. Cobb and Gus Edwards song)",
+    "url": "https://en.wikipedia.org/wiki/School_Days_(Will_D._Cobb_and_Gus_Edwards_song)",
+    "v": 3
+  },
+  "shall-we-gather-at-the-river": {
+    "status": "matched",
+    "title": "Shall We Gather at the River?",
+    "url": "https://en.wikipedia.org/wiki/Shall_We_Gather_at_the_River%3F",
+    "v": 3
   }
 }
