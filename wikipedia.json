@@ -970,5 +970,283 @@
     "title": "Shall We Gather at the River?",
     "url": "https://en.wikipedia.org/wiki/Shall_We_Gather_at_the_River%3F",
     "v": 3
+  },
+  "shell-be-comin-round-the-mountain": {
+    "status": "matched",
+    "title": "She'll Be Coming 'Round the Mountain",
+    "url": "https://en.wikipedia.org/wiki/She'll_Be_Coming_'Round_the_Mountain",
+    "v": 3
+  },
+  "shenandoah": {
+    "status": "matched",
+    "title": "Oh Shenandoah",
+    "url": "https://en.wikipedia.org/wiki/Oh_Shenandoah",
+    "v": 3
+  },
+  "shoo-fly-dont-bother-me": {
+    "status": "matched",
+    "title": "Shoo Fly, Don't Bother Me",
+    "url": "https://en.wikipedia.org/wiki/Shoo_Fly,_Don't_Bother_Me",
+    "v": 3
+  },
+  "sidewalks-of-new-york-the": {
+    "status": "matched",
+    "title": "The Sidewalks of New York",
+    "url": "https://en.wikipedia.org/wiki/The_Sidewalks_of_New_York",
+    "v": 3
+  },
+  "silent-night": {
+    "status": "matched",
+    "title": "Silent Night",
+    "url": "https://en.wikipedia.org/wiki/Silent_Night",
+    "v": 3
+  },
+  "silver-threads-among-the-gold": {
+    "status": "matched",
+    "title": "Silver Threads Among the Gold",
+    "url": "https://en.wikipedia.org/wiki/Silver_Threads_Among_the_Gold",
+    "v": 3
+  },
+  "simple-gifts": {
+    "status": "matched",
+    "title": "Simple Gifts",
+    "url": "https://en.wikipedia.org/wiki/Simple_Gifts",
+    "v": 3
+  },
+  "sleep": {
+    "status": "review",
+    "v": 3
+  },
+  "smiles": {
+    "status": "review",
+    "v": 3
+  },
+  "somebody-stole-my-gal": {
+    "status": "matched",
+    "title": "Somebody Stole My Gal",
+    "url": "https://en.wikipedia.org/wiki/Somebody_Stole_My_Gal",
+    "v": 3
+  },
+  "sometimes-i-feel-like-a-motherless-child": {
+    "status": "matched",
+    "title": "Sometimes I Feel Like a Motherless Child",
+    "url": "https://en.wikipedia.org/wiki/Sometimes_I_Feel_Like_a_Motherless_Child",
+    "v": 3
+  },
+  "st-james-infirmary": {
+    "status": "none",
+    "v": 3
+  },
+  "star-spangled-banner-the": {
+    "status": "matched",
+    "title": "The Star-Spangled Banner",
+    "url": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner",
+    "v": 3
+  },
+  "streets-of-laredo-the-cowboys-lament": {
+    "status": "matched",
+    "title": "Streets of Laredo (song)",
+    "url": "https://en.wikipedia.org/wiki/Streets_of_Laredo_(song)",
+    "v": 3
+  },
+  "sweet-adeline": {
+    "status": "matched",
+    "title": "Sweet Adeline (song)",
+    "url": "https://en.wikipedia.org/wiki/Sweet_Adeline_(song)",
+    "v": 3
+  },
+  "sweet-betsy-from-pike": {
+    "status": "matched",
+    "title": "Sweet Betsy from Pike",
+    "url": "https://en.wikipedia.org/wiki/Sweet_Betsy_from_Pike",
+    "v": 3
+  },
+  "ta-ra-ra-boom-de-ay": {
+    "status": "matched",
+    "title": "Ta-ra-ra Boom-de-ay",
+    "url": "https://en.wikipedia.org/wiki/Ta-ra-ra_Boom-de-ay",
+    "v": 3
+  },
+  "taint-nobodys-bizness-if-i-do": {
+    "status": "none",
+    "v": 3
+  },
+  "the-wild-rover": {
+    "status": "matched",
+    "title": "The Wild Rover",
+    "url": "https://en.wikipedia.org/wiki/The_Wild_Rover",
+    "v": 3
+  },
+  "there-is-a-tavern-in-the-town": {
+    "status": "review",
+    "v": 3
+  },
+  "they-didnt-believe-me": {
+    "status": "matched",
+    "title": "They Didn't Believe Me",
+    "url": "https://en.wikipedia.org/wiki/They_Didn't_Believe_Me",
+    "v": 3
+  },
+  "this-old-man": {
+    "status": "matched",
+    "title": "This Old Man",
+    "url": "https://en.wikipedia.org/wiki/This_Old_Man",
+    "v": 3
+  },
+  "till-we-meet-again": {
+    "status": "matched",
+    "title": "Till We Meet Again (1918 song)",
+    "url": "https://en.wikipedia.org/wiki/Till_We_Meet_Again_(1918_song)",
+    "v": 3
+  },
+  "tisket-a-tasket-a": {
+    "status": "matched",
+    "title": "A-Tisket, A-Tasket",
+    "url": "https://en.wikipedia.org/wiki/A-Tisket,_A-Tasket",
+    "v": 3
+  },
+  "to-a-wild-rose": {
+    "status": "matched",
+    "title": "To a Wild Rose",
+    "url": "https://en.wikipedia.org/wiki/To_a_Wild_Rose",
+    "v": 3
+  },
+  "too-ra-loo-ra-loo-ral": {
+    "status": "matched",
+    "title": "Too Ra Loo Ra Loo Ral",
+    "url": "https://en.wikipedia.org/wiki/Too_Ra_Loo_Ra_Loo_Ral",
+    "v": 3
+  },
+  "toot-toot-tootsie-goodbye": {
+    "status": "matched",
+    "title": "Toot, Toot, Tootsie (Goo' Bye!)",
+    "url": "https://en.wikipedia.org/wiki/Toot,_Toot,_Tootsie_(Goo'_Bye!)",
+    "v": 3
+  },
+  "toyland": {
+    "status": "review",
+    "v": 3
+  },
+  "turkey-in-the-straw": {
+    "status": "matched",
+    "title": "Turkey in the Straw",
+    "url": "https://en.wikipedia.org/wiki/Turkey_in_the_Straw",
+    "v": 3
+  },
+  "twinkle-twinkle-little-star": {
+    "status": "matched",
+    "title": "Twinkle, Twinkle, Little Star",
+    "url": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+    "v": 3
+  },
+  "vive-la-compagnie": {
+    "status": "none",
+    "v": 3
+  },
+  "wait-till-the-sun-shines-nellie": {
+    "status": "matched",
+    "title": "Wait 'Till the Sun Shines, Nellie",
+    "url": "https://en.wikipedia.org/wiki/Wait_'Till_the_Sun_Shines,_Nellie",
+    "v": 3
+  },
+  "waltzing-matilda": {
+    "status": "matched",
+    "title": "Waltzing Matilda",
+    "url": "https://en.wikipedia.org/wiki/Waltzing_Matilda",
+    "v": 3
+  },
+  "wang-wang-blues": {
+    "status": "matched",
+    "title": "Wang Wang Blues",
+    "url": "https://en.wikipedia.org/wiki/Wang_Wang_Blues",
+    "v": 3
+  },
+  "washington-and-lee-swing": {
+    "status": "matched",
+    "title": "Washington and Lee Swing",
+    "url": "https://en.wikipedia.org/wiki/Washington_and_Lee_Swing",
+    "v": 3
+  },
+  "wayfaring-stranger": {
+    "status": "matched",
+    "title": "The Wayfaring Stranger (song)",
+    "url": "https://en.wikipedia.org/wiki/The_Wayfaring_Stranger_(song)",
+    "v": 3
+  },
+  "we-wish-you-a-merry-christmas": {
+    "status": "matched",
+    "title": "We Wish You a Merry Christmas",
+    "url": "https://en.wikipedia.org/wiki/We_Wish_You_a_Merry_Christmas",
+    "v": 3
+  },
+  "were-you-there": {
+    "status": "matched",
+    "title": "Were You There",
+    "url": "https://en.wikipedia.org/wiki/Were_You_There",
+    "v": 3
+  },
+  "what-a-friend-we-have-in-jesus": {
+    "status": "matched",
+    "title": "What a Friend We Have in Jesus",
+    "url": "https://en.wikipedia.org/wiki/What_a_Friend_We_Have_in_Jesus",
+    "v": 3
+  },
+  "when-hearts-are-young": {
+    "status": "none",
+    "v": 3
+  },
+  "when-johnny-comes-marching-home": {
+    "status": "matched",
+    "title": "When Johnny Comes Marching Home",
+    "url": "https://en.wikipedia.org/wiki/When_Johnny_Comes_Marching_Home",
+    "v": 3
+  },
+  "when-the-saints-go-marching-in": {
+    "status": "matched",
+    "title": "When the Saints Go Marching In",
+    "url": "https://en.wikipedia.org/wiki/When_the_Saints_Go_Marching_In",
+    "v": 3
+  },
+  "when-you-and-i-were-young-maggie": {
+    "status": "matched",
+    "title": "When You and I Were Young, Maggie",
+    "url": "https://en.wikipedia.org/wiki/When_You_and_I_Were_Young,_Maggie",
+    "v": 3
+  },
+  "when-you-wore-a-tulip": {
+    "status": "none",
+    "v": 3
+  },
+  "where-oh-where-has-my-little-dog-gone": {
+    "status": "none",
+    "v": 3
+  },
+  "yankee-doodle": {
+    "status": "matched",
+    "title": "Yankee Doodle",
+    "url": "https://en.wikipedia.org/wiki/Yankee_Doodle",
+    "v": 3
+  },
+  "yankee-doodle-boy": {
+    "status": "matched",
+    "title": "The Yankee Doodle Boy",
+    "url": "https://en.wikipedia.org/wiki/The_Yankee_Doodle_Boy",
+    "v": 3
+  },
+  "you-made-me-love-you": {
+    "status": "matched",
+    "title": "You Made Me Love You (I Didn't Want to Do It)",
+    "url": "https://en.wikipedia.org/wiki/You_Made_Me_Love_You_(I_Didn't_Want_to_Do_It)",
+    "v": 3
+  },
+  "you-tell-me-your-dream-ill-tell-you-mine": {
+    "status": "none",
+    "v": 3
+  },
+  "youre-a-grand-old-flag": {
+    "status": "matched",
+    "title": "You're a Grand Old Flag",
+    "url": "https://en.wikipedia.org/wiki/You're_a_Grand_Old_Flag",
+    "v": 3
   }
 }

@@ -142,5 +142,29 @@
     "song": "Rose Of Washington Square",
     "title": "Rose of Washington Square",
     "url": "https://en.wikipedia.org/wiki/Rose_of_Washington_Square"
+  },
+  "sleep": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Sleep",
+    "title": "Sleep",
+    "url": "https://en.wikipedia.org/wiki/Sleep"
+  },
+  "smiles": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Smiles",
+    "title": "Smile",
+    "url": "https://en.wikipedia.org/wiki/Smile"
+  },
+  "there-is-a-tavern-in-the-town": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "There Is A Tavern In The Town",
+    "title": "There is a Tavern in the Town",
+    "url": "https://en.wikipedia.org/wiki/There_is_a_Tavern_in_the_Town"
+  },
+  "toyland": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Toyland",
+    "title": "Babes in Toyland (operetta)",
+    "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland_(operetta)"
   }
 }
