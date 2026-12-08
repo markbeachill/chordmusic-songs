@@ -167,6 +167,12 @@
     "title": "Good King Wenceslas",
     "url": "https://en.wikipedia.org/wiki/Good_King_Wenceslas"
   },
+  "hail-hail-the-gangs-all-here": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Hail! Hail! The Gang\u2019S All Here",
+    "title": "Hail, Hail, the Gang's All Here",
+    "url": "https://en.wikipedia.org/wiki/Hail,_Hail,_the_Gang's_All_Here"
+  },
   "hail-to-the-chief": {
     "reason": "title fits but the writer is not named in the lead",
     "song": "Hail To The Chief",
@@ -191,6 +197,12 @@
     "title": "Home on the Range",
     "url": "https://en.wikipedia.org/wiki/Home_on_the_Range"
   },
+  "i-never-knew-i-could-love-anybody": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "I Never Knew (I Could Love Anybody)",
+    "title": "Roger Sanchez",
+    "url": "https://en.wikipedia.org/wiki/Roger_Sanchez"
+  },
   "if-you-were-the-only-girl-in-the-world": {
     "reason": "title fits but the lead does not read as a song",
     "song": "If You Were The Only Girl In The World",
@@ -214,5 +226,53 @@
     "song": "In The Shade Of The Old Apple Tree",
     "title": "In the Shade of the Old Apple Tree",
     "url": "https://en.wikipedia.org/wiki/In_the_Shade_of_the_Old_Apple_Tree"
+  },
+  "in-the-sweet-bye-and-bye": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "In The Sweet Bye And Bye",
+    "title": "In the Sweet By-and-By",
+    "url": "https://en.wikipedia.org/wiki/In_the_Sweet_By-and-By"
+  },
+  "indiana-back-home-in": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Indiana (Back Home In)",
+    "title": "Indiana (song)",
+    "url": "https://en.wikipedia.org/wiki/Indiana_(song)"
+  },
+  "it-came-upon-a-midnight-clear": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "It Came Upon A Midnight Clear",
+    "title": "It Came Upon the Midnight Clear",
+    "url": "https://en.wikipedia.org/wiki/It_Came_Upon_the_Midnight_Clear"
+  },
+  "john-henry": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "John Henry",
+    "title": "John Henry (folklore)",
+    "url": "https://en.wikipedia.org/wiki/John_Henry_(folklore)"
+  },
+  "joy-to-the-world": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Joy To The World",
+    "title": "Joy to the World",
+    "url": "https://en.wikipedia.org/wiki/Joy_to_the_World"
+  },
+  "let-me-call-you-sweetheart": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Let Me Call You Sweetheart",
+    "title": "Let Me Call You Sweetheart",
+    "url": "https://en.wikipedia.org/wiki/Let_Me_Call_You_Sweetheart"
+  },
+  "listen-to-the-mockingbird": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Listen To The Mockingbird",
+    "title": "Listen to the Mocking Bird",
+    "url": "https://en.wikipedia.org/wiki/Listen_to_the_Mocking_Bird"
+  },
+  "look-for-the-silver-lining": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Look For The Silver Lining",
+    "title": "Look for the Silver Lining",
+    "url": "https://en.wikipedia.org/wiki/Look_for_the_Silver_Lining"
   }
 }
