@@ -3,7 +3,11 @@
 
   python wikipedia.py find            look up songs not yet recorded (safe to re-run)
   python wikipedia.py find --redo     look everything up again (keeps manual entries)
+  python wikipedia.py find --minutes 10   stop after about 10 minutes (progress is kept)
   python wikipedia.py report          counts, plus the uncertain songs
+
+Progress is saved after every 10 songs. Only one run at a time: a second run finds
+.wikipedia.lock and stops (a lock older than 3 hours is treated as left over and ignored).
 
 Only a clear match is written to wikipedia.json ("matched"). Anything doubtful goes to
 wikipedia-review.json for a person to settle: put the right URL in wikipedia.json by hand
@@ -12,7 +16,7 @@ recorded as "none" so it is not searched again.
 
 The page shows a link only. Wikipedia text is CC BY-SA, so the songbook does not copy it.
 """
-import json, re, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -20,6 +24,13 @@ API = 'https://en.wikipedia.org/w/api.php'
 AGENT = 'ChordMusicSongbook-wikipedia-lookup/1.0 (public-domain songbook script)'
 SONG_WORDS = r'(song|hymn|carol|ballad|folk song|march|waltz|spiritual|nursery rhyme|lullaby|anthem|shanty|chanty|tune|melody|ditty|round|air|rag|polka|lyric)'
 NOT_SONG = r'^(?:[^.]{0,120}?)\b(film|movie|album|band|novel|television|tv series|opera|play|musical|company|village|town|river|person|footballer|painter|poet|singer)\b'
+
+
+STATS = {'requests': 0, 'waits': 0, 'waited': 0}
+
+
+class NoAnswer(Exception):
+    pass
 
 
 def norm(text):
@@ -62,6 +73,7 @@ def fetch(params):
     url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': '2', 'maxlag': 5})
     request = urllib.request.Request(url, headers={'User-Agent': AGENT, 'Accept-Encoding': 'identity'})
     for attempt in range(8):
+        STATS['requests'] += 1
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 data = json.load(response)
@@ -71,10 +83,14 @@ def fetch(params):
             return data
         except urllib.error.HTTPError as err:
             wait = err.headers.get('Retry-After') if err.headers else None
-            time.sleep(min(int(wait), 120) if wait and wait.isdigit() else 5 * (attempt + 1))
+            wait = min(int(wait), 120) if wait and wait.isdigit() else 5 * (attempt + 1)
+            STATS['waits'] += 1
+            STATS['waited'] += wait
+            print('  Wikipedia answered %s, waiting %ss' % (err.code, wait), file=sys.stderr, flush=True)
+            time.sleep(wait)
         except Exception:
             time.sleep(3 * (attempt + 1))
-    raise SystemExit('Wikipedia did not answer: ' + url)
+    raise NoAnswer(url)
 
 
 def pages_for(titles):
@@ -179,25 +195,57 @@ def main(argv):
             print(' ', sid, '->', v['title'], '(' + v['reason'] + ')')
         return
     redo = '--redo' in argv
+    minutes = float(argv[argv.index('--minutes') + 1]) if '--minutes' in argv else None
     todo = {sid: s for sid, s in base_songs().items()
             if redo or sid not in store} if command == 'find' else {}
     todo = {sid: song for sid, song in todo.items() if not store.get(sid, {}).get('manual')}
-    for sid, (status, page, reason) in lookup_many(todo).items():
-        song = todo[sid]
-        if status == 'matched':
-            store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title'])}
-            review.pop(sid, None)
-        elif status == 'review':
-            store[sid] = {'status': 'review'}
-            review[sid] = {'title': page['title'], 'url': url_of(page['title']), 'reason': reason, 'song': song['titles'][0]}
-        else:
-            store[sid] = {'status': 'none'}
-            review.pop(sid, None)
-        print(sid, store[sid]['status'], flush=True)
+    lock = ROOT / '.wikipedia.lock'
+    if lock.exists() and time.time() - lock.stat().st_mtime < 3 * 3600:
+        print('Another run is going (.wikipedia.lock); stopping.')
+        return 3
+    lock.write_text(str(os.getpid()), encoding='utf-8')
+    started, done, code = time.time(), 0, 0
+    try:
+        ids = sorted(todo)
+        for i in range(0, len(ids), 10):
+            if minutes is not None and time.time() - started > minutes * 60:
+                break
+            chunk = {sid: todo[sid] for sid in ids[i:i + 10]}
+            try:
+                results = lookup_many(chunk)
+            except NoAnswer:
+                print('Wikipedia stopped answering; progress kept, try again later.', file=sys.stderr)
+                code = 2
+                break
+            for sid, (status, page, reason) in results.items():
+                record(store, review, sid, chunk[sid], status, page, reason)
+            done += len(chunk)
+            save(store_file, store, review_file, review)
+    finally:
+        lock.unlink(missing_ok=True)
+    left = len(todo) - done
+    print('This run: %d songs in %ds, %d requests, %d waits (%ds); %d songs left.'
+          % (done, time.time() - started, STATS['requests'], STATS['waits'], STATS['waited'], left))
+    main(['', 'report'])
+    return code if code else (1 if left else 0)
+
+
+def record(store, review, sid, song, status, page, reason):
+    if status == 'matched':
+        store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title'])}
+        review.pop(sid, None)
+    elif status == 'review':
+        store[sid] = {'status': 'review'}
+        review[sid] = {'title': page['title'], 'url': url_of(page['title']), 'reason': reason, 'song': song['titles'][0]}
+    else:
+        store[sid] = {'status': 'none'}
+        review.pop(sid, None)
+    print(sid, store[sid]['status'], flush=True)
+
+
+def save(store_file, store, review_file, review):
     store_file.write_text(json.dumps(store, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     review_file.write_text(json.dumps(review, indent=2, sort_keys=True) + '\n', encoding='utf-8')
-    main(['', 'report'])
-
 
 if __name__ == '__main__':
-    main(sys.argv)
+    sys.exit(main(sys.argv))
