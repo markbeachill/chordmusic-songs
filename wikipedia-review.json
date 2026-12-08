@@ -1,1 +1,74 @@
-{}
+{
+  "adeste-fideles": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Adeste Fideles",
+    "title": "O Come, All Ye Faithful",
+    "url": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
+  },
+  "alma-mater": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Alma Mater",
+    "title": "List of school songs",
+    "url": "https://en.wikipedia.org/wiki/List_of_school_songs"
+  },
+  "america-the-beautiful": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "America The Beautiful",
+    "title": "America the Beautiful",
+    "url": "https://en.wikipedia.org/wiki/America_the_Beautiful"
+  },
+  "annie-laurie": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Annie Laurie",
+    "title": "Annie Laurie",
+    "url": "https://en.wikipedia.org/wiki/Annie_Laurie"
+  },
+  "aura-lee": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Aura Lee",
+    "title": "Aura Lea",
+    "url": "https://en.wikipedia.org/wiki/Aura_Lea"
+  },
+  "avalon": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Avalon",
+    "title": "Avalon",
+    "url": "https://en.wikipedia.org/wiki/Avalon"
+  },
+  "away-in-a-manger": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Away In A Manger",
+    "title": "Away in a Manger",
+    "url": "https://en.wikipedia.org/wiki/Away_in_a_Manger"
+  },
+  "ballin-the-jack": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Ballin' The Jack",
+    "title": "Ballin' the Jack",
+    "url": "https://en.wikipedia.org/wiki/Ballin'_the_Jack"
+  },
+  "band-played-on": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Band Played On",
+    "title": "Analog Man (album)",
+    "url": "https://en.wikipedia.org/wiki/Analog_Man_(album)"
+  },
+  "beautiful-ohio": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Beautiful Ohio",
+    "title": "Beautiful Ohio",
+    "url": "https://en.wikipedia.org/wiki/Beautiful_Ohio"
+  },
+  "bowery": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Bowery",
+    "title": "Bowery (song)",
+    "url": "https://en.wikipedia.org/wiki/Bowery_(song)"
+  },
+  "carolina-in-the-morning": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Carolina In The Morning",
+    "title": "Carolina in the Morning",
+    "url": "https://en.wikipedia.org/wiki/Carolina_in_the_Morning"
+  }
+}
