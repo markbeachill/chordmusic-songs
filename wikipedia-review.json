@@ -5,6 +5,18 @@
     "title": "O Come, All Ye Faithful",
     "url": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
   },
+  "ah-sweet-mystery-of-life": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Ah! Sweet Mystery Of Life",
+    "title": "Naughty Marietta (operetta)",
+    "url": "https://en.wikipedia.org/wiki/Naughty_Marietta_(operetta)"
+  },
+  "aint-we-got-fun": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Ain\u2019T We Got Fun",
+    "title": "Ain't We Got Fun",
+    "url": "https://en.wikipedia.org/wiki/Ain't_We_Got_Fun"
+  },
   "alma-mater": {
     "reason": "title fits but the writer is not named in the lead",
     "song": "Alma Mater",
@@ -29,12 +41,6 @@
     "title": "Aura Lea",
     "url": "https://en.wikipedia.org/wiki/Aura_Lea"
   },
-  "avalon": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Avalon",
-    "title": "Avalon",
-    "url": "https://en.wikipedia.org/wiki/Avalon"
-  },
   "away-in-a-manger": {
     "reason": "title fits but the writer is not named in the lead",
     "song": "Away In A Manger",
@@ -46,6 +52,12 @@
     "song": "Ballin' The Jack",
     "title": "Ballin' the Jack",
     "url": "https://en.wikipedia.org/wiki/Ballin'_the_Jack"
+  },
+  "balm-in-gilead": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Balm In Gilead",
+    "title": "Balm in Gilead",
+    "url": "https://en.wikipedia.org/wiki/Balm_in_Gilead"
   },
   "band-played-on": {
     "reason": "title fits but the lead does not read as a song",
@@ -65,6 +77,12 @@
     "title": "Bowery (song)",
     "url": "https://en.wikipedia.org/wiki/Bowery_(song)"
   },
+  "caissons-go-rolling-along": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Caissons Go Rolling Along",
+    "title": "Edmund L. Gruber",
+    "url": "https://en.wikipedia.org/wiki/Edmund_L._Gruber"
+  },
   "carolina-in-the-morning": {
     "reason": "title fits but the writer is not named in the lead",
     "song": "Carolina In The Morning",
@@ -80,8 +98,8 @@
   "charleston": {
     "reason": "title fits but the lead does not read as a song",
     "song": "Charleston",
-    "title": "Charleston (1923 song)",
-    "url": "https://en.wikipedia.org/wiki/Charleston_(1923_song)"
+    "title": "Charleston (dance)",
+    "url": "https://en.wikipedia.org/wiki/Charleston_(dance)"
   },
   "chicago": {
     "reason": "title fits but the lead does not read as a song",
