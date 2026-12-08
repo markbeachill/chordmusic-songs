@@ -12,7 +12,7 @@ recorded as "none" so it is not searched again.
 
 The page shows a link only. Wikipedia text is CC BY-SA, so the songbook does not copy it.
 """
-import json, re, sys, time, urllib.parse, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -59,44 +59,56 @@ def judge(titles, by, page):
 
 
 def fetch(params):
-    url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': '2'})
-    request = urllib.request.Request(url, headers={'User-Agent': AGENT})
-    for attempt in range(4):
+    url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': '2', 'maxlag': 5})
+    request = urllib.request.Request(url, headers={'User-Agent': AGENT, 'Accept-Encoding': 'identity'})
+    for attempt in range(8):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
-                return json.load(response)
+                data = json.load(response)
+            if 'error' in data and data['error'].get('code') == 'maxlag':
+                time.sleep(5)
+                continue
+            return data
+        except urllib.error.HTTPError as err:
+            wait = err.headers.get('Retry-After') if err.headers else None
+            time.sleep(min(int(wait), 120) if wait and wait.isdigit() else 5 * (attempt + 1))
         except Exception:
-            time.sleep(2 * (attempt + 1))
+            time.sleep(3 * (attempt + 1))
     raise SystemExit('Wikipedia did not answer: ' + url)
 
 
 def pages_for(titles):
+    """Resolve up to 20 titles in one request: {title asked: page or None}."""
     data = fetch({'action': 'query', 'titles': '|'.join(titles), 'redirects': 1, 'prop': 'extracts|pageprops',
                   'ppprop': 'disambiguation', 'exintro': 1, 'explaintext': 1, 'exsentences': 3, 'exlimit': 'max'})
-    out = []
-    for page in data.get('query', {}).get('pages', []):
-        if page.get('missing'):
-            continue
-        out.append({'title': page['title'], 'extract': page.get('extract', ''),
-                    'disambig': 'disambiguation' in (page.get('pageprops') or {})})
+    query = data.get('query', {})
+    moved = {x['from']: x['to'] for x in query.get('normalized', [])}
+    redirected = {x['from']: x['to'] for x in query.get('redirects', [])}
+    found = {}
+    for page in query.get('pages', []):
+        if not page.get('missing'):
+            found[page['title']] = {'title': page['title'], 'extract': page.get('extract', ''),
+                                    'disambig': 'disambiguation' in (page.get('pageprops') or {})}
+    out = {}
+    for title in titles:
+        final = moved.get(title, title)
+        final = redirected.get(final, final)
+        out[title] = found.get(final)
     return out
 
 
-def lookup(titles, by):
+def candidates_for(titles):
+    out = []
+    for i, title in enumerate(titles[:2]):
+        for suffix in ((' (song)', ' (hymn)', ' (folk song)', ' (nursery rhyme)', ' (carol)', ' (ballad)', '') if i == 0 else (' (song)', '')):
+            out.append(title + suffix)
+    return out
+
+
+def decide(titles, by, pages):
     seen, best = set(), None
-    candidates = []
-    for title in titles[:2]:
-        for suffix in (' (song)', ' (hymn)', ' (folk song)', ' (nursery rhyme)', ' (carol)', ' (ballad)', ''):
-            candidates.append(title + suffix)
-    pages = []
-    for i in range(0, len(candidates), 10):
-        pages += pages_for(candidates[i:i + 10])
-    found = fetch({'action': 'query', 'list': 'search', 'srsearch': '"%s" song' % titles[0], 'srlimit': 3})
-    names = [hit['title'] for hit in found.get('query', {}).get('search', [])]
-    if names:
-        pages += pages_for(names)
     for page in pages:
-        if page['title'] in seen:
+        if not page or page['title'] in seen:
             continue
         seen.add(page['title'])
         verdict, reason = judge(titles, by, page)
@@ -105,6 +117,31 @@ def lookup(titles, by):
         if verdict == 'review' and best is None:
             best = ('review', page, reason)
     return best or ('none', None, 'no article with that title')
+
+
+def lookup_many(songs):
+    """songs: {id: {'titles', 'by'}} -> {id: (status, page, reason)}. About 20 titles a request;
+    a search only for songs whose guessed titles found nothing."""
+    wanted = sorted({c for song in songs.values() for c in candidates_for(song['titles'])})
+    resolved = {}
+    for i in range(0, len(wanted), 20):
+        resolved.update(pages_for(wanted[i:i + 20]))
+        time.sleep(0.5)
+    results, retry = {}, {}
+    for sid, song in songs.items():
+        results[sid] = decide(song['titles'], song['by'], [resolved.get(c) for c in candidates_for(song['titles'])])
+        if results[sid][0] != 'matched':
+            retry[sid] = song
+    for sid, song in retry.items():
+        found = fetch({'action': 'query', 'list': 'search', 'srsearch': '"%s" song' % song['titles'][0], 'srlimit': 3})
+        names = [hit['title'] for hit in found.get('query', {}).get('search', [])]
+        time.sleep(0.5)
+        if not names:
+            continue
+        extra = decide(song['titles'], song['by'], list(pages_for(names).values()))
+        if extra[0] == 'matched' or (extra[0] == 'review' and results[sid][0] == 'none'):
+            results[sid] = extra
+    return results
 
 
 def url_of(title):
@@ -144,10 +181,9 @@ def main(argv):
     redo = '--redo' in argv
     todo = {sid: s for sid, s in base_songs().items()
             if redo or sid not in store} if command == 'find' else {}
-    for n, (sid, song) in enumerate(todo.items(), 1):
-        if store.get(sid, {}).get('manual'):
-            continue
-        status, page, reason = lookup(song['titles'], song['by'])
+    todo = {sid: song for sid, song in todo.items() if not store.get(sid, {}).get('manual')}
+    for sid, (status, page, reason) in lookup_many(todo).items():
+        song = todo[sid]
         if status == 'matched':
             store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title'])}
             review.pop(sid, None)
@@ -156,11 +192,8 @@ def main(argv):
             review[sid] = {'title': page['title'], 'url': url_of(page['title']), 'reason': reason, 'song': song['titles'][0]}
         else:
             store[sid] = {'status': 'none'}
-        print('%d/%d' % (n, len(todo)), sid, store[sid]['status'], flush=True)
-        if n % 10 == 0:
-            store_file.write_text(json.dumps(store, indent=2, sort_keys=True) + '\n', encoding='utf-8')
-            review_file.write_text(json.dumps(review, indent=2, sort_keys=True) + '\n', encoding='utf-8')
-        time.sleep(0.3)
+            review.pop(sid, None)
+        print(sid, store[sid]['status'], flush=True)
     store_file.write_text(json.dumps(store, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     review_file.write_text(json.dumps(review, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     main(['', 'report'])

@@ -30,3 +30,11 @@ class Judge(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+class Batch(unittest.TestCase):
+    def test_candidates_and_decide(self):
+        import wikipedia as w
+        self.assertEqual(w.candidates_for(['A', 'B'])[-2:], ['B (song)', 'B'])
+        page = {'title': 'Clementine (song)', 'extract': 'It is a traditional folk ballad.', 'disambig': False}
+        self.assertEqual(w.decide(['Clementine'], 'Percy Montrose', [None, page])[0], 'matched')
+        self.assertEqual(w.decide(['Clementine'], 'x', [None])[0], 'none')
