@@ -5,8 +5,10 @@
     "url": "https://en.wikipedia.org/wiki/Abide_with_Me"
   },
   "adeste-fideles": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "O Come, All Ye Faithful",
+    "url": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
   },
   "after-the-ball": {
     "status": "matched",
@@ -14,8 +16,10 @@
     "url": "https://en.wikipedia.org/wiki/After_the_Ball_(song)"
   },
   "ah-sweet-mystery-of-life": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Naughty Marietta (operetta)",
+    "url": "https://en.wikipedia.org/wiki/Naughty_Marietta_(operetta)"
   },
   "aint-we-got-fun": {
     "status": "matched",
@@ -29,8 +33,8 @@
     "url": "https://en.wikipedia.org/wiki/All_the_Pretty_Little_Horses"
   },
   "alma-mater": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "none"
   },
   "aloha-oe": {
     "status": "matched",
@@ -120,8 +124,10 @@
     "v": 3
   },
   "balm-in-gilead": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Balm in Gilead",
+    "url": "https://en.wikipedia.org/wiki/Balm_in_Gilead"
   },
   "band-played-on": {
     "status": "matched",
@@ -208,10 +214,10 @@
     "v": 2
   },
   "casey-jones": {
+    "manual": true,
     "status": "matched",
-    "title": "Casey Jones (Grateful Dead song)",
-    "url": "https://en.wikipedia.org/wiki/Casey_Jones_(Grateful_Dead_song)",
-    "v": 3
+    "title": "The Ballad of Casey Jones",
+    "url": "https://en.wikipedia.org/wiki/The_Ballad_of_Casey_Jones"
   },
   "charleston": {
     "status": "matched",
@@ -220,8 +226,10 @@
     "v": 3
   },
   "chicago": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Chicago (That Toddlin' Town)",
+    "url": "https://en.wikipedia.org/wiki/Chicago_(That_Toddlin'_Town)"
   },
   "columbia-the-gem-of-the-ocean": {
     "status": "matched",
@@ -252,8 +260,10 @@
     "url": "https://en.wikipedia.org/wiki/Danny_Boy"
   },
   "dark-eyes": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Dark Eyes (Russian song)",
+    "url": "https://en.wikipedia.org/wiki/Dark_Eyes_(Russian_song)"
   },
   "dear-old-stockholm": {
     "status": "matched",
@@ -273,10 +283,10 @@
     "v": 3
   },
   "do-it-again": {
+    "manual": true,
     "status": "matched",
-    "title": "Do It Again (The Beach Boys song)",
-    "url": "https://en.wikipedia.org/wiki/Do_It_Again_(The_Beach_Boys_song)",
-    "v": 3
+    "title": "Do It Again (George Gershwin and Buddy DeSylva song)",
+    "url": "https://en.wikipedia.org/wiki/Do_It_Again_(George_Gershwin_and_Buddy_DeSylva_song)"
   },
   "down-by-the-old-mill-stream": {
     "status": "matched",
@@ -417,9 +427,10 @@
     "v": 3
   },
   "happy-birthday": {
+    "manual": true,
     "status": "matched",
-    "title": "Happy Birthday (Stevie Wonder song)",
-    "url": "https://en.wikipedia.org/wiki/Happy_Birthday_(Stevie_Wonder_song)"
+    "title": "Happy Birthday to You",
+    "url": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
   },
   "hark-the-herald-angels-sing": {
     "status": "matched",
@@ -449,8 +460,10 @@
     "url": "https://en.wikipedia.org/wiki/Here_We_Go_Round_the_Mulberry_Bush"
   },
   "home-on-the-range": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Home on the Range",
+    "url": "https://en.wikipedia.org/wiki/Home_on_the_Range"
   },
   "house-of-the-rising-sun": {
     "status": "matched",
@@ -463,8 +476,8 @@
     "url": "https://en.wikipedia.org/wiki/I_Love_You_Truly"
   },
   "i-never-knew-i-could-love-anybody": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "none"
   },
   "i-shall-not-be-moved": {
     "status": "matched",
@@ -481,8 +494,10 @@
     "v": 3
   },
   "if-you-were-the-only-girl-in-the-world": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "If You Were the Only Girl in the World",
+    "url": "https://en.wikipedia.org/wiki/If_You_Were_the_Only_Girl_in_the_World"
   },
   "ill-take-you-home-again-kathleen": {
     "status": "matched",
@@ -524,8 +539,10 @@
     "v": 3
   },
   "indiana-back-home-in": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Indiana (song)",
+    "url": "https://en.wikipedia.org/wiki/Indiana_(song)"
   },
   "it-came-upon-a-midnight-clear": {
     "status": "matched",
@@ -564,8 +581,10 @@
     "v": 2
   },
   "john-henry": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "John Henry (folklore)",
+    "url": "https://en.wikipedia.org/wiki/John_Henry_(folklore)"
   },
   "joshua-fit-the-battle-of-jericho": {
     "status": "matched",
@@ -688,12 +707,16 @@
     "v": 3
   },
   "meet-me-in-st-louis-louis": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Meet Me in St. Louis, Louis",
+    "url": "https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis,_Louis"
   },
   "memories": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Memories (1915 song)",
+    "url": "https://en.wikipedia.org/wiki/Memories_(1915_song)"
   },
   "merry-widow-waltz": {
     "status": "review",
@@ -730,8 +753,10 @@
     "v": 3
   },
   "my-gal-sal": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "My Gal Sal",
+    "url": "https://en.wikipedia.org/wiki/My_Gal_Sal"
   },
   "my-love-is-like-a-red-red-rose": {
     "status": "matched",
@@ -756,8 +781,10 @@
     "v": 3
   },
   "nobody": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Nobody (1905 song)",
+    "url": "https://en.wikipedia.org/wiki/Nobody_(1905_song)"
   },
   "nobody-knows-you-when-youre-down-and-out": {
     "status": "matched",
@@ -784,8 +811,10 @@
     "v": 3
   },
   "ode-to-joy": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "Ode to Joy",
+    "url": "https://en.wikipedia.org/wiki/Ode_to_Joy"
   },
   "oh-dear-what-can-the-matter-be": {
     "status": "matched",
@@ -870,8 +899,10 @@
     "v": 3
   },
   "parade-of-the-wooden-soldiers": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "The Parade of the Tin Soldiers",
+    "url": "https://en.wikipedia.org/wiki/The_Parade_of_the_Tin_Soldiers"
   },
   "perfect-day-a": {
     "status": "matched",
@@ -910,8 +941,8 @@
     "v": 3
   },
   "put-on-your-old-grey-bonnet": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "none"
   },
   "red-river-valley": {
     "status": "matched",
@@ -1014,12 +1045,12 @@
     "v": 3
   },
   "sleep": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "none"
   },
   "smiles": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "none"
   },
   "somebody-stole-my-gal": {
     "status": "matched",
@@ -1078,8 +1109,10 @@
     "v": 3
   },
   "there-is-a-tavern-in-the-town": {
-    "status": "review",
-    "v": 3
+    "manual": true,
+    "status": "matched",
+    "title": "There is a Tavern in the Town",
+    "url": "https://en.wikipedia.org/wiki/There_is_a_Tavern_in_the_Town"
   },
   "they-didnt-believe-me": {
     "status": "matched",

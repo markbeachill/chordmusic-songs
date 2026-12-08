@@ -1,45 +1,9 @@
 {
-  "adeste-fideles": {
-    "reason": "title fits but the writer is not named in the lead",
-    "song": "Adeste Fideles",
-    "title": "O Come, All Ye Faithful",
-    "url": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
-  },
-  "ah-sweet-mystery-of-life": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Ah! Sweet Mystery Of Life",
-    "title": "Naughty Marietta (operetta)",
-    "url": "https://en.wikipedia.org/wiki/Naughty_Marietta_(operetta)"
-  },
-  "alma-mater": {
-    "reason": "title fits but the writer is not named in the lead",
-    "song": "Alma Mater",
-    "title": "List of school songs",
-    "url": "https://en.wikipedia.org/wiki/List_of_school_songs"
-  },
-  "balm-in-gilead": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Balm In Gilead",
-    "title": "Balm in Gilead",
-    "url": "https://en.wikipedia.org/wiki/Balm_in_Gilead"
-  },
   "caissons-go-rolling-along": {
     "reason": "title fits but the lead does not read as a song",
     "song": "Caissons Go Rolling Along",
     "title": "Edmund L. Gruber",
     "url": "https://en.wikipedia.org/wiki/Edmund_L._Gruber"
-  },
-  "chicago": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Chicago",
-    "title": "Chicago",
-    "url": "https://en.wikipedia.org/wiki/Chicago"
-  },
-  "dark-eyes": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Dark Eyes",
-    "title": "Dark Eyes (Russian song)",
-    "url": "https://en.wikipedia.org/wiki/Dark_Eyes_(Russian_song)"
   },
   "forty-five-minutes-from-broadway": {
     "reason": "title fits but the lead does not read as a song",
@@ -47,53 +11,11 @@
     "title": "Forty-five Minutes from Broadway",
     "url": "https://en.wikipedia.org/wiki/Forty-five_Minutes_from_Broadway"
   },
-  "home-on-the-range": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Home On The Range",
-    "title": "Home on the Range",
-    "url": "https://en.wikipedia.org/wiki/Home_on_the_Range"
-  },
-  "i-never-knew-i-could-love-anybody": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "I Never Knew (I Could Love Anybody)",
-    "title": "Roger Sanchez",
-    "url": "https://en.wikipedia.org/wiki/Roger_Sanchez"
-  },
-  "if-you-were-the-only-girl-in-the-world": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "If You Were The Only Girl In The World",
-    "title": "If You Were the Only Girl in the World",
-    "url": "https://en.wikipedia.org/wiki/If_You_Were_the_Only_Girl_in_the_World"
-  },
-  "indiana-back-home-in": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Indiana (Back Home In)",
-    "title": "Indiana (song)",
-    "url": "https://en.wikipedia.org/wiki/Indiana_(song)"
-  },
-  "john-henry": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "John Henry",
-    "title": "John Henry (folklore)",
-    "url": "https://en.wikipedia.org/wiki/John_Henry_(folklore)"
-  },
   "marys-a-grand-old-name": {
     "reason": "title fits but the lead does not read as a song",
     "song": "Mary\u2019S A Grand Old Name",
     "title": "Forty-five Minutes from Broadway",
     "url": "https://en.wikipedia.org/wiki/Forty-five_Minutes_from_Broadway"
-  },
-  "meet-me-in-st-louis-louis": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Meet Me In St Louis, Louis",
-    "title": "Meet Me in St. Louis, Louis",
-    "url": "https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis,_Louis"
-  },
-  "memories": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Memories",
-    "title": "Memory",
-    "url": "https://en.wikipedia.org/wiki/Memory"
   },
   "merry-widow-waltz": {
     "reason": "title fits but the lead does not read as a song",
@@ -101,65 +23,17 @@
     "title": "The Merry Widow",
     "url": "https://en.wikipedia.org/wiki/The_Merry_Widow"
   },
-  "my-gal-sal": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "My Gal Sal",
-    "title": "My Gal Sal",
-    "url": "https://en.wikipedia.org/wiki/My_Gal_Sal"
-  },
   "my-wild-irish-rose": {
     "reason": "title fits but the lead does not read as a song",
     "song": "My Wild Irish Rose",
     "title": "My Wild Irish Rose",
     "url": "https://en.wikipedia.org/wiki/My_Wild_Irish_Rose"
   },
-  "nobody": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Nobody",
-    "title": "The Nobody",
-    "url": "https://en.wikipedia.org/wiki/The_Nobody"
-  },
-  "ode-to-joy": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Ode to Joy",
-    "title": "Ode to Joy",
-    "url": "https://en.wikipedia.org/wiki/Ode_to_Joy"
-  },
-  "parade-of-the-wooden-soldiers": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Parade Of The Wooden Soldiers",
-    "title": "The Parade of the Tin Soldiers",
-    "url": "https://en.wikipedia.org/wiki/The_Parade_of_the_Tin_Soldiers"
-  },
-  "put-on-your-old-grey-bonnet": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Put On Your Old Grey Bonnet",
-    "title": "Percy Wenrich",
-    "url": "https://en.wikipedia.org/wiki/Percy_Wenrich"
-  },
   "rose-of-washington-square": {
     "reason": "title fits but the lead does not read as a song",
     "song": "Rose Of Washington Square",
     "title": "Rose of Washington Square",
     "url": "https://en.wikipedia.org/wiki/Rose_of_Washington_Square"
-  },
-  "sleep": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Sleep",
-    "title": "Sleep",
-    "url": "https://en.wikipedia.org/wiki/Sleep"
-  },
-  "smiles": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "Smiles",
-    "title": "Smile",
-    "url": "https://en.wikipedia.org/wiki/Smile"
-  },
-  "there-is-a-tavern-in-the-town": {
-    "reason": "title fits but the lead does not read as a song",
-    "song": "There Is A Tavern In The Town",
-    "title": "There is a Tavern in the Town",
-    "url": "https://en.wikipedia.org/wiki/There_is_a_Tavern_in_the_Town"
   },
   "toyland": {
     "reason": "title fits but the lead does not read as a song",
