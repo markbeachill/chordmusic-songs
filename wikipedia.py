@@ -43,7 +43,7 @@ def judge(titles, by, page):
     got = norm(page['title'])
     extract = page.get('extract', '')
     first = re.split(r'(?<=[a-z\)])\.\s', extract, maxsplit=1)[0].lower()
-    title_ok = got in want
+    title_ok = got in want or norm(page.get('asked', '')) in want  # a redirect from the song's own title counts
     song_ok = bool(re.search(r'\b' + SONG_WORDS + r'\b', first))
     other = re.search(NOT_SONG, first) and not re.search(r'\b(song|hymn|carol|ballad)\b', first[:first.find(' is ') + 1 or 0])
     names = [n for n in surname(by) if len(n) > 2 and n not in ('traditional', 'anonymous', 'unknown')]
@@ -93,7 +93,7 @@ def pages_for(titles):
     for title in titles:
         final = moved.get(title, title)
         final = redirected.get(final, final)
-        out[title] = found.get(final)
+        out[title] = dict(found[final], asked=title) if final in found else None
     return out
 
 
