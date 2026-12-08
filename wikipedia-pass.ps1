@@ -20,7 +20,7 @@ if ($Weekly) {
 } else {
   $branch = 'wikipedia-links'
   git checkout -q $branch
-  git pull -q --ff-only origin $branch
+  git pull -q --rebase origin $branch
 }
 $out = python wikipedia.py find --minutes $Minutes 2>&1
 $code = $LASTEXITCODE
@@ -29,7 +29,7 @@ git add wikipedia.json wikipedia-review.json
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
   git commit -q -m 'Wikipedia lookup: scheduled pass' -m $trailer
-  if ($Weekly) { git push -q -f origin $branch } else { git push -q origin $branch }
+  if ($Weekly) { git push -q -f origin $branch } else { git pull -q --rebase origin $branch; git push -q origin $branch }
   Say "pushed to $branch (exit $code)"
 }
 if ($code -eq 0 -and -not $Weekly) {
