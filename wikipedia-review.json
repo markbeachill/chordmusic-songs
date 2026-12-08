@@ -70,5 +70,131 @@
     "song": "Carolina In The Morning",
     "title": "Carolina in the Morning",
     "url": "https://en.wikipedia.org/wiki/Carolina_in_the_Morning"
+  },
+  "casey-jones": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Casey Jones",
+    "title": "Casey Jones",
+    "url": "https://en.wikipedia.org/wiki/Casey_Jones"
+  },
+  "charleston": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Charleston",
+    "title": "Charleston (1923 song)",
+    "url": "https://en.wikipedia.org/wiki/Charleston_(1923_song)"
+  },
+  "chicago": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Chicago",
+    "title": "Chicago",
+    "url": "https://en.wikipedia.org/wiki/Chicago"
+  },
+  "columbia-the-gem-of-the-ocean": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Columbia, The Gem Of The Ocean",
+    "title": "Columbia, the Gem of the Ocean",
+    "url": "https://en.wikipedia.org/wiki/Columbia,_the_Gem_of_the_Ocean"
+  },
+  "comin-thro-the-rye": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Comin\u2019 Thro\u2019 The Rye",
+    "title": "Comin' Thro' the Rye",
+    "url": "https://en.wikipedia.org/wiki/Comin'_Thro'_the_Rye"
+  },
+  "dark-eyes": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Dark Eyes",
+    "title": "Dark Eyes (Russian song)",
+    "url": "https://en.wikipedia.org/wiki/Dark_Eyes_(Russian_song)"
+  },
+  "dear-old-stockholm": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Dear Old Stockholm",
+    "title": "Dear Old Stockholm",
+    "url": "https://en.wikipedia.org/wiki/Dear_Old_Stockholm"
+  },
+  "deep-river": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Deep River",
+    "title": "Deep River (song)",
+    "url": "https://en.wikipedia.org/wiki/Deep_River_(song)"
+  },
+  "do-it-again": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Do It Again",
+    "title": "Do It Again (The Beach Boys song)",
+    "url": "https://en.wikipedia.org/wiki/Do_It_Again_(The_Beach_Boys_song)"
+  },
+  "flow-gently-sweet-afton": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Flow Gently, Sweet Afton",
+    "title": "Sweet Afton",
+    "url": "https://en.wikipedia.org/wiki/Sweet_Afton"
+  },
+  "forty-five-minutes-from-broadway": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Forty-Five Minutes From Broadway",
+    "title": "Forty-five Minutes from Broadway",
+    "url": "https://en.wikipedia.org/wiki/Forty-five_Minutes_from_Broadway"
+  },
+  "glow-worm": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Glow Worm",
+    "title": "Glowworm",
+    "url": "https://en.wikipedia.org/wiki/Glowworm"
+  },
+  "good-king-wenceslas": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Good King Wenceslas",
+    "title": "Good King Wenceslas",
+    "url": "https://en.wikipedia.org/wiki/Good_King_Wenceslas"
+  },
+  "hail-to-the-chief": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Hail To The Chief",
+    "title": "Hail to the Chief",
+    "url": "https://en.wikipedia.org/wiki/Hail_to_the_Chief"
+  },
+  "hark-the-herald-angels-sing": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Hark! The Herald Angels Sing",
+    "title": "Hark! The Herald Angels Sing",
+    "url": "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing"
+  },
+  "hearts-and-flowers": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "Hearts And Flowers",
+    "title": "Hearts and Flowers",
+    "url": "https://en.wikipedia.org/wiki/Hearts_and_Flowers"
+  },
+  "home-on-the-range": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "Home On The Range",
+    "title": "Home on the Range",
+    "url": "https://en.wikipedia.org/wiki/Home_on_the_Range"
+  },
+  "if-you-were-the-only-girl-in-the-world": {
+    "reason": "title fits but the lead does not read as a song",
+    "song": "If You Were The Only Girl In The World",
+    "title": "If You Were the Only Girl in the World",
+    "url": "https://en.wikipedia.org/wiki/If_You_Were_the_Only_Girl_in_the_World"
+  },
+  "in-my-merry-oldsmobile": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "In My Merry Oldsmobile",
+    "title": "In My Merry Oldsmobile",
+    "url": "https://en.wikipedia.org/wiki/In_My_Merry_Oldsmobile"
+  },
+  "in-the-good-old-summertime": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "In The Good Old Summertime",
+    "title": "In the Good Old Summer Time",
+    "url": "https://en.wikipedia.org/wiki/In_the_Good_Old_Summer_Time"
+  },
+  "in-the-shade-of-the-old-apple-tree": {
+    "reason": "title fits but the writer is not named in the lead",
+    "song": "In The Shade Of The Old Apple Tree",
+    "title": "In the Shade of the Old Apple Tree",
+    "url": "https://en.wikipedia.org/wiki/In_the_Shade_of_the_Old_Apple_Tree"
   }
 }
