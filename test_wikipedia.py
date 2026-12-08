@@ -38,3 +38,18 @@ class Batch(unittest.TestCase):
         page = {'title': 'Clementine (song)', 'extract': 'It is a traditional folk ballad.', 'disambig': False}
         self.assertEqual(w.decide(['Clementine'], 'Percy Montrose', [None, page])[0], 'matched')
         self.assertEqual(w.decide(['Clementine'], 'x', [None])[0], 'none')
+
+
+class Variants(unittest.TestCase):
+    def test_uva_titles(self):
+        import wikipedia as w
+        self.assertEqual(w.variants('First Noel, The'), ['The First Noel'])
+        self.assertIn("Bill Bailey, Won't You Please Come Home", w.variants('Bill Bailey, Won\u2019T You Please Come Home'))
+        self.assertIn("My Country, 'Tis of Thee", w.variants('America (My Country, \u2019Tis Of Thee)'))
+        self.assertIn('The Band Played On', w.variants('Band Played On'))
+        self.assertEqual(w.variants('Balm In Gilead')[0], 'Balm in Gilead')
+        self.assertNotIn('4-Part Round', ' '.join(w.variants('Row, Row, Row Your Boat (4-Part Round)')))
+
+    def test_older_unmatched_entries_are_redone(self):
+        import wikipedia as w
+        self.assertEqual(w.VERSION, 2)

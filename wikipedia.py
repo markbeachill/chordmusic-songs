@@ -26,6 +26,7 @@ SONG_WORDS = r'(song|hymn|carol|ballad|folk song|march|waltz|spiritual|nursery r
 NOT_SONG = r'^(?:[^.]{0,120}?)\b(film|movie|album|band|novel|television|tv series|opera|play|musical|company|village|town|river|person|footballer|painter|poet|singer)\b'
 
 
+VERSION = 2  # songs recorded by an older version without a match are looked up again
 STATS = {'requests': 0, 'waits': 0, 'waited': 0}
 
 
@@ -50,7 +51,7 @@ def judge(titles, by, page):
     """Return ('matched'|'review'|'no', reason) for one candidate Wikipedia page."""
     if page.get('disambig'):
         return 'no', 'disambiguation page'
-    want = {norm(t) for t in titles}
+    want = {norm(v) for t in titles for v in [t] + variants(t)}
     got = norm(page['title'])
     extract = page.get('extract', '')
     first = re.split(r'(?<=[a-z\)])\.\s', extract, maxsplit=1)[0].lower()
@@ -113,11 +114,47 @@ def pages_for(titles):
     return out
 
 
+SMALL = {'a', 'an', 'the', 'and', 'but', 'or', 'for', 'nor', 'of', 'in', 'on', 'at', 'to', 'by', 'with', 'from', 'as', 'into'}
+
+
+def variants(title, the=True):
+    """Spellings Wikipedia may file a songbook title under. The UVA titles capitalise every word
+    (and the letter after an apostrophe), put "The" at the end and add a second name in brackets."""
+    t = ' '.join(title.replace('\u2019', "'").replace('\u2018', "'").split())
+    t = re.sub(r"(\w)'([A-Z])\b", lambda m: m.group(1) + "'" + m.group(2).lower(), t)  # Won'T -> Won't
+    t = re.sub(r"(\w)'(Ll|Ve|Re)\b", lambda m: m.group(1) + "'" + m.group(2).lower(), t)
+    moved = re.match(r'^(.*), (The|A|An)$', t)
+    if moved:
+        t = moved.group(2) + ' ' + moved.group(1)
+    inner = re.search(r'\(([^)]*)\)', t)
+    main = ' '.join(re.sub(r'\([^)]*\)', ' ', t).split())
+    out = [wiki_case(main)]
+    if inner and not re.search(r'\d|part|round', inner.group(1), re.I):
+        out.append(wiki_case(inner.group(1)))
+    out.append(main)
+    if the and not re.match(r'(?i)(the|a|an) ', main):
+        out.append('The ' + wiki_case(main))
+    seen = []
+    for x in out:
+        if x and x not in seen:
+            seen.append(x)
+    return seen
+
+
+def wiki_case(text):
+    words = text.split(' ')
+    last = len(words) - 1
+    return ' '.join(w if i in (0, last) or w.lower() not in SMALL else w.lower() for i, w in enumerate(words))
+
+
 def candidates_for(titles):
     out = []
     for i, title in enumerate(titles[:2]):
-        for suffix in ((' (song)', ' (hymn)', ' (folk song)', ' (nursery rhyme)', ' (carol)', ' (ballad)', '') if i == 0 else (' (song)', '')):
-            out.append(title + suffix)
+        for j, v in enumerate(variants(title, the=i == 0)):
+            first = i == 0 and j == 0
+            for suffix in ((' (song)', ' (hymn)', ' (folk song)', ' (nursery rhyme)', ' (carol)', ' (ballad)', '') if first else (' (song)', '')):
+                if v + suffix not in out:
+                    out.append(v + suffix)
     return out
 
 
@@ -149,7 +186,7 @@ def lookup_many(songs):
         if results[sid][0] != 'matched':
             retry[sid] = song
     for sid, song in retry.items():
-        found = fetch({'action': 'query', 'list': 'search', 'srsearch': '"%s" song' % song['titles'][0], 'srlimit': 3})
+        found = fetch({'action': 'query', 'list': 'search', 'srsearch': '"%s" song' % variants(song['titles'][0])[0], 'srlimit': 3})
         names = [hit['title'] for hit in found.get('query', {}).get('search', [])]
         time.sleep(0.5)
         if not names:
@@ -196,8 +233,8 @@ def main(argv):
         return
     redo = '--redo' in argv
     minutes = float(argv[argv.index('--minutes') + 1]) if '--minutes' in argv else None
-    todo = {sid: s for sid, s in base_songs().items()
-            if redo or sid not in store} if command == 'find' else {}
+    stale = lambda sid: store[sid].get('v', 1) < VERSION and store[sid]['status'] != 'matched'
+    todo = {sid: s for sid, s in base_songs().items() if redo or sid not in store or stale(sid)}
     todo = {sid: song for sid, song in todo.items() if not store.get(sid, {}).get('manual')}
     lock = ROOT / '.wikipedia.lock'
     if lock.exists() and time.time() - lock.stat().st_mtime < 3 * 3600:
@@ -232,13 +269,13 @@ def main(argv):
 
 def record(store, review, sid, song, status, page, reason):
     if status == 'matched':
-        store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title'])}
+        store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title']), 'v': VERSION}
         review.pop(sid, None)
     elif status == 'review':
-        store[sid] = {'status': 'review'}
+        store[sid] = {'status': 'review', 'v': VERSION}
         review[sid] = {'title': page['title'], 'url': url_of(page['title']), 'reason': reason, 'song': song['titles'][0]}
     else:
-        store[sid] = {'status': 'none'}
+        store[sid] = {'status': 'none', 'v': VERSION}
         review.pop(sid, None)
     print(sid, store[sid]['status'], flush=True)
 
