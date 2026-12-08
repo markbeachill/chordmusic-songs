@@ -63,6 +63,17 @@ Fetch `catalogue-v2.json` from the root of the published Songbook site. It has a
 
 Each song page also embeds its own arrangement record in the `application/json` element with ID `song-data`. Its paths are relative to the site root, like the paths in the catalogue.
 
+## Bring a song into ChordMusic
+
+There are four ways, from easiest. Full steps for players are in ChordMusic's `docs/how-to/add-songs-from-the-songbook.md`.
+
+1. **In the app (ChordMusic 5.19 and later, website and desktop):** New song, then **Add from the Songbook**. The app reads `catalogue-v2.json`, searches it and imports the chosen arrangement's ZIP. It needs the internet and fetches only this site.
+2. **Play in ChordMusic** on a song page opens the web player at `app/#import=<ZIP address>` (ChordMusic 5.18 and later). Only ZIPs at `https://markbeachill.github.io/chordmusic-songs/songs/<id>/<id>.zip` are accepted.
+3. **Download for ChordMusic** gives the ZIP: use Import songs or Add songs from files. It is the exact file, so it works offline and on phones.
+4. **ChordPro:** **Copy ChordPro** or **Download ChordPro** on the song page, then New song, Paste from a website (or Add songs from files). Beats, tempo, strum and swing come across.
+
+Changes to `catalogue-v2.json` or to the ZIP path (`songs/<id>/<id>.zip`) must keep these working: the app and the `#import=` link depend on both.
+
 ## Credits
 
 Songs still in copyright in the UK or the US are held back; `held-back.json` lists them and why, and the importers skip them. For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.

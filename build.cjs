@@ -256,7 +256,7 @@ function publishSong(song, group, app, output) {
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
     + '<a href="' + CHORDMUSIC_APP + '#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip">Play in ChordMusic</a>'
     + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
-    + '<p class="muted">' + 'Play in ChordMusic opens the web player with this song (needs ChordMusic 5.18 or later on the website). The desktop and phone apps play it too, with the beats, strum and tempo in the chart: choose Import songs and open the ZIP.</p>'
+    + '<p class="muted">' + 'Play in ChordMusic opens the web player with this song (needs ChordMusic 5.18 or later on the website). In the apps, choose New song, then Add from the Songbook (5.19 and later), or download the ZIP and choose Import songs. The beats, strum and tempo are in the chart.</p>'
     + '<section><div class="sheet-head"><h2>Chord sheet</h2>'
     + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
