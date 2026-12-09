@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 120}
+{D-DU}
+
+[N.C.:1]You're a {2/4}[Gx5][G:1]grand old flag, you're a high flying flag; And forever
+in peace [G:1]may you [D7x2]wave; You're the
+[D7x2]emblem of the [B7]land I [Em]love, The
+[A7x2]home of the free and the [D7x2]brave. Ev'ry
+[Gx4]heart beats true under red, white and blue, where there's
+[E7x2]never a boast or [Am]brag; [D7]But should
+[Gx2]auld acquaintance [D7x2]be forgot, Keep your
+[A7]eye on the [D7]grand old [Gx2]flag.
+--END MUSIC--

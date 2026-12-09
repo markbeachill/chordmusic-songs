@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 60}
+{D-DU}
+
+[Amx4]Sometimes I feel like a motherless child,
+[Dmx2]Sometimes I feel like a [Amx2]motherless child,
+[C7x2]Sometimes I feel like a [D7x2]motherless child, A
+[F7]long [Am]ways from [Dm]home, [Am]A
+[D7]long [E7]ways from [Amx2]home, A
+[D7]long [F]ways from [Dm]home, [C]A
+[B7]long [E7]ways from [Amx2]home.
+--END MUSIC--
