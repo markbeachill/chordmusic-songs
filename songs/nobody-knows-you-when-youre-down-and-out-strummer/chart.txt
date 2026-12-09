@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 80}
+{D-DU-UDU}
+
+[N.C.:1]I {4/4}[F:2]once lived the [A7:2]life of a [D7]millionaire. [Gm:2]Spending my mon[D7:2]ey, I [Gm]didn't care.
+[Bb:2]Always taking my [Bdim:2]friends out [F:2]for a good time. [D7:2][G7][G7:2]Buying champagne, gin and wine. [C7:2]But
+[F:2]just as soon [A7:2]as my [D7]dough got low. I [Gm:2]couldn't find a [D7:2]friend, no [Gm]place I'd go. If I
+[Bb:2]ever get my [Bdim:2]hands on a [F:2]dollar again. [D7:2]I'm gonna [G7][G7:2]squeeze it and squeeze it till the eagle grins. [C7:2]
+[F:2]No[A7:2]body [D7]knows you [Gm:2]When you're [D7:2]down and [Gm]out.
+[Bb:2]In your [Bdim:2]pocket [F:2]not one [D7:2]penny, [G7]And your friends, [C7]you haven't any. As
+[F:2]soon as you [A7:2]get on your [D7]feet again, [Gm:2]Ev'ry[D7:2]body is your [Gm]long lost friend.
+[Bb:2]It's mighty [Bdim:2]strange, with[F:2]out a doubt, [D7:2]But [G7]nobody knows you when you're [C7:2]down and out. [F:2]
+--END MUSIC--

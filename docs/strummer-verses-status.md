@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-143 Strummer arrangements (batches 9 to 15 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+153 Strummer arrangements (batches 9 to 16 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -23,6 +23,8 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | My Old Kentucky Home, Beautiful Dreamer, By the Light of the Silvery Moon, Wait Till the Sun Shines Nellie, Put On Your Old Grey Bonnet, Glow-Worm, Charleston (batch 14) | Chorus only, or later verses to add from a period source (Kentucky Home, Beautiful Dreamer). Just a Closer Walk and Goober Peas have the anthology's printed verses (Goober Peas repeats the refrain after each). Wang Wang Blues skipped: the UVA words repeat over the second half. |
 | We Wish You a Merry Christmas, Git Along Little Dogies, Were You There, Hail to the Chief, Carolina in the Morning (batch 15) | Public-domain later verses exist; to add from a period source. Go Down Moses has the anthology's verse 2 (refrain written out after it). |
 | Reuben and Rachel, Look for the Silver Lining, To a Wild Rose, La Marseillaise (batch 15) | Chart already holds the sung words (Reuben and Rachel both halves), chorus only, or a French text with later verses not sourced. |
+| Jingle Bells, Battle Hymn of the Republic, Old MacDonald, Foggy Foggy Dew, Flee as a Bird, My Gal Sal (batch 16) | Public-domain later verses exist; to add from a period source. Michael Row the Boat Ashore has the anthology's 11 verses (each line sung twice with "Hallelujah", as verse 1). |
+| When You and I Were Young Maggie, Alma Mater, Nobody Knows You (batch 16) | Chart already holds the full song or the chorus. |
 | Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
 | St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |

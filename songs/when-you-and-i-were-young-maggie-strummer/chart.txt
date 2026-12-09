@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 80}
+{D-DU-UDU}
+
+[N.C.:1]I {4/4}[F]wandered today to the [Bb]hill, Maggie, To [F]watch the scene be[C]low, The
+[F:2]creek and the [F7:2]creaking old [Bb:2]mill, [Bdim:2]Maggie, As [C7]we used to, long a[F]go. The
+[Bb]green grove is gone from the [F]hill, Maggie, Where [C:2]first the [G7:2]daisies [C7]sprung; The
+[F:2]creaking old [F7:2]mill is [Bb:2]still, [Bdim:2]Maggie, Since [C7]you and I were [F]young. And
+[Bb]now we are aged and [F]gray, Maggie, And the [C:2]trials of [G7:2]life nearly [C7]done, Let us
+[F:2]sing of the [F7:2]days that are [Bb:2]gone, [Bdim:2]Maggie, When [C7]you and I were [F:3]young.
+--END MUSIC--

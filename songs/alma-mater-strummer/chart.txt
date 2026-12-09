@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 88}
+{D-DU-UDU}
+
+[Bb]Far above Cay[Eb:2]uga's [Bb:2]waters, [F7x2]With its waves of blue,
+[Bb]Stands our noble [Eb:2]Alma [Bb:2]Mater, [F7]Glorious to [Bb]view.
+[Bb:2]Lift the [F7:2]chorus, [Gm:2]speed it [D:2]onward, [Eb:2]Loud her [Bb:2]praises [F7]tell;
+[Bb]Hail to thee, our [Eb:2]Alma [Bb:2]Mater! [F7]Hail, all hail, Cor[Bb]nell!
+--END MUSIC--
