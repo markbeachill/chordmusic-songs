@@ -4,7 +4,7 @@
 
 ## Songs with sourced later verses (outside the UVA file)
 
-America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Camptown Races, Little Brown Jug, Streets of Laredo, Shall We Gather at the River, Wayfaring Stranger, Sweet Betsy from Pike, Old Gray Mare, Mary Had a Little Lamb, Oh Dear What Can the Matter Be, Flow Gently Sweet Afton, Juanita, Mulberry Bush, Vive la Compagnie, Turkey in the Straw, Goodnight Ladies, There Is a Tavern in the Town, Caissons Go Rolling Along, Mademoiselle from Armentières, Where Oh Where Has My Little Dog Gone, Santa Lucia.
+America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Camptown Races, Little Brown Jug, Streets of Laredo, Shall We Gather at the River, Wayfaring Stranger, Sweet Betsy from Pike, Old Gray Mare, Mary Had a Little Lamb, Oh Dear What Can the Matter Be, Flow Gently Sweet Afton, Juanita, Mulberry Bush, Vive la Compagnie, Turkey in the Straw, Goodnight Ladies, There Is a Tavern in the Town, Caissons Go Rolling Along, Mademoiselle from Armentières, Where Oh Where Has My Little Dog Gone, Santa Lucia, Away in a Manger.
 
 ## Left at verse 1 only, and why
 
@@ -18,7 +18,7 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Simple Gifts, Row Row Row | One stanza only (or a round). |
 | When Johnny Comes Marching Home, Silver Threads Among the Gold, Comin' Thro' the Rye, Li'l Liza Jane (batch 9) | Have public-domain later verses, but no downloadable period text was reachable when the batch was made (Wikimedia sites are blocked from the cloud): to add from a period source. |
 | I've Been Working on the Railroad, I'll Take You Home Again Kathleen, Columbia the Gem of the Ocean (batch 10) | Public-domain later verses exist; to add from a period source. |
-| Away in a Manger, It Came Upon a Midnight Clear, Yankee Doodle, Pop Goes the Weasel (batch 12) | Public-domain later verses exist; to add from a period source. America the Beautiful and Joshua already have the anthology's printed verses (Joshua's keep the printed "(Chorus)" cues). |
+| It Came Upon a Midnight Clear, Yankee Doodle, Pop Goes the Weasel (batch 12) | Public-domain later verses exist; to add from a period source. America the Beautiful and Joshua already have the anthology's printed verses (Joshua's keep the printed "(Chorus)" cues). |
 | In the Shade of the Old Apple Tree, When Hearts Are Young, Sweet Adeline, Pomp and Circumstance, You Made Me Love You, Sometimes I Feel Like a Motherless Child, You're a Grand Old Flag (batch 13) | Chorus only, or one stanza in the chart. Annie Laurie, Arkansas Traveler and I Shall Not Be Moved have the anthology's printed verses. |
 | My Old Kentucky Home, Beautiful Dreamer, By the Light of the Silvery Moon, Wait Till the Sun Shines Nellie, Put On Your Old Grey Bonnet, Glow-Worm, Charleston (batch 14) | Chorus only, or later verses to add from a period source (Kentucky Home, Beautiful Dreamer). Just a Closer Walk and Goober Peas have the anthology's printed verses (Goober Peas repeats the refrain after each). Wang Wang Blues skipped: the UVA words repeat over the second half. |
 | We Wish You a Merry Christmas, Git Along Little Dogies, Were You There, Hail to the Chief, Carolina in the Morning (batch 15) | Public-domain later verses exist; to add from a period source. Go Down Moses has the anthology's verse 2 (refrain written out after it). |
