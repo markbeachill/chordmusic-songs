@@ -1,0 +1,33 @@
+{
+  "title": "Goober Peas",
+  "by": "Nutt/Pindar",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: GOOBER PEAS.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=GOOBER+PEAS"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–4: The Public Domain Song Anthology, page 126",
+      "url": "https://doi.org/10.32881/book2"
+    }
+  ],
+  "sourceFile": "GOOBER PEAS.xml",
+  "settings": {
+    "song": {
+      "writer": "Nutt/Pindar",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "goober-peas",
+  "tempoSuggested": true,
+  "main": true
+}
