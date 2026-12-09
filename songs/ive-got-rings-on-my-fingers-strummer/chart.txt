@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 104}
+{D-DU}
+
+[N.C.:1.5]Sure, I've got {2/2}[Gx4]rings on my fingers, bells on my toes,
+[D7x4]Elephants to ride upon, my little Irish Rose. So,
+[Gx3]come to your nabob, and next Patrick's [Em]Day, Be
+[D7x2]Mistress Mumbo Jumbo Jijjiboo [G][G:0.5]J. O'Shea.
+--END MUSIC--

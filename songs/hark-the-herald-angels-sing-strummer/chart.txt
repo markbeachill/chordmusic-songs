@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[Fx2][F:2]Hark! The herald angels sing, "Glory [Bb:2]to the [C:2]newborn [F:2]king.
+[F]Peace on earth and [Dm:2]mercy [G7:2]mild, [Am:2]God and [C:2]sinners [D7:2]recon[C:2]ciled."
+[F]Joyful all ye [C7:2]nations [F:6]rise, Join the triumph [C7:2]of the [F:2]skies,
+[Bb:2]With th'an[D7:2]gelic [Gm]host proclaim, [C:2]"Christ is [F:6]born in Bethlehem."
+[Bb:2]Hark! the [D7:2]herald [Gm]angels sing, [C:2]"Glory [F:2]to the [C7:2]newborn [F:2]king."
+--END MUSIC--
