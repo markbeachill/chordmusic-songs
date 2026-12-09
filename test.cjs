@@ -244,3 +244,21 @@ test('a title with a capital after an apostrophe, or a long arrangement label, s
   fs.writeFileSync(file, JSON.stringify({ ...meta, arrangementLabel: 'A very long label that reads like a whole credit line' }));
   assert.throws(() => build(path.join(temp, 'site'), songs), /arrangementLabel/);
 });
+
+test('collections: pages, a ZIP of their songs, the beginners list, and filters on the song list', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-collections-'));
+  build(out, path.join(__dirname, 'songs'));
+  const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue-v2.json'), 'utf8'));
+  const christmas = catalogue.collections.find((c) => c.id === 'christmas');
+  assert.ok(christmas && fs.existsSync(path.join(out, christmas.page)) && fs.existsSync(path.join(out, christmas.chordMusic)));
+  assert.ok(catalogue.songs.find((s) => s.id === 'silent-night').collections.includes('christmas'));
+  const beginners = catalogue.songs.filter((s) => s.collections.includes('beginners'));
+  assert.ok(beginners.length >= 10);
+  for (const song of beginners) {
+    const main = song.arrangements[0];
+    assert.ok(main.chordLevel === 'easy' && main.chords.length <= 4 && main.tempo && main.strum, song.id);
+  }
+  const index = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
+  for (const id of ['collection', 'beats', 'easy', 'strum']) assert.match(index, new RegExp('id="' + id + '"'));
+  assert.match(index, /data-collections="[^"]*christmas/);
+});

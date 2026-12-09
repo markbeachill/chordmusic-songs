@@ -1,19 +1,35 @@
+// The song list: search words, plus the collection, time, easy-chords and strum filters
 const filter = document.getElementById('filter');
 if (filter) {
   const rows = [...document.querySelectorAll('[data-song]')];
   const count = document.getElementById('count');
   const searchable = (text) => text.normalize('NFD').toLowerCase().replace(/\p{M}/gu, '').replace(/[‘’]/g, "'");
   const names = rows.map((row) => searchable(row.dataset.song));
+  const field = (id) => document.getElementById(id);
+  const controls = ['collection', 'beats', 'easy', 'strum'].map(field).filter(Boolean);
   const update = () => {
     const words = searchable(filter.value.trim()).split(/\s+/);
+    const collection = field('collection')?.value || '';
+    const beats = field('beats')?.value || '';
+    const easy = field('easy')?.checked;
+    const strum = field('strum')?.checked;
     let shown = 0;
     for (const [index, row] of rows.entries()) {
-      row.hidden = !words.every((word) => names[index].includes(word));
+      row.hidden = !(words.every((word) => names[index].includes(word))
+        && (!collection || row.dataset.collections.split(' ').includes(collection))
+        && (!beats || row.dataset.beats === beats)
+        && (!easy || row.dataset.level === 'easy')
+        && (!strum || row.dataset.strum === 'yes'));
       if (!row.hidden) shown += 1;
     }
     count.textContent = shown + (shown === 1 ? ' song' : ' songs');
   };
   filter.addEventListener('input', update);
+  for (const control of controls) control.addEventListener('change', update);
+  // A link such as index.html#collection=christmas opens the list filtered
+  const wanted = /collection=([a-z0-9-]+)/.exec(location.hash);
+  if (wanted && field('collection')) { field('collection').value = wanted[1]; }
+  update();
 }
 const instrument = document.getElementById('instrument');
 if (instrument) {

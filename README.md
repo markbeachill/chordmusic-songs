@@ -74,6 +74,10 @@ There are four ways, from easiest. Full steps for players are in ChordMusic's `d
 
 Changes to `catalogue-v2.json` or to the ZIP path (`songs/<id>/<id>.zip`) must keep these working: the app and the `#import=` link depend on both.
 
+## Collections and filters
+
+`collections.json` groups songs into collections (Christmas, hymns and spirituals, sea songs, folk and campfire…): an ID, a title, a one-line description and the song IDs (the main folder names). A song can be in several. **First songs for beginners** is worked out by the build: the main arrangement has easy chords, at most four of them, a strum line and a tempo. Each collection gets a page at `collections/<id>/` and a ZIP of all its songs (the main arrangement of each), which ChordMusic's Import songs (desktop) or Add songs from files (web player) opens in one go. The song list can be filtered by collection, time (beats a bar), easy chords and "with strum and tempo"; `index.html#collection=christmas` opens it filtered. `catalogue-v2.json` lists the collections and gives each song its `collections`, and each arrangement its `chords` and `strum`. The build stops if a collection lists a song ID that doesn't exist.
+
 ## About this song (Wikipedia)
 
 `wikipedia.json` records each song's English Wikipedia article (`python wikipedia.py find`) and the article's opening sentence or two (`python wikipedia.py extracts`, at most about 300 characters). The song page shows the extract under **About this song**, names and links the article and the CC BY-SA 4.0 licence, and says that Wikipedia text is not part of the public-domain songbook. Wikipedia can't be reached from GitHub's or Claude's cloud, so both commands run on Mark's PC: the weekly scheduled pass (`wikipedia-pass.ps1 -Weekly`) looks up new songs and fills missing extracts, and pushes to `wikipedia-updates` for a pull request. To correct a wrong article, set its `title`, `url` and `extract` by hand with `"manual": true`; the lookup never changes the article of a manual entry.
