@@ -262,3 +262,18 @@ test('collections: pages, a ZIP of their songs, the beginners list, and filters 
   for (const id of ['collection', 'beats', 'easy', 'strum']) assert.match(index, new RegExp('id="' + id + '"'));
   assert.match(index, /data-collections="[^"]*christmas/);
 });
+
+test('song pages carry the key, the transpose and Hear it tools, and the chord shapes for every key', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-tools-'));
+  build(out, path.join(__dirname, 'songs'));
+  const page = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
+  assert.match(page, /· Key F<\/p>/);
+  assert.match(page, /class="tools" hidden data-key="F"/);
+  const play = JSON.parse(/<script type="application\/json" id="play-data">(.*?)<\/script>/.exec(page)[1]);
+  assert.equal(play.tempo, 108);
+  assert.equal(play.beats, 3);
+  assert.ok(play.runs.some(([chord, beats]) => chord === 'C7' && beats >= 3));
+  const shapes = fs.readFileSync(path.join(out, 'shapes.js'), 'utf8');
+  for (const chord of ['"F"', '"Gb"', '"G"', '"F#m"', '"Bb7"']) assert.ok(shapes.includes(chord), chord);
+  assert.match(shapes, /window\.SongbookDiagram = module\.exports/);
+});
