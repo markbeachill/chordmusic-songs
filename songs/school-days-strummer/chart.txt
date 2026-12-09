@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[Bbx4]School days, school days,
+[Bb]dear old [Bbm]golden [Cm]rule [F7]days,
+[F7x4]Readin' and 'ritin' and 'rithmetic,
+[Bbx4]Taught to the tune of a hick'ry stick,
+[Bb]You were my [G7]queen in [C7x2]calico,
+[F7x2]I was your bashful, [Bbx2]barefoot beau, And you
+[Eb]wrote on my [Edim]slate, I [Bb]love you [D]Joe, When
+[C7]we were a [F7]couple of [Bbx2]kids.
+--END MUSIC--

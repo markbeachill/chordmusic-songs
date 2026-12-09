@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 104}
+{D-DU}
+
+[A]Gin a body [E7x2]meet a body Comin' thro' the [A]rye,
+[A]Gin a body [E7x2]kiss a body, Need a body [A]cry?
+[A]Ilka lassie [E7]has her laddie, Nane, [A]they say, hae [D]I, Yet
+[E7x3]a' the lads they smile at me When comin' thro' the [A]rye.
+--END MUSIC--
