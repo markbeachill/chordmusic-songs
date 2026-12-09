@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[Ebx4]Reuben, Reuben, I've been thinking, what a grand world this would be,
+[Cm:2]If the [Gm:2]men were [Ab:2]all trans[Eb:2]ported [Cm:2]Far be[F7:2]yond the [Ab:2]Northern [Eb:2]Sea!
+[Ebx4]Rachel, Rachel, I've been thinking, what a grand world this would be,
+[Cm:2]If the [Gm:2]girls were [Ab:2]all trans[Eb:2]ported [Cm:2]Far be[F7:2]yond the [Ab:2]Northern [Eb:2]Sea!
+[Ebx4]Toorallooralloo, Toorallooral, Toorallooralloo, Toorallee.
+[Cm:2]If the [Gm:2]girls were [Ab:2]all trans[Eb:2]ported [Cm:2]Far be[F7:2]yond the [Ab:2]Northern [Eb:2]Sea!
+--END MUSIC--

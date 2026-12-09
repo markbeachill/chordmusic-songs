@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 66}
+{D-UD-U}
+
+[N.C.:1]As {6/8}[C:3]I was a[F:3]walkin' one [G:3]morning for [C:6]pleasure, I spied a cow[F:3]puncher all
+[G:3]ridin' a[C:6]long; His hat was throwed [F:3]back and his [G:3]spurs were a[C:3]jinglin' and
+[C:3]as he ap[F:3]proached, he was [G:3]singin' this [C:3]song. Whoopee [G7]ti yi yo, git a[F:3]long
+little [C:3]dogies, It's [G7]your misfortune, and [F:3]none of my [C:3]own. Whoopee
+[C:3]ti yi [F:3]yo, git a[G:3]long, little [C:6]dogies, You know that Wy[F:3]oming will
+[G:5]be your new home.
+--END MUSIC--

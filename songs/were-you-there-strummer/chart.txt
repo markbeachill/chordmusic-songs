@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 60}
+{D-DU-UDU}
+
+[N.C.:2]Were you {4/4}[Eb]there when they [Fm:2]cruci[Bb7:2]fied my [Eb:2]Lord? [Ab:2][Eb]Were you
+[Eb]there when they [Ab:2]crucified [Eb:2]my [Bb:2]Lord? [Ab:2][Bb]
+[Eb:2]Oh, [Ab:2][Eb][Ab:2]sometimes [Eb:2]it [G7:2]causes [Eb7:2]me to
+[Ab]tremble, [Eb]tremble, [Ab:2]tremble. [Bb:4][Cm:2]Were you
+[Eb:2]there [Cm:2]when they [Fm:2]cruci[Bb7:2]fied my [Eb:2]Lord? [Ab:2][Eb:2]
+--END MUSIC--
