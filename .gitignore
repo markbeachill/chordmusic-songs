@@ -6,3 +6,5 @@
 /.strummer/
 /.wikipedia.lock
 /.wikipedia-pass.log
+/tests/__pycache__/
+/tools/__pycache__/

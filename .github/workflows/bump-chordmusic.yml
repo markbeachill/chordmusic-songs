@@ -1,0 +1,60 @@
+name: Propose a newer ChordMusic
+# Monthly: if ChordMusic has a newer release than chordmusic-version.txt, test the songbook with it
+# and open a pull request that moves the build to it. Needs Settings > Actions > General >
+# "Allow GitHub Actions to create and approve pull requests"; without it the job opens an issue.
+on:
+  schedule:
+    - cron: '23 7 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: versions
+        run: |
+          current=$(tr -d '[:space:]' < chordmusic-version.txt)
+          latest=$(gh api repos/markbeachill/chordmusic/releases/latest --jq .tag_name)
+          echo "current=$current" >> "$GITHUB_OUTPUT"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+          if [ "$current" = "$latest" ]; then echo "ChordMusic $current is the latest release."; fi
+      - if: steps.versions.outputs.current != steps.versions.outputs.latest
+        uses: actions/checkout@v4
+        with:
+          repository: markbeachill/chordmusic
+          ref: ${{ steps.versions.outputs.latest }}
+          path: chordmusic-app
+          persist-credentials: false
+      - if: steps.versions.outputs.current != steps.versions.outputs.latest
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - if: steps.versions.outputs.current != steps.versions.outputs.latest
+        id: test
+        run: |
+          npm ci --omit=dev --prefix chordmusic-app
+          if npm test && node tools/check.cjs && npm run build; then echo "ok=yes" >> "$GITHUB_OUTPUT"; else echo "ok=no" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.versions.outputs.current != steps.versions.outputs.latest && steps.test.outputs.ok == 'yes'
+        run: |
+          latest=${{ steps.versions.outputs.latest }}
+          branch="chordmusic-$latest"
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then echo "Branch $branch already exists."; exit 0; fi
+          echo "$latest" > chordmusic-version.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git commit -am "Build the songbook with ChordMusic $latest"
+          git push origin "$branch"
+          body="ChordMusic $latest is out. The songbook's tests, data check and build pass with it. Merging moves the published site to it. (Opened by the monthly bump job.)"
+          gh api repos/${{ github.repository }}/pulls -f title="Build with ChordMusic $latest" -f head="$branch" -f base=main -f body="$body" \
+            || gh api repos/${{ github.repository }}/issues -f title="ChordMusic $latest is out" -f body="$body The job could not open a pull request: allow GitHub Actions to create pull requests in Settings > Actions > General, or merge branch $branch by hand."
+      - if: steps.versions.outputs.current != steps.versions.outputs.latest && steps.test.outputs.ok == 'no'
+        run: |
+          gh api repos/${{ github.repository }}/issues -f title="The songbook fails with ChordMusic ${{ steps.versions.outputs.latest }}" \
+            -f body="The monthly job tried ChordMusic ${{ steps.versions.outputs.latest }} and the songbook's tests, data check or build failed. The site stays on ${{ steps.versions.outputs.current }}. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

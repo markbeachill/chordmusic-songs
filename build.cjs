@@ -15,7 +15,7 @@ const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
 // wikipedia.py records one article per song. Only matched entries with a Wikipedia address show.
 const WIKIPEDIA = (() => {
-  try { return JSON.parse(fs.readFileSync(path.join(root, 'wikipedia.json'), 'utf8')); } catch { return {}; }
+  try { return JSON.parse(fs.readFileSync(path.join(root, 'data', 'wikipedia.json'), 'utf8')); } catch { return {}; }
 })();
 function wikipediaFor(song) {
   const found = WIKIPEDIA[song.songId || song.id];
@@ -42,6 +42,32 @@ const BAD_TITLE_CAPITAL = /\p{L}['’]\p{Lu}/u;
 const LABEL_LIMIT = 30;
 // Sort "The First Noel" under F and "A Perfect Day" under P, as a songbook index does
 const sortTitle = (title) => title.replace(/^(the|a|an)\s+/i, '').normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N} ]/gu, '').toLowerCase();
+// The key, when song.json doesn't give one: songs nearly always end on the home chord; one that
+// ends on a seventh (a turnaround) is taken from its first chord instead
+function guessKey(slots) {
+  const chords = slots.filter((slot) => slot.chord && !slot.rest).map((slot) => String(slot.chord).split('/')[0]);
+  if (!chords.length) return null;
+  const pick = (name) => { const m = /^([A-G][#b]?)(m(?!aj))?/.exec(name); return m ? m[1] + (m[2] ? 'm' : '') : null; };
+  const last = chords[chords.length - 1];
+  return /^[A-G][#b]?7$/.test(last) ? pick(chords[0]) : pick(last);
+}
+// What "Hear it" plays: runs of beats on one chord with the bar's strum, from ChordMusic's own schedule
+function playData(slots, header, tempo) {
+  const runs = [];
+  // Each slot is a stretch of len beats (a bar, or part of one) on one chord
+  for (const slot of slots) {
+    const chord = slot.rest || !slot.chord ? null : slot.chord;
+    const len = Number(slot.len) > 0 ? Number(slot.len) : 1;
+    const last = runs[runs.length - 1];
+    if (last && last[0] === chord && last[2] === (slot.pattern || '') && last[3] === slot.node) last[1] += len;
+    else runs.push([chord, len, slot.pattern || '', slot.node]);
+  }
+  return { tempo: tempo || 90, beats: header.beats || 4, feel: slots.find((slot) => slot.feel)?.feel || 'straight', runs: runs.map(([c, n, p]) => [c, n, p]) };
+}
+// Every chord shape the song pages can show after transposing (each songbook chord in all twelve
+// keys), for the three instruments: loaded by a song page only when someone transposes or listens
+const SHAPE_NAMES = new Set();
+
 // The ZIP files of each published arrangement, for the collection packs
 const PACK_FILES = new Map();
 const validId = (id) => typeof id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
@@ -70,6 +96,8 @@ function appModules() {
     schedule: fromApp('playback-schedule.js'),
     syntax: fromApp('song-syntax.js'),
     zip: fromApp('zip.js'),
+    transpose: fromApp('transpose.js'),
+    diagramSource: path.join(app, 'src', 'diagram-svg.js'),
     ini: require(require.resolve('ini', { paths: [app] }))
   };
 }
@@ -150,7 +178,7 @@ const GOOGLE_VERIFICATION = 'paZbd2J5Z9wIIl70C9H2t2_ucxYog1PBxstF1Z0BeBI';
 // collections.json: themed lists of songs (Christmas, sea songs…). "beginners" is worked out from
 // the charts: easy chords, at most four of them, and a strum and tempo to play along with.
 function readCollections(songIds, strict = true) {
-  const file = path.join(root, 'collections.json');
+  const file = path.join(root, 'data', 'collections.json');
   const data = fs.existsSync(file) ? JSON.parse(slurp(file)) : { version: 1, collections: [] };
   if (data.version !== 1 || !Array.isArray(data.collections)) throw new Error('collections.json: expected version 1 and a collections list.');
   const seen = new Set();
@@ -269,6 +297,7 @@ function publishSong(song, group, app, output) {
   const chordNames = [...new Set(slots.filter((slot) => slot.chord && !slot.rest).map((slot) => slot.chord))];
   if (!chordNames.length) throw new Error(song.id + ': no playable chords.');
   const level = chordLevel(chordNames);
+  for (const name of chordNames) SHAPE_NAMES.add(name);
   // The strum line from the chart ({D-DU-DU}); a chart without one strums once per chord
   const strumLine = /^\{((?:swing |shuffle )?[DU-]+)\}\s*$/m.exec(song.text);
   const sourceNames = song.links.map(({ label, url }) => label + ' | ' + url);
@@ -278,7 +307,8 @@ function publishSong(song, group, app, output) {
   const base = 'songs/' + song.id + '/';
   const entry = {
     id: song.id, ...identity, title: song.title, by: song.by, label: song.arrangementLabel || song.arrangement,
-    key: song.settings.song.key === 'auto' ? null : song.settings.song.key || null,
+    key: (song.settings.song.key === 'auto' ? null : song.settings.song.key) || guessKey(slots),
+    keyGuessed: !(song.settings.song.key && song.settings.song.key !== 'auto'),
     time: header.time || null, tempo: header.tempo || song.settings.song.tempo || null,
     chordLevel: level.id, chords: chordNames, strum: strumLine ? strumLine[1] : null,
     page: base + 'index.html', chordPro: base + song.id + '.chordpro', chordMusic: base + song.id + '.zip',
@@ -320,7 +350,8 @@ function publishSong(song, group, app, output) {
     + esc(lead.arrangementLabel || lead.arrangement) + ' arrangement</a>. This page is the '
     + esc(song.arrangementLabel || song.arrangement) + ' arrangement.</p>' : '';
   const record = { ...entry, songTitle: group.title, alternateTitles: group.alternateTitles, extraVerses: song.extraVerses };
-  const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>';
+  const data = '<script type="application/json" id="song-data">' + json(record).replace(/</g, '\\u003c') + '</script>'
+    + '<script type="application/json" id="play-data">' + JSON.stringify(playData(slots, header, entry.tempo)).replace(/</g, '\\u003c') + '</script>';
   const conversion = song.conversionNotes?.length ? '<section><h2>Notes on this conversion</h2><ul>'
     + song.conversionNotes.map((note) => '<li>' + esc(note) + '</li>').join('') + '</ul></section>' : '';
   // The chord sheet on screen: the chart, then any extra verses from the printed anthology as
@@ -343,7 +374,7 @@ function publishSong(song, group, app, output) {
   const beatsBar = entry.time ? Number(String(entry.time).split('/')[0]) : null;
   const timing = entry.time ? '<p class="muted timing">Time ' + esc(entry.time) + (beatsBar ? ' (' + (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') + ')' : '')
     + (entry.tempo ? ' · Tempo ' + esc(entry.tempo) + ' bpm' + (song.tempoSuggested ? ' (suggested; adjust to taste)' : '') : '')
-    + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + '</p>' : '';
+    + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + (entry.key ? ' · Key ' + esc(entry.key) : '') + '</p>' : '';
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
     + '<a href="' + CHORDMUSIC_APP + '#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip">Play in ChordMusic</a>'
@@ -356,6 +387,15 @@ function publishSong(song, group, app, output) {
     + '<section class="sheet-section"><div class="sheet-head"><h2>Chord sheet</h2>'
     + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button>'
     + '<button type="button" class="copy print-button" data-print>Print</button><span class="copied" role="status"></span></div>'
+    + '<div class="tools" hidden data-key="' + esc(entry.key || '') + '">'
+    + '<span class="tool"><span class="tool-label" id="transpose-label">Transpose</span>'
+    + '<button type="button" class="copy" data-transpose="-1" aria-label="Down a semitone">−</button>'
+    + '<output id="transpose" aria-labelledby="transpose-label">0</output>'
+    + '<button type="button" class="copy" data-transpose="1" aria-label="Up a semitone">+</button></span>'
+    + '<span class="tool"><label for="capo">Capo</label><select id="capo">' + [0, 1, 2, 3, 4, 5, 6, 7].map((n) => '<option value="' + n + '">' + (n ? 'Fret ' + n : 'None') + '</option>').join('') + '</select></span>'
+    + '<span class="tool"><button type="button" class="copy" id="hear" aria-pressed="false">▶ Hear it</button>'
+    + '<label for="hear-tempo">Tempo</label><input id="hear-tempo" type="number" min="40" max="240" step="4" value="' + esc(entry.tempo || 90) + '"></span>'
+    + '<p class="muted tool-note" id="key-note" aria-live="polite"></p></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
     + diagrams(chordNames, app) + aboutSong(song) + chordProSection + conversion
     + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
@@ -427,6 +467,26 @@ function writeCollections(collections, works, output, app) {
     }));
 }
 
+function writeShapes(app, output) {
+  const names = new Set();
+  for (const name of SHAPE_NAMES) for (let k = 0; k < 12; k += 1) names.add(app.transpose.transposeChord(name, k, { spelling: 'common' }));
+  const shapes = {};
+  for (const [id] of instruments) {
+    const library = app.chords.getBuiltInLibrary(id);
+    shapes[id] = {};
+    for (const name of [...names].sort()) {
+      const d = app.chords.getChordDefinition(library, name);
+      if (d) shapes[id][name] = [d.frets, d.fingers, d.barre, d.base_fret];
+    }
+  }
+  const strings = { soprano: [67, 60, 64, 69], baritone: [50, 55, 59, 64], guitar: [40, 45, 50, 55, 59, 64] };
+  // ChordMusic's chord diagram drawing (MIT, the same author), wrapped for the browser
+  const diagram = fs.readFileSync(app.diagramSource, 'utf8');
+  fs.writeFileSync(path.join(output, 'shapes.js'), '// Chord shapes for transposing and Hear it (built from ChordMusic\'s chord libraries)\n'
+    + 'window.SONGBOOK_SHAPES = ' + JSON.stringify({ strings, shapes }) + ';\n'
+    + '(function () { var module = { exports: {} };\n' + diagram + '\nwindow.SongbookDiagram = module.exports; })();\n');
+}
+
 function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'songs')) {
   const app = appModules();
   const groups = groupSongs(songRoot);
@@ -478,8 +538,9 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
   fs.writeFileSync(path.join(output, 'catalogue-v2.json'), json({ version: 2, songs: works,
     collections: collections.map(({ id, title, description }) => ({ id, title, description, page: 'collections/' + id + '/index.html', chordMusic: 'collections/' + id + '/' + id + '.zip' })) }));
   writeCollections(collections, works, output, app);
-  fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site.css')) + '\n' + app.html.sheetCss());
-  fs.copyFileSync(path.join(root, 'site.js'), path.join(output, 'site.js'));
+  fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site', 'site.css')) + '\n' + app.html.sheetCss());
+  fs.copyFileSync(path.join(root, 'site', 'site.js'), path.join(output, 'site.js'));
+  writeShapes(app, output);
   fs.writeFileSync(path.join(output, '.nojekyll'), '');
   return entries;
 }

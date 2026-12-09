@@ -3,8 +3,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { build, appModules, readSong } = require('./build.cjs');
-const { prepareUpdate } = require('./update-song.cjs');
+const { build, appModules, readSong } = require('../build.cjs');
+const { prepareUpdate } = require('../tools/update-song.cjs');
 
 test('every download carries the chart and credits and each page and catalogue link exists', (t) => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'chordmusic-songbook-'));
@@ -36,7 +36,7 @@ test('every download carries the chart and credits and each page and catalogue l
     assert.match(byName['song.ini'], /licence\s*=\s*public-domain/);
     const chartFiles = Object.keys(byName).filter((name) => name.endsWith('-song.txt'));
     assert.equal(chartFiles.length, 1);
-    assert.equal(byName[chartFiles[0]], fs.readFileSync(path.join(__dirname, 'songs', song.id, 'chart.txt'), 'utf8').replace(/\r\n/g, '\n'));
+    assert.equal(byName[chartFiles[0]], fs.readFileSync(path.join(__dirname, '..', 'songs', song.id, 'chart.txt'), 'utf8').replace(/\r\n/g, '\n'));
     assert.deepEqual(JSON.parse(byName['.songbook.json']), {
       version: 1, songId: song.songId, arrangementId: song.id, revision: song.revision
     });
@@ -54,7 +54,7 @@ test('one search entry links to separate arrangements, and a native edit keeps t
   const id = 'amazing-grace';
   const other = 'amazing-grace-second';
   for (const arrangement of [id, other]) {
-    fs.cpSync(path.join(__dirname, 'songs', id), path.join(root, arrangement), { recursive: true });
+    fs.cpSync(path.join(__dirname, '..', 'songs', id), path.join(root, arrangement), { recursive: true });
   }
   const file = path.join(root, other, 'song.json');
   const meta = JSON.parse(fs.readFileSync(file));
@@ -123,7 +123,7 @@ test('one search entry links to separate arrangements, and a native edit keeps t
 });
 
 test('chord levels tell easy songs from jazz harmony', () => {
-  const { chordLevel } = require('./build.cjs');
+  const { chordLevel } = require('../build.cjs');
   assert.equal(chordLevel(['C', 'F', 'G7', 'Am', 'D/F#']).id, 'easy');
   assert.equal(chordLevel(['C', 'F', 'G7', 'Fmaj7', 'Csus4']).id, 'some');
   assert.equal(chordLevel(['Cm', 'Gb7', 'Fm7b5', 'Bb7b9', 'Edim7']).id, 'jazz');
@@ -133,7 +133,7 @@ test('a chart ChordMusic warns about stops the build', (t) => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-warning-'));
   t.after(() => fs.rmSync(temp, { recursive: true, force: true }));
   const root = path.join(temp, 'songs');
-  fs.cpSync(path.join(__dirname, 'songs', 'amazing-grace'), path.join(root, 'amazing-grace'), { recursive: true });
+  fs.cpSync(path.join(__dirname, '..', 'songs', 'amazing-grace'), path.join(root, 'amazing-grace'), { recursive: true });
   const chart = path.join(root, 'amazing-grace', 'chart.txt');
   fs.writeFileSync(chart, fs.readFileSync(chart, 'utf8').replace('--END MUSIC--', '[G:0]oops\n--END MUSIC--'));
   assert.throws(() => build(path.join(temp, 'site'), root), /amazing-grace: ChordMusic reports .*\[G:0\]/);
@@ -147,7 +147,7 @@ test('an arrangement marked main is the one the song list and catalogue open', (
   const id = 'amazing-grace';
   const easy = 'amazing-grace-strummer';
   for (const arrangement of [id, easy]) {
-    fs.cpSync(path.join(__dirname, 'songs', id), path.join(root, arrangement), { recursive: true });
+    fs.cpSync(path.join(__dirname, '..', 'songs', id), path.join(root, arrangement), { recursive: true });
   }
   const file = path.join(root, easy, 'song.json');
   const meta = JSON.parse(fs.readFileSync(file));
@@ -171,7 +171,7 @@ test('an arrangement marked main is the one the song list and catalogue open', (
 test('the chord sheet on screen shows plain chord names, the Copy text keeps the counts', () => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-sheet-'));
   const out = path.join(temp, 'site');
-  build(out, path.join(__dirname, 'songs'));
+  build(out, path.join(__dirname, '..', 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   const shown = page.slice(page.indexOf('<div class="sheet">'), page.indexOf('id="sheet-text"'));
   assert.doesNotMatch(shown, /class="chord">[^<]*(×|:\d)/);
@@ -181,7 +181,7 @@ test('the chord sheet on screen shows plain chord names, the Copy text keeps the
 test('a song page shows the ChordPro text, links to ChordMusic and ends with the credits', () => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-page-'));
   const out = path.join(temp, 'site');
-  build(out, path.join(__dirname, 'songs'));
+  build(out, path.join(__dirname, '..', 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   assert.match(page, /<details class="chordpro">[\s\S]*\{title: On Top of Old Smoky\}/);
   assert.match(page, /id="chordpro-text"/);
@@ -192,13 +192,13 @@ test('a song page shows the ChordPro text, links to ChordMusic and ends with the
 test('a Strummer page shows time, tempo (marked as suggested) and strum', () => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-timing-'));
   const out = path.join(temp, 'site');
-  build(out, path.join(__dirname, 'songs'));
+  build(out, path.join(__dirname, '..', 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   assert.match(page, /Time 3\/4 \(3 beats a bar\) · Tempo 88 bpm \(suggested; adjust to taste\) · Strum D-DUDU/);
 });
 
 test('wikipedia.json links only matched English Wikipedia articles and the page shows them', (t) => {
-  const store = JSON.parse(fs.readFileSync(path.join(__dirname, 'wikipedia.json'), 'utf8'));
+  const store = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'wikipedia.json'), 'utf8'));
   for (const [id, entry] of Object.entries(store)) {
     assert.ok(['matched', 'review', 'none'].includes(entry.status), id);
     if (entry.status === 'matched') assert.match(entry.url, /^https:\/\/en\.wikipedia\.org\/wiki\/[^\s"<>]+$/, id);
@@ -216,7 +216,7 @@ test('wikipedia.json links only matched English Wikipedia articles and the page 
 
 test('pages carry search and preview tags, and the build writes a sitemap and a 404 page', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-seo-'));
-  build(out, path.join(__dirname, 'songs'));
+  build(out, path.join(__dirname, '..', 'songs'));
   const song = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
   assert.match(song, /<meta name="description" content="Oh My Darling Clementine chords for ukulele and guitar/);
   assert.match(song, /<link rel="canonical" href="https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/oh-my-darling-clementine-strummer\/">/);
@@ -236,7 +236,7 @@ test('pages carry search and preview tags, and the build writes a sitemap and a 
 test('a title with a capital after an apostrophe, or a long arrangement label, stops the build', () => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-title-'));
   const songs = path.join(temp, 'songs');
-  fs.cpSync(path.join(__dirname, 'songs', 'amazing-grace'), path.join(songs, 'amazing-grace'), { recursive: true });
+  fs.cpSync(path.join(__dirname, '..', 'songs', 'amazing-grace'), path.join(songs, 'amazing-grace'), { recursive: true });
   const file = path.join(songs, 'amazing-grace', 'song.json');
   const meta = JSON.parse(fs.readFileSync(file, 'utf8'));
   fs.writeFileSync(file, JSON.stringify({ ...meta, title: 'Ain’T It Grand' }));
@@ -247,7 +247,7 @@ test('a title with a capital after an apostrophe, or a long arrangement label, s
 
 test('collections: pages, a ZIP of their songs, the beginners list, and filters on the song list', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-collections-'));
-  build(out, path.join(__dirname, 'songs'));
+  build(out, path.join(__dirname, '..', 'songs'));
   const catalogue = JSON.parse(fs.readFileSync(path.join(out, 'catalogue-v2.json'), 'utf8'));
   const christmas = catalogue.collections.find((c) => c.id === 'christmas');
   assert.ok(christmas && fs.existsSync(path.join(out, christmas.page)) && fs.existsSync(path.join(out, christmas.chordMusic)));
@@ -261,4 +261,19 @@ test('collections: pages, a ZIP of their songs, the beginners list, and filters 
   const index = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
   for (const id of ['collection', 'beats', 'easy', 'strum']) assert.match(index, new RegExp('id="' + id + '"'));
   assert.match(index, /data-collections="[^"]*christmas/);
+});
+
+test('song pages carry the key, the transpose and Hear it tools, and the chord shapes for every key', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-tools-'));
+  build(out, path.join(__dirname, '..', 'songs'));
+  const page = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
+  assert.match(page, /· Key F<\/p>/);
+  assert.match(page, /class="tools" hidden data-key="F"/);
+  const play = JSON.parse(/<script type="application\/json" id="play-data">(.*?)<\/script>/.exec(page)[1]);
+  assert.equal(play.tempo, 108);
+  assert.equal(play.beats, 3);
+  assert.ok(play.runs.some(([chord, beats]) => chord === 'C7' && beats >= 3));
+  const shapes = fs.readFileSync(path.join(out, 'shapes.js'), 'utf8');
+  for (const chord of ['"F"', '"Gb"', '"G"', '"F#m"', '"Bb7"']) assert.ok(shapes.includes(chord), chord);
+  assert.match(shapes, /window\.SongbookDiagram = module\.exports/);
 });

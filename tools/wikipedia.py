@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Find each song's Wikipedia article and record it in wikipedia.json.
+"""Find each song's Wikipedia article and record it in data/wikipedia.json.
 
-  python wikipedia.py find            look up songs not yet recorded (safe to re-run)
-  python wikipedia.py find --redo     look everything up again (keeps manual entries)
-  python wikipedia.py find --minutes 10   stop after about 10 minutes (progress is kept)
-  python wikipedia.py extracts        fetch the opening lines of each matched article (missing ones;
+Run from the songbook folder: python tools/wikipedia.py find
+
+  python tools/wikipedia.py find            look up songs not yet recorded (safe to re-run)
+  python tools/wikipedia.py find --redo     look everything up again (keeps manual entries)
+  python tools/wikipedia.py find --minutes 10   stop after about 10 minutes (progress is kept)
+  python tools/wikipedia.py extracts        fetch the opening lines of each matched article (missing ones;
                                       --redo fetches them all again)
-  python wikipedia.py report          counts, plus the uncertain songs
+  python tools/wikipedia.py report          counts, plus the uncertain songs
 
 Progress is saved after every 10 songs. Only one run at a time: a second run finds
 .wikipedia.lock and stops (a lock older than 3 hours is treated as left over and ignored).
@@ -24,7 +26,8 @@ of the public-domain songbook.
 import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # the songbook folder (this script is in tools/)
+DATA = ROOT / "data"
 API = 'https://en.wikipedia.org/w/api.php'
 AGENT = 'ChordMusicSongbook-wikipedia-lookup/1.0 (public-domain songbook script)'
 SONG_WORDS = r'(songs?|hymn|carol|ballad|march|waltz|spiritual|nursery rhyme|lullaby|anthem|shanty|chanty|tune|melody|ditty|round|air|rag|polka|lyric|foxtrot|poem|composition|standard|piece)'
@@ -288,7 +291,7 @@ def base_songs():
 
 def main(argv):
     command = argv[1] if len(argv) > 1 else 'find'
-    store_file, review_file = ROOT / 'wikipedia.json', ROOT / 'wikipedia-review.json'
+    store_file, review_file = DATA / 'wikipedia.json', DATA / 'wikipedia-review.json'
     store = json.loads(store_file.read_text(encoding='utf-8')) if store_file.exists() else {}
     review = json.loads(review_file.read_text(encoding='utf-8')) if review_file.exists() else {}
     if command == 'report':
