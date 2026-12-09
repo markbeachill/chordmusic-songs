@@ -3,9 +3,40 @@
 {tempo: 104}
 {D-DU-UDU}
 
+[[Verse 1]]
 [N.C.:1]God {4/4}[Em:2]rest ye [B7:2]merry [Em:2]gentle[C:4]men, let nothing [Em:2]you dis[B]may, Re[Em:2]member
 [B7:2]Christ our [Em:2]Sav[C:4]ior was born on [Em:2]Christmas [B]Day; To
 [Am:2]save us [G:2]all from [G7:2]Satan's [B7:2]power when [Em:2]we were [Bm:2]gone a[D7]stray. O
+
 [Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
 [G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+
+[[Verse 2]]
+[D7:1]In {4/4}[Em:2]Bethlehem, [B7:2]in [Em:2]Jewry, [C:4]This blessed babe [Em:2]was born, [B]And laid [Em:2]within
+[B7:2]a [Em:2]manger [C:4]Upon this [Em:2]blessed morn; [B]The
+[Am:2]which his [G:2]mother [G7:2]Mary [B7:2]Did [Em:2]nothing [Bm:2]take in [D7]scorn. O
+[Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
+[G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+
+[[Verse 3]]
+[D7:1]From {4/4}[Em:2]God our [B7:2]heavenly [Em:2]Father [C:4]A blessed angel [Em:2]came; [B]And unto [Em:2]certain
+[B7:2]shepherds [Em:2][C:4]Brought tidings of [Em:2]the same, [B]How that
+[Am:2]in [G:2]Bethlehem [G7:2]was [B7:2]born The [Em:2]Son of [Bm:2]God by [D7]name. O
+[Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
+[G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+
+[[Verse 4]]
+[D7:1]Fear {4/4}[Em:2]not, then [B7:2]said the [Em:2]angel, [C:4]Let nothing [Em:2]you affright, [B]This [Em:2]day is
+[B7:2]born a [Em:2]Saviour [C:4]Of virtue, power, [Em:2]and might; [B]So
+[Am:2]frequently [G:2]to [G7:2]vanquish [B7:2]all The [Em:2]friends of [Bm:2]Satan [D7]quite. O
+[Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
+[G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+
+[[Verse 5]]
+[D7:1]The {4/4}[Em:2]shepherds [B7:2]at those [Em:2]tidings [C:4]Rejoiced much [Em:2]in mind, [B]And left [Em:2]their flocks
+[B7:2]a-feeding, [Em:2][C:4]In tempest, [Em:2]storm, and [B]wind, And
+[Am:2]went to [G:2]Bethlehem [G7:2][B7:2]straightway [Em:2]This blessed [Bm:2]babe to [D7]find. O
+[Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
+[G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+
 --END MUSIC--

@@ -3,8 +3,34 @@
 {tempo: 66}
 {D-DU-UDU}
 
+[[Verse 1]]
 [Eb:2]A[Bb:2]bide with [Cm:2]me! [Eb:2]Fast [Ab:2]falls the [Bb7:2]even[Eb]tide.
 [Eb:2]The [Ab:4]darkness deep[Eb:2]ens, [Fm:2]Lord, with [F7:2]me a[Bb]bide!
 [Eb:2]When [Bb:2]other [Cm:2]hel[Eb:2]pers [Ab:2]fail, and [C7:2]comforts [Fm]flee,
 [Bb7]Help of the [Eb:2]helpless, [Cm:2]oh, a[Bb7]bide with [Eb]me!
+
+[[Verse 2]]
+[Eb:2]Swift [Bb:2]to its [Cm:2]close [Eb:2]ebbs out [Ab:2]life's [Bb7:2]little [Eb]day;
+[Eb:2]Earth's [Ab:4]joys grow dim, [Eb:2]its [Fm:2]glories [F7:2]pass [Bb]away;
+[Eb:2]Change [Bb:2]and decay [Cm:2][Eb:2]in [Ab:2]all around [C7:2]I [Fm]see;
+[Bb7]O Thou who [Eb:2]changest [Cm:2]not, abide [Bb7]with [Eb]me.
+
+[[Verse 3]]
+[Eb:2]I [Bb:2]need Thy [Cm:2]presence [Eb:2][Ab:2]every [Bb7:2]passing [Eb]hour.
+[Eb:2]What [Ab:4]but Thy grace [Eb:2]can [Fm:2]foil the [F7:2]tempter's [Bb]power?
+[Eb:2]Who [Bb:2]like Thyself [Cm:2][Eb:2]my [Ab:2]guide and [C7:2]stay can [Fm]be?
+[Bb7]Through cloud and [Eb:2]sunshine, [Cm:2]Lord, abide [Bb7]with [Eb]me.
+
+[[Verse 4]]
+[Eb:2]I [Bb:2]fear no [Cm:2]foe, [Eb:2]with [Ab:2]Thee at [Bb7:2]hand to [Eb]bless;
+[Eb:2]Ills [Ab:4]have no weight, [Eb:2]and [Fm:2]tears no [Bb][F7:2]bitterness.
+[Eb:2]Where [Bb:2]is death's [Cm:2]sting? [Eb:2]Where, [Ab:2]grave, thy [Fm][C7:2]victory?
+[Bb7]I triumph still, [Eb:2]if Thou [Cm:2]abide [Bb7]with [Eb]me.
+
+[[Verse 5]]
+[Eb:2]Hold [Bb:2]Thou Thy [Cm:2]cross [Eb:2]before [Ab:2]my [Bb7:2]closing [Eb]eyes;
+[Eb:2]Shine [Ab:4]through the gloom [Eb:2]and [Fm:2]point me [F7:2]to the [Bb]skies.
+[Eb:2]Heaven's [Bb:2]morning [Cm:2]breaks, [Eb:2]and [Ab:2]earth's vain [C7:2]shadows [Fm]flee;
+[Bb7]In life, in [Eb:2]death, O [Cm:2]Lord, abide [Bb7]with [Eb]me.
+
 --END MUSIC--

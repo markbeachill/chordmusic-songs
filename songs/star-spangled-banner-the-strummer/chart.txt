@@ -3,6 +3,7 @@
 {tempo: 92}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]Oh, {3/4}[Bb]say can you [Gm]see, by the [C7]dawn's early [F:2]light, [F7:1]What so
 [Bb]proudly we [F]hailed at the [Bbx2]twilight's last gleaming? Whose broad
 [Bb]stripes and bright [Gm][Gm:2]stars, though the peril[C7:1]ous [F:2]fight, [F7:1]O'er the
@@ -11,4 +12,35 @@
 [Bb]proof though the [D7]night that our [Gm:2]flag was [C7:1]still [F:2]there! [F7:1]Oh!
 [Bb]say, does that [Eb:2]star-span[G7:1]gled [Cm]banner yet [F:2]wave [F7:1]O'er the
 [Bb:2]land [F7:1]of the [Bb][Bb:2]free and the home of [F7:1]the [Bb:2]brave?
+
+[[Verse 2]]
+[Bb:1]On {3/4}[Bb]the shore, dimly [Gm]seen through [C7]the mists of [F:2]the [F7:1]deep, Where
+[Bb]the foe's haughty [F]host in [Bbx2]dread silence reposes, What is
+[Bb]that which the breeze, [Gm][Gm:2]o'er the towering [C7:1]steep, [F:2]As [F7:1]it
+[Bb]fitfully blows, [F]now conceals, [Bbx2]now discloses? Now it catches
+[Bbx2]the gleam of the morning's [F7x2]first beam, In full
+[Bb]glory [D7]reflected now [Gm:2]shines [C7:1]in the [F:2]stream: [F7:1]'Tis
+[Bb]the star-spangled [Eb:2]banner! [G7:1]O [Cm]long may it [F:2]wave [F7:1]O'er the
+[Bb:2]land [F7:1]of the [Bb][Bb:2]free and the home of [F7:1]the [Bb:2]brave!
+
+[[Verse 3]]
+[Bb:1]And {3/4}[Bb]where is that [Gm]band who so [C7]vauntingly [F:2]swore [F7:1]That
+[Bb]the havoc [F]of war and [Bbx2]the battle's confusion A
+[Bb]home and a [Gm][Gm:2]country should leave us no [C7:1]more? [F:2][F7:1]Their blood
+[Bb]has washed out [F]their foul footsteps' [Bbx2]pollution. No refuge
+[Bbx2]could save the hireling [F7x2]and slave From the
+[Bb]terror of [D7]flight, or the [Gm:2]gloom of [C7:1]the [F:2]grave: [F7:1]And
+[Bb]the star-spangled [Eb:2]banner [G7:1]in [Cm]triumph doth wave [F:2]O'er [F7:1]the
+[Bb:2]land [F7:1]of the [Bb][Bb:2]free and the home of [F7:1]the [Bb:2]brave.
+
+[[Verse 4]]
+[Bb:1]O {3/4}[Bb]thus be it [Gm]ever, when [C7]freemen shall [F:2]stand [F7:1]Between
+[Bb]their loved [F]homes and the [Bbx2]war's desolation! Blest
+[Bb]with victory [Gm][Gm:2]and peace, may the [C7:1]heaven-rescued [F:2][F7:1]land Praise
+[Bb]the Power that [F]hath made and [Bbx2]preserved us a nation. Then
+[Bbx2]conquer we must, when our [F7x2]cause it is just, And
+[Bb]this be our [D7]motto: In [Gm:2]God is [C7:1]our [F:2][F7:1]trust.
+[Bb]And the star-spangled [Eb:2]banner [G7:1][Cm]in triumph shall [F:2]wave [F7:1]O'er the
+[Bb:2]land [F7:1]of the [Bb][Bb:2]free and the home of [F7:1]the [Bb:2]brave.
+
 --END MUSIC--

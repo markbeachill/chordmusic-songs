@@ -3,12 +3,35 @@
 {tempo: 120}
 {D-DU}
 
+[[Verse 1]]
 [Gx2]Dashing through the snow In a [G7]one-horse open [C]sleigh,
 [Am]O'er the fields we [D7x2]go, Laughing all the [G]way.
 [Gx3]Bells on bobtail ring, Making spirits [C]bright, What
 [Am]fun it is to [D7x2]laugh and sing a sleighing song to[G]night.
+
 [Gx4]Jingle bells! Jingle bells! Jingle all the way!
 [C]Oh, what fun it [E7]is to ride in a [A7]one-horse open [D7]sleigh!
 [Gx4]Jingle bells! Jingle bells! Jingle all the way!
 [C]Oh, what fun it [E7]is to ride in a [D7]one-horse open [G]sleigh!
+
+[[Verse 2]]
+[Gx2]A day or two ago, I [G7]thought I'd take a ride, And [C]soon
+[Am]Miss Fanny Bright [D7x2]Was seated by my [G]side;
+[Gx3]The horse was lean and lank, Misfortune seemed [C]his lot,
+[Am]He got into [D7x2]a drifted bank, And we, we got [G]upsot.
+[Gx4]Jingle bells! Jingle bells! Jingle all the way!
+[C]Oh, what fun it [E7]is to ride in a [A7]one-horse open [D7]sleigh!
+[Gx4]Jingle bells! Jingle bells! Jingle all the way!
+[C]Oh, what fun it [E7]is to ride in a [D7]one-horse open [G]sleigh!
+
+[[Verse 3]]
+[Gx2]A day or two ago, The [G7]story I must tell I [C]went
+[Am]out on the snow, And [D7x2]on my back I fell; [G]A
+[Gx3]gent was riding by In a one-horse [C]open sleigh,
+[Am]He laughed as there [D7x2]I sprawling lie, But quickly drove [G]away.
+[Gx4]Jingle bells! Jingle bells! Jingle all the way!
+[C]Oh, what fun it [E7]is to ride in a [A7]one-horse open [D7]sleigh!
+[Gx4]Jingle bells! Jingle bells! Jingle all the way!
+[C]Oh, what fun it [E7]is to ride in a [D7]one-horse open [G]sleigh!
+
 --END MUSIC--

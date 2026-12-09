@@ -3,10 +3,37 @@
 {tempo: 100}
 {D-DU-UDU}
 
+[[Verse 1]]
 [F]Angels we have [C]heard on high, [F]Sweetly singing [C:2]o'er the [F:2]plains,
 [F]And the mountains [C]in reply, [F]Echoing their [C:2]joyous [F:2]strains.
+
 [F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
 [C:1][F][F:2]in excelsis De[C:2]o!
 [F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
 [C:1][F][F:2]in excelsis De[C7:2][F]o!
+
+[[Verse 2]]
+[F]Shepherds, why this [C]jubilee? [F]Why your joyous [C:2]strains [F:2]prolong?
+[F]What the gladsome [C]tidings be Which [F]inspire your [C:2]heavenly [F:2]song?
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C:2]o!
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C7:2][F]o!
+
+[[Verse 3]]
+[F]Come to Bethlehem [C]and see [F]Him whose birth the [C:2]angels [F:2]sing;
+[F]Come, adore on [C]bended knee, Christ [F]the Lord, the [C:2]newborn [F:2]King.
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C:2]o!
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C7:2][F]o!
+
+[[Verse 4]]
+[F]See Him in a [C]manger laid, [F]Whom the choirs of [C:2]angels [F:2]praise;
+[F]Mary, Joseph, lend [C]your aid, While [F]our hearts in love [C:2]we [F:2]raise.
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C:2]o!
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C7:2][F]o!
+
 --END MUSIC--
