@@ -34,6 +34,14 @@ function chordLevel(names) {
   if (hard) return { id: 'some', label: 'Some harder chords' };
   return { id: 'easy', label: 'Easy chords' };
 }
+const CHORDMUSIC_HOME = 'https://markbeachill.github.io/chordmusic/';
+const CHORDMUSIC_APP = CHORDMUSIC_HOME + 'app/';
+const SONGBOOK_SITE = 'https://markbeachill.github.io/chordmusic-songs/';
+// A title-cased word after an apostrophe ("Ain’T", "I’Ll") is a conversion slip: keep it out
+const BAD_TITLE_CAPITAL = /\p{L}['’]\p{Lu}/u;
+const LABEL_LIMIT = 30;
+// Sort "The First Noel" under F and "A Perfect Day" under P, as a songbook index does
+const sortTitle = (title) => title.replace(/^(the|a|an)\s+/i, '').normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N} ]/gu, '').toLowerCase();
 const validId = (id) => typeof id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
 
 // The ChordMusic checkout: CHORDMUSIC_SOURCE, or chordmusic-app here (as GitHub builds it), or a
@@ -82,6 +90,12 @@ function readSong(songRoot, id) {
       if (typeof meta[key] !== 'string' || !meta[key].trim()) throw new Error(id + ': missing ' + key);
     }
     if (/[/\\:*?"<>|\x00-\x1f]/.test(meta.title)) throw new Error(id + ': title cannot be used as a filename.');
+    for (const title of [meta.title, ...(meta.alternateTitles || [])]) {
+      if (BAD_TITLE_CAPITAL.test(title)) throw new Error(id + ': lower-case the letter after the apostrophe in "' + title + '".');
+    }
+    if (typeof meta.arrangementLabel !== 'string' || meta.arrangementLabel.trim().length > LABEL_LIMIT) {
+      throw new Error(id + ': give a short arrangementLabel (up to ' + LABEL_LIMIT + ' characters), such as "Strummer" or "UVA Anthology".');
+    }
     if (!meta.links?.length || meta.links.some((link) => !link.label || new URL(link.url).protocol !== 'https:')) {
       throw new Error(id + ': give every song a named HTTPS source.');
     }
@@ -124,14 +138,41 @@ function groupSongs(songRoot) {
     const alternateTitles = [...new Set(arrangements.flatMap((song) => [song.title, ...(song.alternateTitles || [])]))]
       .filter((title) => title !== first.title);
     return { id, title: first.title, by: first.by, alternateTitles, arrangements };
-  }).sort((a, b) => a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'));
+  }).sort((a, b) => sortTitle(a.title).localeCompare(sortTitle(b.title), 'en') || a.id.localeCompare(b.id, 'en'));
 }
 
-function page(title, main, prefix = '') {
-  return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-    + '<title>' + esc(title) + '</title><link rel="stylesheet" href="' + prefix + 'site.css"><script src="' + prefix + 'site.js" defer></script></head>'
-    + '<body><header><div><a href="' + prefix + 'index.html">ChordMusic Songbook</a></div></header><main>' + main
-    + '</main><footer><div><a href="https://markbeachill.github.io/chordmusic/">About ChordMusic</a></div></footer></body></html>\n';
+// Every page: title, description and canonical address for search engines, Open Graph tags for
+// link previews, the ChordMusic icon, and optional structured data (schema.org JSON-LD)
+const ICON = 'https://markbeachill.github.io/chordmusic/img/icon-192.png';
+const GOOGLE_VERIFICATION = 'paZbd2J5Z9wIIl70C9H2t2_ucxYog1PBxstF1Z0BeBI';
+function page(title, main, prefix = '', meta = {}) {
+  const url = meta.path !== undefined ? SONGBOOK_SITE + meta.path : null;
+  const description = meta.description ? String(meta.description).replace(/\s+/g, ' ').trim() : '';
+  const head = [
+    '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<title>' + esc(title) + '</title>',
+    description ? '<meta name="description" content="' + esc(description) + '">' : '',
+    url ? '<link rel="canonical" href="' + esc(url) + '">' : '',
+    meta.noindex ? '<meta name="robots" content="noindex">' : '',
+    meta.path === '' ? '<meta name="google-site-verification" content="' + GOOGLE_VERIFICATION + '">' : '',
+    '<meta property="og:site_name" content="ChordMusic Songbook">', '<meta property="og:type" content="' + (meta.type || 'website') + '">',
+    '<meta property="og:title" content="' + esc(meta.ogTitle || title) + '">',
+    description ? '<meta property="og:description" content="' + esc(description) + '">' : '',
+    url ? '<meta property="og:url" content="' + esc(url) + '">' : '',
+    '<meta property="og:image" content="' + ICON + '">', '<meta name="twitter:card" content="summary">',
+    '<meta name="theme-color" content="#13568b">',
+    '<link rel="icon" type="image/png" href="' + ICON + '">', '<link rel="apple-touch-icon" href="' + ICON + '">',
+    '<link rel="stylesheet" href="' + prefix + 'site.css">', '<script src="' + prefix + 'site.js" defer></script>',
+    meta.jsonLd ? '<script type="application/ld+json">' + JSON.stringify(meta.jsonLd).replace(/</g, '\\u003c') + '</script>' : ''
+  ].filter(Boolean).join('');
+  return '<!doctype html>\n<html lang="en"><head>' + head + '</head>'
+    + '<body><header><div><a class="site-name" href="' + prefix + 'index.html">ChordMusic Songbook</a>'
+    + '<nav aria-label="Site"><a href="' + prefix + 'index.html">Songs</a>'
+    + '<a href="' + CHORDMUSIC_HOME + '">Get ChordMusic</a></nav></div></header><main>' + main
+    + '</main><footer><div><p>Free public-domain chord sheets for ukulele and guitar. '
+    + 'Play them along with <a href="' + CHORDMUSIC_HOME + '">ChordMusic</a>, the free, open-source app for Windows, Mac, Linux and the web.</p>'
+    + '<p><a href="https://github.com/markbeachill/chordmusic-songs">Songbook source on GitHub</a> · '
+    + '<a href="https://github.com/markbeachill/chordmusic-songs/issues">Report a problem with a song</a></p></div></footer></body></html>\n';
 }
 
 function diagrams(chordNames, app) {
@@ -169,8 +210,6 @@ function sheetWithVerses(song) {
   return song.text.replace(/\n?--END MUSIC--/, '\n\n' + verses.join('\n\n') + '\n--END MUSIC--');
 }
 
-const CHORDMUSIC_APP = 'https://markbeachill.github.io/chordmusic/app/';
-const SONGBOOK_SITE = 'https://markbeachill.github.io/chordmusic-songs/';
 
 function publishSong(song, group, app, output) {
   const dir = path.join(output, 'songs', song.id);
@@ -257,27 +296,59 @@ function publishSong(song, group, app, output) {
   // Beats a bar, tempo and strum from the chart; a Strummer chart's tempo is a suggestion until someone has played it
   const strumLine = /^\{((?:swing |shuffle )?[DU-]+)\}\s*$/m.exec(song.text);
   const beatsBar = entry.time ? Number(String(entry.time).split('/')[0]) : null;
-  const timing = entry.time ? '<p class="muted">Time ' + esc(entry.time) + (beatsBar ? ' (' + (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') + ')' : '')
+  const timing = entry.time ? '<p class="muted timing">Time ' + esc(entry.time) + (beatsBar ? ' (' + (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') + ')' : '')
     + (entry.tempo ? ' · Tempo ' + esc(entry.tempo) + ' bpm' + (song.tempoSuggested ? ' (suggested; adjust to taste)' : '') : '')
     + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + '</p>' : '';
   const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
     + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
     + '<a href="' + CHORDMUSIC_APP + '#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip">Play in ChordMusic</a>'
     + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
-    + '<p class="muted">' + 'Play in ChordMusic opens the web player with this song (needs ChordMusic 5.18 or later on the website). In the apps, choose New song, then Add from the Songbook (5.19 and later), or download the ZIP and choose Import songs. The beats, strum and tempo are in the chart.</p>'
-    + '<section><div class="sheet-head"><h2>Chord sheet</h2>'
-    + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></div>'
+    + '<aside class="app-pitch"><p><strong>Play along with this song in ChordMusic.</strong> It plays the chords with the strum and tempo, '
+    + 'shows the chord shapes as you go, and helps you practise the changes. Free and open source for Windows, Mac, Linux and the web, '
+    + 'with no account and no adverts. <a href="' + CHORDMUSIC_HOME + '">Find out more</a>.</p>'
+    + '<p class="muted">Play in ChordMusic opens the web player with this song. In the desktop app, choose New song, then Add from the Songbook, '
+    + 'or download the ZIP and choose Import songs.</p></aside>'
+    + '<section class="sheet-section"><div class="sheet-head"><h2>Chord sheet</h2>'
+    + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button>'
+    + '<button type="button" class="copy print-button" data-print>Print</button><span class="copied" role="status"></span></div>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
-    + diagrams(chordNames, app) + chordProSection + conversion
-    + '<section class="credit"><h2>Sources and credits</h2>' + aboutSong(song) + '<p>' + esc(song.credit) + '</p><p>'
+    + diagrams(chordNames, app) + aboutSong(song) + chordProSection + conversion
+    + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
     + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + data;
-  fs.writeFileSync(path.join(dir, 'index.html'), page(song.title + ' | ChordMusic Songbook', main, '../../'));
+  const isMain = song === lead;
+  const instrumentsText = 'ukulele and guitar';
+  const description = group.title + ' chords for ' + instrumentsText + (song.by ? ' (' + song.by + ')' : '') + '. '
+    + (isMain ? '' : song.arrangementLabel + ' arrangement. ') + level.label + ': ' + chordNames.slice(0, 6).join(', ')
+    + (chordNames.length > 6 ? '… ' : '. ')
+    + (entry.time ? 'Time ' + entry.time + (entry.tempo ? ', ' + entry.tempo + ' bpm' : '') + (strumLine ? ', strum ' + strumLine[1] : '') + '. ' : '')
+    + 'Free public-domain chord sheet with chord diagrams, ChordPro and ChordMusic downloads.';
+  const jsonLd = {
+    '@context': 'https://schema.org', '@type': 'MusicComposition', name: group.title,
+    ...(group.alternateTitles.length ? { alternateName: group.alternateTitles } : {}),
+    ...(song.by ? { composer: { '@type': 'Person', name: song.by } } : {}),
+    url: SONGBOOK_SITE + 'songs/' + song.id + '/', license: 'https://creativecommons.org/publicdomain/mark/1.0/',
+    ...(entry.key ? { musicalKey: entry.key } : {}),
+    isPartOf: { '@type': 'WebSite', name: 'ChordMusic Songbook', url: SONGBOOK_SITE }
+  };
+  const pageTitle = group.title + (isMain ? '' : ' (' + song.arrangementLabel + ')') + ' chords for ukulele and guitar | ChordMusic Songbook';
+  fs.writeFileSync(path.join(dir, 'index.html'), page(pageTitle, main, '../../',
+    { path: 'songs/' + song.id + '/', description, type: 'music.song', ogTitle: group.title + ' chords', jsonLd }));
   return entry;
 }
 
+// The opening lines of the song's Wikipedia article (CC BY-SA 4.0, credited and linked), then the link.
+// The extract is not public domain: the page says where it comes from and under which licence.
+const EXTRACT_LIMIT = 320;
 function aboutSong(song) {
   const found = wikipediaFor(song);
-  return found ? '<p class="about-song">About this song: <a href="' + esc(found.url) + '">' + esc(found.title) + ' on Wikipedia</a> (Wikipedia is written by volunteers and is not part of this songbook).</p>' : '';
+  if (!found) return '';
+  const extract = typeof found.extract === 'string' ? found.extract.replace(/\s+/g, ' ').trim() : '';
+  if (extract.length > EXTRACT_LIMIT) throw new Error((song.songId || song.id) + ': the Wikipedia extract is longer than ' + EXTRACT_LIMIT + ' characters.');
+  return '<section class="about-song"><h2>About this song</h2>'
+    + (extract ? '<blockquote cite="' + esc(found.url) + '"><p>' + esc(extract) + '</p></blockquote>' : '')
+    + '<p class="muted">' + (extract ? 'From the opening of ' : 'Read about it in ') + '<a href="' + esc(found.url) + '">' + esc(found.title) + '</a> on Wikipedia'
+    + (extract ? '. Wikipedia text is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>' : '')
+    + '. Wikipedia is written by volunteers and is not part of this public-domain songbook.</p></section>';
 }
 
 function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'songs')) {
@@ -296,11 +367,26 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
     + (work.arrangements.length > 1 ? work.arrangements.length + ' arrangements' : esc(work.by))
     + ' · ' + esc(LEVEL_LABELS[work.chordLevel]) + '</span></div></li>').join('\n');
   const main = '<h1>Public-domain songs</h1><p class="lead">Browse chord sheets for guitar and ukulele. Read them online or download them in ChordPro or ChordMusic format.</p>'
+    + '<aside class="app-pitch"><p><strong>Every song here plays in ChordMusic</strong>, the free, open-source app for ukulele and guitar: '
+    + 'it plays the chords with the strum and tempo and helps you practise. <a href="' + CHORDMUSIC_HOME + '">Get ChordMusic</a> or '
+    + '<a href="' + CHORDMUSIC_APP + '">try it in your browser</a>.</p></aside>'
     + '<p class="muted">A song is here only when it is out of copyright in the UK, where the songbook is made, and in the US, where it is hosted. '
     + 'If you think a song shouldn\'t be here, <a href="https://github.com/markbeachill/chordmusic-songs/issues">tell us on GitHub</a> and it will be taken down.</p>'
     + '<label for="filter">Find a song</label><input id="filter" type="search" placeholder="Song title or writer">'
     + '<p id="count" class="muted" aria-live="polite">' + works.length + ' songs</p><ul class="catalogue">' + items + '</ul>';
-  fs.writeFileSync(path.join(output, 'index.html'), page('Public-domain songs | ChordMusic Songbook', main));
+  fs.writeFileSync(path.join(output, 'index.html'), page('Free public-domain chord sheets for ukulele and guitar | ChordMusic Songbook', main, '', {
+    path: '', description: works.length + ' free chord sheets for ukulele and guitar: folk songs, hymns, carols, spirituals, '
+      + 'sea shanties and early popular songs, all public domain. Chord diagrams, strum patterns, ChordPro and ChordMusic downloads.',
+    jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ChordMusic Songbook', url: SONGBOOK_SITE }
+  }));
+  fs.writeFileSync(path.join(output, '404.html'), page('Page not found | ChordMusic Songbook',
+    '<h1>Page not found</h1><p>That page isn\'t in the songbook. Songs keep their addresses, so it may never have existed.</p>'
+    + '<p><a href="' + SONGBOOK_SITE + '">Browse all songs</a></p>', SONGBOOK_SITE, { noindex: true }));
+  // sitemap.xml lists every page; submit it in Google Search Console (robots.txt only counts at the domain root)
+  const pages = ['', ...entries.map((entry) => entry.page.replace(/index\.html$/, ''))];
+  fs.writeFileSync(path.join(output, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n'
+    + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + pages.map((page) => '  <url><loc>' + esc(SONGBOOK_SITE + page) + '</loc></url>').join('\n') + '\n</urlset>\n');
   fs.writeFileSync(path.join(output, 'catalogue.json'), json({ version: 1, songs: entries }));
   fs.writeFileSync(path.join(output, 'catalogue-v2.json'), json({ version: 2, songs: works }));
   fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site.css')) + '\n' + app.html.sheetCss());

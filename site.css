@@ -7,7 +7,10 @@ a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visibl
 header, footer { border-block: 1px solid var(--line); }
 header div, main, footer div { max-width: 63rem; padding-inline: 1.25rem; margin-inline: auto; }
 header div, footer div { padding-block: .9rem; }
-header a { font-weight: 650; }
+header div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.2rem; }
+header .site-name { font-weight: 650; margin-right: auto; }
+header nav { display: flex; gap: 1rem; }
+footer p { margin: .3rem 0; color: var(--muted); }
 main { padding-block: 2.3rem 3.5rem; }
 h1, h2 { line-height: 1.22; margin-top: 0; }
 h1 { font-size: 2rem; }
@@ -50,3 +53,24 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 .chordpro summary { cursor: pointer; font-weight: 600; margin: 1rem 0 .5rem; }
 .chordpro pre.sheet { white-space: pre-wrap; overflow-wrap: anywhere; font: .9em/1.4 ui-monospace, Consolas, monospace; margin: .5rem 0 0; }
 .chordpro .sheet-head a { border: 1px solid var(--line); padding: .45rem .7rem; border-radius: .3rem; }
+.app-pitch { border: 1px solid var(--line); border-left: 4px solid var(--blue); background: var(--panel); padding: .6rem .9rem; margin: 1.2rem 0; }
+.app-pitch p { margin: .35rem 0; }
+.about-song blockquote { margin: 0 0 .5rem; padding: .6rem .9rem; border-left: 4px solid var(--line); background: var(--panel); max-width: 75ch; }
+.about-song blockquote p { margin: 0; }
+.about-song .muted { font-size: .92em; max-width: 75ch; }
+/* Printing a song page gives the chord sheet and the chord shapes for the chosen instrument, nothing else */
+@media print {
+  :root { color-scheme: light; }
+  html { font-size: 12pt; background: #fff; color: #000; }
+  header, footer, .actions, .app-pitch, nav, .copy, .copied, .chordpro, .credit ul, .about-song, label[for="instrument"], #instrument,
+  section:has(> h2 + ul), .note, .muted:not(.lead):not(.timing) { display: none !important; }
+  main { padding: 0; max-width: none; }
+  h1 { font-size: 18pt; margin-bottom: .2rem; }
+  section { margin-top: .8rem; }
+  .sheet { border: 0; padding: 0; overflow: visible; background: #fff; }
+  .sheet .chord { color: #000; font-weight: 700; }
+  .diagram-grid { --diagram-size: 64px; background: #fff; padding: 0; break-inside: avoid; }
+  .credit { font-size: 9pt; }
+  .credit h2 { font-size: 10pt; }
+  a { color: inherit; text-decoration: none; }
+}

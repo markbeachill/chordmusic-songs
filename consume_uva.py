@@ -31,7 +31,9 @@ def source_name(value):
 
 
 def clean_title(value):
-    return value.replace("_", "’")
+    # UVA file names stand "_" for an apostrophe and are title-cased: "AIN_T" -> "Ain’T". Lower the
+    # letter after an apostrophe inside a word (Ain’t, I’ll, Cowboy’s) but not at a word's start (’Round)
+    return re.sub(r"(?<=\w)’(\w)", lambda m: "’" + m.group(1).lower(), value.replace("_", "’"))
 
 
 def folded(value):

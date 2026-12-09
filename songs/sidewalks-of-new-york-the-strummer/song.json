@@ -1,5 +1,5 @@
 {
-  "title": "Sidewalks Of New York, The",
+  "title": "The Sidewalks of New York",
   "by": "Lawlor & Blake",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: SIDEWALKS OF NEW YORK, THE.xml.",
   "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
@@ -25,5 +25,8 @@
   "sourceLicence": "CC0-1.0",
   "songId": "sidewalks-of-new-york-the",
   "main": true,
-  "tempoSuggested": true
+  "tempoSuggested": true,
+  "alternateTitles": [
+    "Sidewalks of New York, The"
+  ]
 }

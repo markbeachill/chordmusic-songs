@@ -4,6 +4,8 @@
   python wikipedia.py find            look up songs not yet recorded (safe to re-run)
   python wikipedia.py find --redo     look everything up again (keeps manual entries)
   python wikipedia.py find --minutes 10   stop after about 10 minutes (progress is kept)
+  python wikipedia.py extracts        fetch the opening lines of each matched article (missing ones;
+                                      --redo fetches them all again)
   python wikipedia.py report          counts, plus the uncertain songs
 
 Progress is saved after every 10 songs. Only one run at a time: a second run finds
@@ -14,7 +16,10 @@ wikipedia-review.json for a person to settle: put the right URL in wikipedia.jso
 with "manual": true and the script will never touch it. A song with no article at all is
 recorded as "none" so it is not searched again.
 
-The page shows a link only. Wikipedia text is CC BY-SA, so the songbook does not copy it.
+Each matched song also keeps "extract": the article's first sentence or two (about 300
+characters at most), which the song page shows above the link. Wikipedia text is CC BY-SA 4.0:
+the page names the article, links to it and to the licence, and says the extract is not part
+of the public-domain songbook.
 """
 import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -204,6 +209,62 @@ def lookup_many(songs):
     return results
 
 
+EXTRACT_LIMIT = 300
+
+
+def short_extract(text, limit=EXTRACT_LIMIT):
+    """The opening sentence or two of an article lead, plain text, at most about `limit` characters.
+    Pronunciation and date brackets at the start of the lead are kept as Wikipedia gives them."""
+    text = re.sub(r'\s+', ' ', (text or '').replace('\u200b', '')).strip()
+    if not text:
+        return ''
+    # A full stop, ! or ? then a space and a capital or quote; not after an initial or a short
+    # abbreviation (St. Louis, c. 1850, Wm. A. Pond, Op. 49, No. 4, iii. 452)
+    abbrev = re.compile(r'\b(?:[A-Za-z]|St|Mr|Mrs|Dr|No|Op|Wm|Jr|Sr|vs|iii|ii|iv)\.$')
+    ends = [m.end() for m in re.finditer(r'[.!?]["”’)]?(?=\s+["“‘(A-Z]|$)', text)
+            if not abbrev.search(text[:m.start() + 1])]
+    if not ends:
+        ends = [len(text)]
+    fit = [end for end in ends[:2] if end <= limit]
+    if fit:
+        return text[:fit[-1]].strip()
+    cut = text[:limit].rsplit(' ', 1)[0].rstrip(',;:—–- ')
+    return cut + '…'
+
+
+def extracts_for(titles):
+    """{article title: first lines} for up to 20 article titles in one request."""
+    data = fetch({'action': 'query', 'titles': '|'.join(titles), 'prop': 'extracts', 'exintro': 1,
+                  'explaintext': 1, 'exsentences': 3, 'exlimit': 'max', 'redirects': 1})
+    query = data.get('query', {})
+    moved = {x['from']: x['to'] for x in query.get('normalized', []) + query.get('redirects', [])}
+    found = {page['title']: page.get('extract', '') for page in query.get('pages', []) if not page.get('missing')}
+    out = {}
+    for title in titles:
+        final = title
+        while final in moved:
+            final = moved[final]
+        out[title] = short_extract(found.get(final, ''))
+    return out
+
+
+def fill_extracts(store, redo=False, minutes=None, save_all=lambda: None):
+    """Add an extract to each matched song that has none (all of them with redo). Returns songs left."""
+    todo = sorted(sid for sid, v in store.items() if v['status'] == 'matched' and (redo or not v.get('extract')))
+    started = time.time()
+    for i in range(0, len(todo), 20):
+        if minutes is not None and time.time() - started > minutes * 60:
+            return len(todo) - i
+        chunk = todo[i:i + 20]
+        found = extracts_for([store[sid]['title'] for sid in chunk])
+        for sid in chunk:
+            if found.get(store[sid]['title']):
+                store[sid]['extract'] = found[store[sid]['title']]
+        save_all()
+        time.sleep(0.5)
+    return 0
+
+
 def url_of(title):
     return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_'), safe="_(),'!")
 
@@ -240,6 +301,15 @@ def main(argv):
         return
     redo = '--redo' in argv
     minutes = float(argv[argv.index('--minutes') + 1]) if '--minutes' in argv else None
+    if command == 'extracts':
+        try:
+            left = fill_extracts(store, redo, minutes, lambda: save(store_file, store, review_file, review))
+        except NoAnswer:
+            print('Wikipedia stopped answering; progress kept, try again later.', file=sys.stderr)
+            return 2
+        have = sum(1 for v in store.values() if v.get('extract'))
+        print('%d matched songs have an extract; %d left.' % (have, left))
+        return 1 if left else 0
     stale = lambda sid: store[sid].get('v', 1) < VERSION and store[sid]['status'] != 'matched'
     todo = {sid: s for sid, s in base_songs().items() if redo or sid not in store or stale(sid)}
     todo = {sid: song for sid, song in todo.items() if not store.get(sid, {}).get('manual')}
@@ -277,6 +347,8 @@ def main(argv):
 def record(store, review, sid, song, status, page, reason):
     if status == 'matched':
         store[sid] = {'status': 'matched', 'title': page['title'], 'url': url_of(page['title']), 'v': VERSION}
+        if short_extract(page.get('extract')):
+            store[sid]['extract'] = short_extract(page.get('extract'))
         review.pop(sid, None)
     elif status == 'review':
         store[sid] = {'status': 'review', 'v': VERSION}

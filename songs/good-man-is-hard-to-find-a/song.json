@@ -1,5 +1,5 @@
 {
-  "title": "Good Man Is Hard To Find, A",
+  "title": "A Good Man Is Hard to Find",
   "by": "Eddie Green",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: GOOD MAN IS HARD TO FIND, A.xml.",
   "arrangement": "Automatically converted from UVA MusicXML.",
@@ -25,5 +25,8 @@
   "sourceLicence": "CC0-1.0",
   "conversionNotes": [
     "No usable opening tempo. Playback uses your default."
+  ],
+  "alternateTitles": [
+    "Good Man Is Hard to Find, A"
   ]
 }
