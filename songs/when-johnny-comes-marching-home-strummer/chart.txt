@@ -3,8 +3,22 @@
 {tempo: 66}
 {D-UD-U}
 
+[[Verse 1]]
 [N.C.:1]When {6/8}[Gmx2]Johnny comes marching home again, Hur[Bbx2]rah, hurrah! We'll
 [Gmx2]give him a hearty welcome then, Hur[Bb]rah, hur[D7]rah! The
 [Bb]men will cheer, the [F]boys will shout, The [Gm]ladies, they will [D7]all turn out, And we'll
 [Bb:3]all [F:3]feel [D7]gay, When [Gm][Gm:5]Johnny comes marching home.
+
+[[Verse 2]]
+[Gm:1]The {6/8}[Gmx2]old church bell will peal with joy, Hurrah! [Bbx2]Hurrah! To welcome
+[Gmx2]home our darling boy, Hurrah! [Bb]Hurrah! The [D7]village
+[Bb]lads and lassies [F]say With roses [Gm]they will strew [D7]the way, And we'll all
+[Bb:3]feel [F:3][D7]gay When [Gm][Gm:5]Johnny comes marching home.
+
+[[Verse 3]]
+[Gm:1]Get {6/8}[Gmx2]ready for the Jubilee, Hurrah! [Bbx2]Hurrah! We'll give
+[Gmx2]the hero three times three, Hurrah! [Bb]Hurrah! [D7]The
+[Bb]laurel wreath is [F]ready now To [Gm]place upon his [D7]loyal brow, And we'll all
+[Bb:3]feel [F:3][D7]gay When [Gm][Gm:5]Johnny comes marching home.
+
 --END MUSIC--

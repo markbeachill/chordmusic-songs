@@ -3,10 +3,37 @@
 {tempo: 112}
 {D-DU-UDU}
 
+[[Verse 1]]
 [Fx2]Onward Christian soldiers, [C7]marching as to [F]war,
 [F]With the cross of [C7]Jesus [G7]going on be[C]fore!
 [C7]Christ, the royal [F]Master, [F7]leads against the [Bb]foe;
 [Bb:2]Forward [Gm:2]into [Bb:2]bat[Gm:2]tle, [Bb:2]see his [Gm:2]banner [C7]go!
+
 [F:2]Onward [Dm:2]Christian [Gm:2]sol[C7:2]diers, [Gm:2]marching [C7:2]as to [F]war,
 [F:2]With the [Gm:2]cross of [F]Jesus [Bb:2]going [C7:2]on be[F]fore!
+
+[[Verse 2]]
+[Fx2]At the sign of triumph [C7]Satan's host doth [F]flee;
+[F]On then, Christian [C7]soldiers, on [G7]to [C]victory!
+[C7]Hell's foundations [F]quiver [F7]at the shout of [Bb]praise;
+[Bb:2]Brothers, [Gm:2]lift your [Bb:2]voices, [Gm:2][Bb:2]loud your [Gm:2]anthems [C7]raise.
+[F:2]Onward [Dm:2]Christian [Gm:2]sol[C7:2]diers, [Gm:2]marching [C7:2]as to [F]war,
+[F:2]With the [Gm:2]cross of [F]Jesus [Bb:2]going [C7:2]on be[F]fore!
+
+[[Verse 3]]
+[Fx2]Like a mighty army [C7]moves the Church of [F]God;
+[F]Brothers, we are [C7]treading where [G7]the saints have [C]trod.
+[C7]We are not [F]divided, [F7]all one body [Bb]we,
+[Bb:2]One in [Gm:2]hope and [Bb:2]doctrine, [Gm:2][Bb:2]one in [C7][Gm:2]charity.
+[F:2]Onward [Dm:2]Christian [Gm:2]sol[C7:2]diers, [Gm:2]marching [C7:2]as to [F]war,
+[F:2]With the [Gm:2]cross of [F]Jesus [Bb:2]going [C7:2]on be[F]fore!
+
+[[Verse 4]]
+[Fx2]Crowns and thrones may perish, [C7]kingdoms rise and [F]wane,
+[F]But the Church of [C7]Jesus [G7]constant will [C]remain;
+[C7]Gates of hell [F]can never [F7]'gainst that Church [Bb]prevail;
+[Bb:2]We have [Gm:2]Christ's own [Bb:2]promise, [Gm:2][Bb:2]and that [Gm:2]cannot [C7]fail.
+[F:2]Onward [Dm:2]Christian [Gm:2]sol[C7:2]diers, [Gm:2]marching [C7:2]as to [F]war,
+[F:2]With the [Gm:2]cross of [F]Jesus [Bb:2]going [C7:2]on be[F]fore!
+
 --END MUSIC--
