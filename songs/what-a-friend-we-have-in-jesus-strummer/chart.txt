@@ -3,8 +3,22 @@
 {tempo: 80}
 {D-DU-UDU}
 
+[[Verse 1]]
 [F]What a friend we have in [Bb]Jesus, [F]All our sins and griefs to [C]bear!
 [F]What a privilege to [Bb]carry [C7]Ev'rything to God in [F]prayer!
 [C:2]O what [C7:2]peace we often [F]forfeit, [Bb:2]O what [F:2]needless pain we [C]bear,
 [F]All because we do not [Bb]carry [C7]Ev'rything to God in [F]prayer!
+
+[[Verse 2]]
+[F]Have we trials and temptations? [Bb]Is there trouble [C]anywhere?
+[F]We should never be [Bb]discouraged, [C7]Take it to the Lord in [F]prayer.
+[C:2]Can we [C7:2]find a friend so [F]faithful [Bb:2]Who will [F:2]all our sorrows [C]share?
+[F]Jesus knows our every [Bb]weakness, [C7]Take it to the Lord in [F]prayer.
+
+[[Verse 3]]
+[F]Are we weak and heavy [Bb]laden, [F]Cumbered with a load of [C]care?
+[F]Precious Saviour, still our [Bb]refuge, [C7]Take it to the Lord in [F]prayer.
+[C:2]Do thy [C7:2]friends despise, forsake [F]thee? [Bb:2]Take it [F:2]to the Lord in [C]prayer!
+[F]In His arms He'll take and [Bb]shield thee, [C7]Thou wilt find a solace [F]there.
+
 --END MUSIC--
