@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 100}
+{D-DUDU}
+
+[N.C.:1.5]Down by the {3/4}[G]old [Bbdim]mill [D7x2]stream, where I
+[Dx2]first met [Gx2]you, With your
+[G]eyes [B7]of [C:2]blue, [E7:1][Am]dressed in
+[D7x2]gingham [Gx2]too. It was
+[G]then [Bbdim]I [D7x2]knew, that you
+[D7]loved [B7]me [Emx2]true. You were six[Eb7x2]teen,
+my village [G]queen, [E7]by the
+[A7]old [D7]mill [Gx2]stream.
+--END MUSIC--

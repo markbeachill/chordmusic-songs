@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 72}
+{D-DU}
+
+[N.C.:0.5]Oh, my {2/4}[C]love is like a [Fx2]red, red, rose that's newly sprung in [G]June; Oh, my
+[C]love is like the [Fx2]melody That's sweetly played in [C]tune. As
+[C]fair art thou, my [F]bonnie lass, So [C]deep in love am [G]I, And
+[C]I will love thee [F]still, my dear, 'Til [Cx2]all the seas gang dry. 'Til
+[C]all the seas gang [Am]dry, my dear, 'Til [F]all the seas gang [G]dry, And
+[C]I will love thee [Am]still my dear, 'Til [F]all the seas gang [C:1.5]dry.
+--END MUSIC--

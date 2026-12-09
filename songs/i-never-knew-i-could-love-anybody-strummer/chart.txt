@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[Gx2][G:2]I never knew I could love [F7:2]any[E7]body,
+[A7]Honey, like I'm [D7]lovin' [G][G:2]you. I [G7:2]couldn't
+[C][C:2]realize [Eb7:2]what a [G:2]pair [F7:2]of [E7]eyes
+[A7x2]And a baby smile could [D7x2]do.
+[G7x4]I can't sleep, I can't eat, I
+[Cx3][C:2]never knew a single soul could be so sweet. [Eb7:2]
+[Gx2][G:2]I never knew I could love [F7:2]any[E7]body,
+[A7]Honey, like I'm [D7]lovin' [Gx2]you.
+--END MUSIC--

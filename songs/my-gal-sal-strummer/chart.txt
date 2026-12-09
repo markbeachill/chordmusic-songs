@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:0.5]They {3/4}[Bb]called her [Eb]frivolous [Bbx3]Sal, A peculiar
+[Eb]sort of a [Bbx2]gal, With a
+[D7x2]heart that was mellow, an [Gmx2]all-round good fellow, Was
+[C7x2]my old [F7x2]pal. Your
+[Bb]troubles, [Eb]sorrows and [Bbx2]care She was
+[D7x2]always willing to [Gm]share; [Bb7]A
+[Eb]wild sort of [Bb]devil, But [G7]dead on the [Cm]level, Was
+[C7]my [F7]gal [Bb][Bb:2.5]Sal.
+--END MUSIC--

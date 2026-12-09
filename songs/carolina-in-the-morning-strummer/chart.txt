@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 116}
+{D-DU-UDU}
+
+[C][C:2]Nothing could be finer than to be in Caro[C#dim:2]lina in the [G7x2]morning.
+[Dmx2]No one could be sweeter than my sweetie when I meet her in the [D#dim]morn[C]ing.
+[F]When the morning [C:2]glories [C7:2][F]Twine around the [A7]door,
+[D]Whispering pretty [G:2]stories [E7:2][Dm:2]I long to hear [D7:2]once [G7]more.
+[C][C:2]Strolling with my girlie where the dew is pearly [C#dim:2]early in the [G7x2]morning.
+[Dmx2]Butterflies all flutter up and kiss each little buttercup at [D#dim]dawn[C]ing.
+[C]If I had Aladdin's lamp for [C7]only a day, [F]I'd make a wish and [D7:2]here's what I'd say, [G7:2]
+[C:2]"Nothing could be [Am:2]finer than to [C:2]be in Caro[Am:2]lina in the [D7:2]morn[G7:2][C]ing."
+--END MUSIC--

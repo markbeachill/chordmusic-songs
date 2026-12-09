@@ -1,0 +1,18 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[[Verse 1]]
+[N.C.:1]When {4/4}[Gm:2]Israel [D7:2]was in [Gm]Egypt's land, [D7]Let my people [Gm][Gm:2]go, Oppressed
+so [D7:2]hard they [Gm]could not stand, [D7]Let my people [Gm]go,
+[Gm]Go down, [C:2]Moses, [Cm:2][D]'Way down in [Gm]Egypt's land,
+[C7:2]Tell ole [Eb7:2][D7x2]Pharaoh, Let my people [Gm:3]go.
+
+[[Verse 2]]
+[Gm:1]“Thus {4/4}[Gm:2]spoke the Lord,” [D7:2]bold [Gm]Moses said, [D7]“Let my people [Gm][Gm:2]go. If not
+I’ll [D7:2]smite your [Gm]first-born dead, [D7]Let my people [Gm]go.”
+[Gm]Go down, [C:2]Moses, [Cm:2][D]'Way down in [Gm]Egypt's land,
+[C7:2]Tell ole [Eb7:2][D7x2]Pharaoh, Let my people [Gm:3]go.
+
+--END MUSIC--

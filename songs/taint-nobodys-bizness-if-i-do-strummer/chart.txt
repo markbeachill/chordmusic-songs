@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 80}
+{D-DU-UDU}
+
+[Bb:2]There ain't nothin' [D7:2]I can do, nor [Gm:2]nothin' I can [D7:2]say,
+[G7]That folks don't criti[Cm:2]cise [G7:2]me. [Cm:2]But I'm gonna [G7:2]do just as I
+[Cm:2]want to any[C:2]way, [C7]And don't care if they all de[Gb:2]spise [F7:2]me,
+[Bb]If I should [D7]take a notion [Gm:2]To jump [Bb7:2]in[Eb:2]to the [Edim:2]ocean,
+[Bb:2]Ain't no[Gm:2]body's [F7]bus'ness if I [Bbx2]do.
+--END MUSIC--

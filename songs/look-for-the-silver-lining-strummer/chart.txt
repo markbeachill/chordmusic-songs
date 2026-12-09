@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 80}
+{D-DU}
+
+[Eb]Look for [Bb7]the silver [Ebx2]lining whene'er a
+[Eb]cloud ap[Ab]pears in [Ebx2]the blue. Remember
+[Bb7x2]somewhere the sun is [Ebx2]shining and so the
+[Cm]right thing [F7]to [Bb7x2]do is make it shine for you. A
+[Eb]heart full [Bb7]of joy and [Ebx2]gladness will always
+[Eb7x2]banish sadness and [Abx2]strife. So always
+[F7x2]look for the silver [Ebx2]lining and try to
+[Db7]find the [Bb7]sunny side of [Ebx2]life.
+--END MUSIC--

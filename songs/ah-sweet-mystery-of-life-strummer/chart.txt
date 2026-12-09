@@ -1,0 +1,15 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[N.C.:1]Ah! sweet {4/4}[Ab]mystery of life, at last I've [Bbm]found thee, Ah! I
+[Eb7]know at last the secret of it [Ab][Ab:2]all; Ah! the longing, seeking, [Abm:2]striving, waiting,
+[Eb]yearning, The burning [Bb7]hopes, the joy and idle tears that [Eb7]fall! For 'tis
+[Ab]love, and love alone, the world is [Bbm]seeking; And 'tis [Eb7]love, and love alone, that can re[Ab]pay!
+'Tis the [F7]answer, 'tis the end and all of [Bbm:2]living, [Dbm:2]For it is
+[Ab:2]love alone that [Eb7:2]rules for [Ab]aye! For 'tis
+[Ab]love, and love alone, the world is [Bbm]seeking; And 'tis [Eb7]love, and love alone, that can re[Ab]pay!
+'Tis the [F7]answer, 'tis the end and all of [Bbm:2]living, [Dbm:2]For it is
+[Ab:2]love alone that [Eb7:2]rules for [Ab]aye!
+--END MUSIC--

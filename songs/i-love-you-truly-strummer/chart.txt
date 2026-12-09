@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 66}
+{D-DU}
+
+[G]I love you [Am]truly, [D7]truly [G]dear,
+[G]Life with its [Am]sorrow, [D7]Life with its [G]tear,
+[B7]Fades into [Em]dreams when I [G]feel you are [C#dim]near,
+[G]For I love you [E7]truly, [D7]truly [G]dear.
+[G]Ah! love, 'tis [Am]something to [D7]feel your kind [G]hand,
+[G]Ah! yes, 'tis [Am]something by [D7]your side to [G]stand,
+[B7]Gone is the [Em]sorrow, [G]Gone doubt and [C#dim]fear,
+[G]For you love me [E7]truly, [D7]truly [G]dear.
+--END MUSIC--

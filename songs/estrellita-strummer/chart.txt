@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[N.C.:2]Estre{4/4}[Eb]llita del leja[G7]no [Abx2]cielo, que
+[Fm]miras mi do[Bb7]lor, que [Eb:2]sabes [Cm:2]mi su[Fm:2]frir. [Bb7:2]Baja y
+[Eb]dime si me quie[G7]re un [Abx2]poco, porque yo no
+[Gm:2]pue[Cm:2]do sin [Fm:2]su a[Bb7:2]mor vi[Ebx2]vir. ¡Tu
+[Fm]eres estre[Bb7]lla mi [Eb:2]faro de a[Ab:2]mor! [Gm:2][C7:2]Tu
+[Fm]sabes que pron[Bb7]to he de mo[Ebx2]rir. Baja y
+[Eb]dime si me quie[G7]re un [Ab]poco [Adim]porque yo no
+[Eb:2]pue[Cm:2]do sin [Fm:2]su a[Bb7:2]mor vi[Eb][Eb:2]vir.
+--END MUSIC--

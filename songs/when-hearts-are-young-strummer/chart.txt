@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 92}
+{D-DU-UDU}
+
+[N.C.:2]When {4/4}[Fx3][F:2]hearts are young, [Bdim:2]When
+[E7x2]love's a [F7][F7:2]star, [D7:2]A
+[Eb7x2]song un[Gm][Gm:2]sung, [C7:2]A
+[F]magic [Abdim]land that [Gm:2]gleams [C7:2]a[Gm:2]far; [C7:2]We
+[Fx3][F:2]feel its truth, [Bdim:2]Its
+[E7x2]voice al[Em]lures, [A7]And
+[F7]youth [D7]calls [G][G:2]youth, [Bbm:2]Saying,
+[F]"Take me, [G7:2]I [C7:2]am [F][F:2]yours!"
+--END MUSIC--

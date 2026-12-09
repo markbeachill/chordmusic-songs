@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[Dm]Flee as a bird to your [A7]mountain, [Dm:2]Thou who art [Bb:2]weary of [A7]sin,
+[Dm]Go to the clear flowing [A7]fountain, [Dm:2]Where you may [A7:2]wash and be [Dm]clean;
+[F]Fly, for th'avenger is [C7]near thee, [F:2]Call, and the [C7:2]Savior will [A]hear thee,
+[Dm]He on his bosom will [A7]bear thee, [Dm:2]Thou who art [A7:2]weary of [Dm:2]sin, [Gm:2]O
+[A7]thou, who art weary of [Dm]sin.
+--END MUSIC--

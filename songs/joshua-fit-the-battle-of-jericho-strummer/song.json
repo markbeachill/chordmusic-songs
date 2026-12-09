@@ -1,0 +1,33 @@
+{
+  "title": "Joshua Fit the Battle of Jericho",
+  "by": "Spiritual",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: JOSHUA FIT THE BATTLE OF JERICHO.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=JOSHUA+FIT+THE+BATTLE+OF+JERICHO"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–3: The Public Domain Song Anthology, page 191",
+      "url": "https://doi.org/10.32881/book2"
+    }
+  ],
+  "sourceFile": "JOSHUA FIT THE BATTLE OF JERICHO.xml",
+  "settings": {
+    "song": {
+      "writer": "Spiritual",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "joshua-fit-the-battle-of-jericho",
+  "tempoSuggested": true,
+  "main": true
+}

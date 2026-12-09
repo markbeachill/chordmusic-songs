@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 104}
+{D-DU-UDU}
+
+[N.C.:1]Mine {4/4}[Gx2]eyes have seen the glory of the coming of the Lord; He is
+[C]trampling out the vintage where the [G:2]grapes of wrath are [D7:2]stored; He hath
+[G]loosed the fateful lightning of His [B7:2]terrible swift [Em:2]sword, His [Am:2]truth is [D7:2]marching [G]on.
+[G][G:2]Glory! glory! Hallelu[G7:2]jah! [C]Glory! glory! Halle[G]lujah!
+[G]Glory! glory! Halle[B7:2]lu[Em:2]jah! His [Am:2]truth is [D7:2]marching [G]on!
+--END MUSIC--

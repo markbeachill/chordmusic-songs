@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 66}
+{D-DU}
+
+[Fx3]In the gloaming, O my [Bb]darling!
+[Gm]When the [C7x2]lights are dim and [F]low,
+[Fx3]And the quiet shadows [Bb]falling
+[Gm]Softly [C7x2]come and softly [F]go,
+[F7]When the [Bb]winds are [F7]sobbing [Bb]gently
+[G7]With a [F]gentle [Bb]unknown [C7]woe,
+[Fx3]Will you think of me and [Bb]love me,
+[Gm]As you [C7x2]did once long a[F]go?
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 92}
+{D-DUDU}
+
+[N.C.:1]Oh, {3/4}[Bb]say can you [Gm]see, by the [C7]dawn's early [F:2]light, [F7:1]What so
+[Bb]proudly we [F]hailed at the [Bbx2]twilight's last gleaming? Whose broad
+[Bb]stripes and bright [Gm][Gm:2]stars, though the peril[C7:1]ous [F:2]fight, [F7:1]O'er the
+[Bb]ramparts we [F]watched, were so [Bbx2]gallantly streaming! And the
+[Bbx2]rockets' red glare, the bombs [F7x2]bursting in air, Gave
+[Bb]proof though the [D7]night that our [Gm:2]flag was [C7:1]still [F:2]there! [F7:1]Oh!
+[Bb]say, does that [Eb:2]star-span[G7:1]gled [Cm]banner yet [F:2]wave [F7:1]O'er the
+[Bb:2]land [F7:1]of the [Bb][Bb:2]free and the home of [F7:1]the [Bb:2]brave?
+--END MUSIC--

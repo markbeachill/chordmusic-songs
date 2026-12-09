@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[N.C.:2]There is a {4/4}[Gx3]Balm in Gilead, To make the wounded [Am:2]whole. [D7:2]There is a
+[Gx4][G:2]Balm in Gilead, to heal the sin-sick soul. Sometimes
+I [Em:2]feel dis[C:2]couraged, [Bm:2]And [G:2]think my [A7:2]work's in [D]vain, But
+[G:2]then the [Em:2]Holy [C:2]Spirit, [E7:2]Re[G:2]vives my [D7:2]soul a[Gx4]gain. There is a Balm in Gilead, To make the wounded [Am:2]whole. [D7:2]There is a
+[Gx4][G:2]Balm in Gilead, to heal the sin-sick soul. Sometimes
+I [Em:2]feel dis[C:2]couraged, [Bm:2]And [G:2]think my [A7:2]work's in [D]vain, But
+[G:2]then the [Em:2]Holy [C:2]Spirit, [E7:2]Re[G:2]vives my [D7:2]soul a[G]gain. There is a
+[Gx3]Balm in Gilead, To make the wounded [Am:2]whole. [D7:2]There is a
+[Gx3][G:2]Balm in Gilead, to heal the sin-sick soul, [G7:2]To
+[B:2]heal the [Am:2]sin-sick [G]soul.
+--END MUSIC--

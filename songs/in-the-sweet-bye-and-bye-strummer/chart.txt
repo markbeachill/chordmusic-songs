@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 92}
+{D-DU-UDU}
+
+[N.C.:1]There's a {4/4}[G:2]land that is [C:2]fairer than [G][G:2]day, And by faith we can [E7:2]see it a[Am:2]far, [D7:2]For the
+[G:2]Father waits [C:2]over the [G][G:2]way, To prepare us a [D7:2]dwelling place [G]there. In the
+[G]sweet bye and [Am]bye We shall [D7]meet on that beautiful [G]shore; In the
+[G7]sweet bye and [C]bye We shall [G:2]meet on that [D7:2]beautiful [G:3]shore.
+--END MUSIC--

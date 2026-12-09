@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 100}
+{D-DU}
+
+[Ebx2]Toot, toot, Tootsie, Good[F7x2]bye!
+[Bb7x2]Toot, toot, Tootsie, don't [Ebx2]cry,
+[Ebx2]The choo choo train that [Bb7x2]takes me,
+[Bb7x2]Away from you, no [Eb]words can tell how [Bb7]sad it makes me,
+[Ebx2]Kiss me, Tootsie, and [F7x2]then,
+[Bb7x2]Do it over a[Eb]gain, [Eb7]
+[Ab]Watch for the mail, [Eb7][Abx2]I'll never fail, If
+[Eb7x3]you don't get a letter, then you'll know I'm in jail, [Eb]
+[Ebx2]Toot, toot, Tootsie don't [F7x2]cry,
+[Bb7x2]Toot, toot, Tootsie, Good[Ebx2]bye!
+--END MUSIC--

@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[N.C.:0.5]I {4/4}[Eb:2]thought I [Bb7:2]heard Buddy [Eb:2]Bolden say, [Eb7:2]"You're [Ab:2]nasty, you're [Adim:2]dirty,
+[Eb:2]take it away. [Eb7:2]You're [Ab:2]terrible, you're [Adim:2]awful; [Eb:2]take it away," [C7:2]I
+[Gb7:2]thought I [F7:2]heard him say. [Bb7]I [Eb:2]thought I heard [Bb7:2]Buddy
+[Eb:2]Bolden shout, [Eb7:2][Ab:2]"Open up that [Adim:2]window, and let that [Eb:2]bad air out. [Eb7:2]
+[Ab:2]Open up that [Adim:2]window and let that [Eb:2]foul air out," [C7:2]I
+[F7:2]thought I [Bb7:2]heard Buddy Bolden [Eb:3.5]shout.
+--END MUSIC--

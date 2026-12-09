@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 80}
+{D-DU-UDU}
+
+[N.C.:1]Ack, {4/4}[Dm][Dm:2]Värmeland, du skö[A7:2]na, du [Dm:2]här[C7:2]liga [F]land, du
+[A7]krona bland [Dm]Svearikets [A7]län[Dm]der. Och
+[Dm][Dm:2]kommer jag än mitt i [A7:2]det för[Dm:2]lo[C7:2]vade [F]land, till
+[A7]Värmland jag [Dm]ändock åter[A7]vän[Dm]der. Ja,
+[F]där vill jag [C7]leva, ja, [Dm]där vill jag [A7]dö. Om
+[Dm][Dm:2]en gång ifrån Värm[A7:2]land jag [Dm:2]tager [C7:2]mig en [F]man, så
+[A7]vet jag att [Dm]aldrig jag mig [A7]ån[Dm:3]grar.
+--END MUSIC--

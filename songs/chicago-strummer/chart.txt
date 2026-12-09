@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[N.C.:1]Chi{4/4}[Fx2]cago, Chicago, that [C7x4]toddlin' town, toddlin' town, Chicago,
+Chicago, I'll [F:2]show you around. [Bb7:2][G7:2][C7:2]
+[Fx2]Bet your bottom dollar you'll lose the blues in Chi[G7x2]cago, Chicago, the
+[C7x2]town that Billy Sunday could not shut [F:2]down. [F#dim:2][C7]On
+[Fx2]State Street, that great street, I [C7x2]just want to say, just want to say, they
+[C7]do things they [A7]don't do on Broadway. [Dm][D7]Say,
+[Gm][Gm:2]they have the time, the time of their [G7:2]life; [Fx2]I saw a man who danced with his wife in Chi[C7:3]cago,
+[C7:5]Chicago my home town. [F][F:3]
+--END MUSIC--

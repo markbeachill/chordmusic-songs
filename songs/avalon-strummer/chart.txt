@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[N.C.:2]I {4/4}[C7:2]found [Cdim:2]my [Gm:2]love [Cdim:2]in [Gm:2]Ava[C7:2]lon [Gm:2][C7:2]Be[F][F:2]side
+[C7:2]the [F][F:2]bay. [F#dim:2]I
+[Gmx2]left my love in [C7]Avalon, [Gm:2][C:2]and
+[F][F:2]sailed [C:2]a[F][F:2]way. [E7:2]I
+[D7]dream of [F7]her and [D7x2]Avalon From
+[Gm][Gm:2]dusk [D7:2]till [Eb7]dawn, [C7:2][E7:2]And
+[F]so I [Am:2]think [Ab7:2]I'll [D7x2]travel on To
+[Gm]A[C7]va[Fx2]lon.
+--END MUSIC--

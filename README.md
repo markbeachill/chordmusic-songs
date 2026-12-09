@@ -2,6 +2,29 @@
 
 A public catalogue of songs for guitar and ukulele. Each arrangement has a web preview, a ChordMusic download with settings and notes, and a ChordPro export. Automatically converted anthology arrangements show their conversion notes.
 
+## What's where
+
+| Folder or file | What it is |
+|---|---|
+| `songs/` | One folder per arrangement: `chart.txt`, `song.json`, optional notes and extra verses |
+| `data/` | Songbook-wide data: `collections.json`, `wikipedia.json` (+ `wikipedia-review.json`), `held-back.json`, `strummer-skip.json` |
+| `strummer-verses/` | Sourced later verses for Strummer arrangements |
+| `site/` | The site's stylesheet and script |
+| `build.cjs` | Builds `dist/`: pages, downloads, catalogues, sitemap |
+| `tools/` | Scripts: `strummer.py`, `wikipedia.py`, `import_songs.py`, `consume_uva.py`, `review_uva_verses.py`, `update-song.cjs`, `check.cjs` |
+| `tests/` | `test.cjs` (build, `npm test`) and the Python tests (`python -m unittest discover -s tests`) |
+| `wikipedia-pass.ps1` | The scheduled Wikipedia pass on Mark's PC (stays here: the Windows task runs it by this path) |
+| `chordmusic-version.txt` | The ChordMusic release the site is built with |
+| `docs/` | Copyright briefing and status notes |
+
+Run the scripts from this folder, for example `python tools/strummer.py list`.
+
+## Checks
+
+- **Every pull request** runs the Python tests, `npm test`, `node tools/check.cjs` and the build (`.github/workflows/check.yml`). The data check stops on a Strummer chart that isn't the main arrangement, two songs with the same title, a held-back song in `songs/`, a Wikipedia record or collection entry for a song that doesn't exist, or a `strummer-verses` file with no song. It warns (without failing) about songs with no Wikipedia record or extract yet, or in no collection.
+- **Every Monday** `node tools/check.cjs --online` opens every source and Wikipedia link (`links.yml`). A link that is gone fails the run, so GitHub emails you; a site that is down for a day only warns.
+- **On the 1st of each month** `bump-chordmusic.yml` tries the latest ChordMusic release. If the tests and build pass it opens a pull request that changes `chordmusic-version.txt`; if they fail it opens an issue. For the pull request, allow it under **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests** (otherwise it opens an issue naming the branch).
+
 ## Update the songbook
 
 Add a folder under `songs/` or edit an existing one. Use a permanent lower-case arrangement ID with hyphens. Each folder contains:
@@ -14,11 +37,11 @@ To offer another arrangement of an existing song, give it its own folder and set
 
 Push the update with GitHub Desktop or open a pull request. GitHub Actions validates the charts and builds the website, both downloads and `catalogue.json`. The revision in the catalogue changes when the song or its credits change. Links to already published songs stay the same.
 
-In GitHub, set **Settings → Pages → Source** to **GitHub Actions**. Run **Publish songbook** from the Actions tab after enabling Pages. The workflow uses the public ChordMusic converter pinned in `.github/workflows/pages.yml`, and also runs the Python importer's tests.
+In GitHub, set **Settings → Pages → Source** to **GitHub Actions**. Run **Publish songbook** from the Actions tab after enabling Pages. The workflow builds with the ChordMusic release named in `chordmusic-version.txt` and runs all the tests and the data check first.
 
 ## Build locally
 
-Set `CHORDMUSIC_SOURCE` to a ChordMusic checkout (5.17.0 or later) with its npm dependencies installed. If it is unset, the builder looks for `chordmusic-app` alongside this README, then for a `chordmusic` folder beside this one. Then run:
+Set `CHORDMUSIC_SOURCE` to a ChordMusic checkout (the release in `chordmusic-version.txt`, or later) with its npm dependencies installed. If it is unset, the builder looks for `chordmusic-app` alongside this README, then for a `chordmusic` folder beside this one. Then run:
 
 ```text
 npm test
@@ -32,8 +55,8 @@ Open `dist/index.html` to preview the built site. Individual ChordMusic ZIPs can
 Edit and save the song in ChordMusic. Give the script the song folder or a native ZIP or library pack containing just that song. Use the arrangement ID from the song page URL. Set `CHORDMUSIC_SOURCE` as for a local build.
 
 ```powershell
-node update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace
-node update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace --apply
+node tools/update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace
+node tools/update-song.cjs "C:\path\to\edited-song.zip" --arrangement amazing-grace --apply
 ```
 
 The first command validates the chart and previews a diff. The second writes the updated chart and arrangement settings. Songbook credits, source links and rights stay in `song.json`. Include `--include-notes` if you want to publish the exported notes too. Review the resulting changes in GitHub Desktop, then commit and push.
@@ -51,8 +74,8 @@ Later verses are copied from a downloaded copy of a period source, never from me
 Work in batches of about ten:
 
 ```powershell
-python .\strummer.py list --limit 20       # UVA songs without a Strummer arrangement, easiest first
-python .\strummer.py make --next 10        # draft the next ten (or name the songs)
+python .\tools\strummer.py list --limit 20       # UVA songs without a Strummer arrangement, easiest first
+python .\tools\strummer.py make --next 10        # draft the next ten (or name the songs)
 ```
 
 The draft is a starting point. `.strummer/review.md` lists each song's chords and what to check. For each chart, check the chords against the melody, move any chord that lands on the wrong word in the later verses, split verse and chorus where the song has one, set the tempo and fix typos from the source. Then play it in ChordMusic and run `npm test` and `npm run build`. The script never replaces a draft that already exists, so a reviewed chart is safe. Use `--force` to start a song again.
@@ -74,9 +97,17 @@ There are four ways, from easiest. Full steps for players are in ChordMusic's `d
 
 Changes to `catalogue-v2.json` or to the ZIP path (`songs/<id>/<id>.zip`) must keep these working: the app and the `#import=` link depend on both.
 
+## Collections and filters
+
+`data/collections.json` groups songs into collections (Christmas, hymns and spirituals, sea songs, folk and campfire…): an ID, a title, a one-line description and the song IDs (the main folder names). A song can be in several. **First songs for beginners** is worked out by the build: the main arrangement has easy chords, at most four of them, a strum line and a tempo. Each collection gets a page at `collections/<id>/` and a ZIP of all its songs (the main arrangement of each), which ChordMusic's Import songs (desktop) or Add songs from files (web player) opens in one go. The song list can be filtered by collection, time (beats a bar), easy chords and "with strum and tempo"; `index.html#collection=christmas` opens it filtered. `catalogue-v2.json` lists the collections and gives each song its `collections`, and each arrangement its `chords` and `strum`. The build stops if a collection lists a song ID that doesn't exist.
+
+## Transpose, capo and Hear it
+
+Each song page has **Transpose** (up or down a semitone at a time), **Capo** (frets 1 to 7: the sheet and diagrams show the shapes to play with the capo on) and **Hear it**, which strums the chords in the chart's pattern at the chosen tempo on the instrument chosen under Chord diagrams. It's a rough guide to the sound, not ChordMusic's player. A link can open a song transposed: `…/index.html#transpose=2&capo=3`. Copy, Print and the downloads keep the original key. The page shows the key: `settings.song.key` in `song.json` when set, otherwise the build takes the last chord (or the first, when the song ends on a seventh). The chord shapes for every songbook chord in all twelve keys, and ChordMusic's diagram drawing, are in `shapes.js`, which a song page loads only when someone uses these tools.
+
 ## About this song (Wikipedia)
 
-`wikipedia.json` records each song's English Wikipedia article (`python wikipedia.py find`) and the article's opening sentence or two (`python wikipedia.py extracts`, at most about 300 characters). The song page shows the extract under **About this song**, names and links the article and the CC BY-SA 4.0 licence, and says that Wikipedia text is not part of the public-domain songbook. Wikipedia can't be reached from GitHub's or Claude's cloud, so both commands run on Mark's PC: the weekly scheduled pass (`wikipedia-pass.ps1 -Weekly`) looks up new songs and fills missing extracts, and pushes to `wikipedia-updates` for a pull request. To correct a wrong article, set its `title`, `url` and `extract` by hand with `"manual": true`; the lookup never changes the article of a manual entry.
+`data/wikipedia.json` records each song's English Wikipedia article (`python tools/wikipedia.py find`) and the article's opening sentence or two (`python tools/wikipedia.py extracts`, at most about 300 characters). The song page shows the extract under **About this song**, names and links the article and the CC BY-SA 4.0 licence, and says that Wikipedia text is not part of the public-domain songbook. Wikipedia can't be reached from GitHub's or Claude's cloud, so both commands run on Mark's PC: the weekly scheduled pass (`wikipedia-pass.ps1 -Weekly`) looks up new songs and fills missing extracts, and pushes to `wikipedia-updates` for a pull request. To correct a wrong article, set its `title`, `url` and `extract` by hand with `"manual": true`; the lookup never changes the article of a manual entry.
 
 ## Search engines and link previews
 
@@ -86,7 +117,7 @@ Titles use normal title case ("Streets of Laredo", "Ain’t We Got Fun"): the bu
 
 ## Credits
 
-Songs still in copyright in the UK or the US are held back; `held-back.json` lists them and why, and the importers skip them. For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.
+Songs still in copyright in the UK or the US are held back; `data/held-back.json` lists them and why, and the importers skip them. For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.
 
 Each song page, ChordPro download and ChordMusic ZIP includes the available authorship and edition credits. The anthology arrangements credit David Berger and Chuck Israels, *The Public Domain Song Anthology*, University of Virginia (2020). The [UVA Dataverse dataset](https://doi.org/10.18130/V3/C4RD06) provides the MusicXML under CC0. The original archive remains with the university. The other charts come from the ChordMusic public-domain starter library and link to a historical source or related reference.
 
@@ -100,7 +131,7 @@ In PowerShell:
 
 ```powershell
 $env:CHORDMUSIC_SOURCE = 'C:\path\to\chordmusic'
-python .\import_songs.py --uva-dir 'C:\path\to\doi-10.18130-v3-c4rd06'
+python .\tools\import_songs.py --uva-dir 'C:\path\to\doi-10.18130-v3-c4rd06'
 ```
 
 Repeat the command to process the next 50 scores. The default batch order is by source filename. Scores already used by the catalogue are skipped. The report and drafts go under `.song-import/`, which Git ignores. Open `translation-issues.json` there. It keeps separate `warnings` and `failures` lists, source files and links, and the latest batch counts. Scores without printed lyrics are listed as exclusions. Use `--limit 5` for a smaller batch or `--retry` to include entries marked `error` or `review`. `progress.json` tracks source IDs and the reason an item needs review, so reopening the catalogue or changing its order does not duplicate an import.
@@ -108,12 +139,12 @@ Repeat the command to process the next 50 scores. The default batch order is by 
 To record public catalogue references:
 
 ```powershell
-python .\import_songs.py --source chordhop --source plink
+python .\tools\import_songs.py --source chordhop --source plink
 ```
 
-This saves up to 50 new links per source and leaves the sites' arrangements on the original sites. The ChordHop discovery starts with folk songs and follows its category links as needed. If ChordHop returns HTTP 403 or can’t be reached, the importer uses a saved list of 40 public links from its Folk Song and Folk Ballad pages. It keeps the same progress record. After those links run out, save another ChordHop category page as HTML from your browser and run `python .\import_songs.py --source chordhop --index-html path-to-saved-index.html`. Use `--index-html` with one source at a time. If a source runs out, the next batch will be smaller or empty.
+This saves up to 50 new links per source and leaves the sites' arrangements on the original sites. The ChordHop discovery starts with folk songs and follows its category links as needed. If ChordHop returns HTTP 403 or can’t be reached, the importer uses a saved list of 40 public links from its Folk Song and Folk Ballad pages. It keeps the same progress record. After those links run out, save another ChordHop category page as HTML from your browser and run `python .\tools\import_songs.py --source chordhop --index-html path-to-saved-index.html`. Use `--index-html` with one source at a time. If a source runs out, the next batch will be smaller or empty.
 
-To start from the beginning, run `python .\import_songs.py --restart`. It archives the old progress, report and drafts under `.song-import/archive/`. Run the usual import command next. Previously published charts are still skipped.
+To start from the beginning, run `python .\tools\import_songs.py --restart`. It archives the old progress, report and drafts under `.song-import/archive/`. Run the usual import command next. Previously published charts are still skipped.
 
 When you have permission to redistribute a specific ChordHop or Plink arrangement, list it in an approved manifest. The manifest is a JSON array with a source, stable ID, title, chart page, credit, licence, link documenting the permission, and either a local file or an original download URL. It can include both file and download URL to preserve the latter while using the former.
 
@@ -133,22 +164,22 @@ When you have permission to redistribute a specific ChordHop or Plink arrangemen
 ```
 
 ```powershell
-python .\import_songs.py --source plink --approved .\approved.json
+python .\tools\import_songs.py --source plink --approved .\approved.json
 ```
 
 Use `cc0`, `public-domain` or `permission` only where the source evidence supports it. The importer accepts ChordPro and MusicXML files. It also handles plain `.plink` files with one chord per bar and explicit lyric anchors. Use a ChordPro export or manual conversion for other Plink notation.
 
 Use `--retry-failures --limit 100` to rerun only prior failures and review entries without advancing to a new batch. After a chord converter update, use `--retry-chords --limit 100` with the same UVA folder to revisit scores held specifically for chord symbols. Unsupported shapes include the bar number and MusicXML chord form in `progress.json`.
 
-A `draft` has a `chart.chordpro` with source comments, a native `chart.txt`, notes and metadata. A `review` entry needs manual work, such as resolving ambiguous playback jumps or simultaneous chord symbols. The script repairs redundant or missing final-ending brackets and records its assumptions as warnings. Review timing, lyrics, credits and sharing rights before moving a draft into the public `songs/` folder. Keep separate source-labelled arrangements in separate folders. For a draft that qualifies for the public-domain catalogue, set `settings.song.licence` to `public-domain` in its `song.json`. The site rebuilds both public downloads from the approved native chart. Before publishing a chart with fractional chords, update the GitHub Actions pin to a ChordMusic commit that supports those durations. Use an exact original download link in the credits when one is available. The importer does not publish or push files.
+A `draft` has a `chart.chordpro` with source comments, a native `chart.txt`, notes and metadata. A `review` entry needs manual work, such as resolving ambiguous playback jumps or simultaneous chord symbols. The script repairs redundant or missing final-ending brackets and records its assumptions as warnings. Review timing, lyrics, credits and sharing rights before moving a draft into the public `songs/` folder. Keep separate source-labelled arrangements in separate folders. For a draft that qualifies for the public-domain catalogue, set `settings.song.licence` to `public-domain` in its `song.json`. The site rebuilds both public downloads from the approved native chart.  Use an exact original download link in the credits when one is available. The importer does not publish or push files.
 
-Run `python -m unittest test_import_songs.py` to check discovery, resuming and draft creation.
+Run `python -m unittest discover -s tests` to check discovery, resuming and draft creation.
 
 ## Add converted UVA drafts to the catalogue
 
 ```powershell
-python consume_uva.py
-python consume_uva.py --apply
+python tools/consume_uva.py
+python tools/consume_uva.py --apply
 ```
 
 The first command reports how many arrangements would be added. The second adds the successful UVA drafts from the translation log, keeps conversion warnings and UVA credits, and links each arrangement to its source score search. Previously added scores are skipped, so running it again preserves edits. Failures and scores without sung words stay in the import log.
@@ -161,7 +192,7 @@ Download the [full anthology book PDF](https://doi.org/10.32881/book2). The indi
 
 ```powershell
 python -m pip install pdfplumber
-python .\review_uva_verses.py --pdf "C:\path\to\anthology.pdf" --uva-dir "C:\path\to\doi-10.18130-v3-c4rd06" --song blow-the-man-down
+python .\tools\review_uva_verses.py --pdf "C:\path\to\anthology.pdf" --uva-dir "C:\path\to\doi-10.18130-v3-c4rd06" --song blow-the-man-down
 ```
 
 Omit `--song` to check the whole dataset. To check an exact page, add `--page` with the PDF viewer's one-based page number. In the linked Wikimedia edition, use `--page 66` for *Blow the Man Down*.
@@ -171,7 +202,7 @@ The script writes `.song-import/uva-verse-review.json`, with the MusicXML lyric 
 Check each verse you want to add against the PDF, correct its `lines` and set `"approved": true` for that verse. Write out any omitted refrain lines before approving. Apply the checked verses and rebuild:
 
 ```powershell
-python .\review_uva_verses.py --apply-review .song-import\uva-verse-review.json
+python .\tools\review_uva_verses.py --apply-review .song-import\uva-verse-review.json
 npm run build
 ```
 

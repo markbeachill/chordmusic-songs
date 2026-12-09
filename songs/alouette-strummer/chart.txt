@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[F]Alouette, [C7:2]gentille alou[F:6]ette, Alouette, [C7:2]je te plumer[F:2]ai.
+[F:2]Je te plumer[C7:4]ai la tête. Je te plumer[F:2]ai la tête.
+[C7x3]Et la tête, Et la tête, Alouette, Alouette, Oh
+[F]Alouette, [C7:2]gentille alou[F:6]ette, Alouette, [C7:2]je te plumer[F:2]ai.
+[F:2]Je te plumer[C7:4]ai la tête. Je te plumer[F:2]ai la tête.
+[C7x3]Et la tête, Et la tête, Alouette, Alouette, Oh
+[F]Alouette, [C7:2]gentille alou[F:6]ette, Alouette [C7:2]je te plumer[F:2]ai.
+--END MUSIC--

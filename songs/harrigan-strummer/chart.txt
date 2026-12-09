@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[G:2]H[E7:2]A[A7]double RI[D7]GAN spells [G:2]Harrigan, [D7:2]
+[G]Proud of all the Irish blood that's [D7x2]in me, Divil a man can say a word a[G]gin me.
+[G:2]H[E7:2]A[A7]double RI[D7:2]GA[F#7:2]N, you [B]see, Is a
+[G][G:2]name that a shame never has been con[Em:2]nected with. [D7]Harrigan, That's [G]me.
+--END MUSIC--

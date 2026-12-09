@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:1]In the {3/4}[Gx4]shade of the old apple tree, Where the
+[G]love in your [D7]eyes I could [Gx2]see, When the
+[D7x2]voice that I heard, like the [Gx2]song of the bird, Seemed to
+[A7x2]whisper sweet music to [D7x2]me. I could
+[Gx4]hear the dull buzz of the bee, In the
+[G]blossoms as [D7]you said to [Gx2]me, "With a
+[D7x2]heart that is true, I'll be [G7]waiting for [C]you In the
+[E7]shade of the [A7:2]old ap[D7:1]ple [G][G:2]tree."
+--END MUSIC--

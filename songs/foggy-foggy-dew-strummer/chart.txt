@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 96}
+{D-DU-UDU}
+
+[N.C.:1]When {4/4}[G:2]I was a [G7:2]bach'lor, I [C:2]lived all a[Am:2]lone. I [D7]worked at the weaver's [G:2]trade. [D7:2]And the
+[G:2]only, only [G7:2]thing that I [C:2]ever did [Am:2]wrong Was to [D7]woo a fair young [G]maid. I
+[D7]wooed her in the [G]wintertime [D7]And in the summer [G]too, And the
+[G:2]only, only [G7:2]thing that I [E7:2]did that was [Am:2]wrong was to [D7]keep her from the foggy, foggy [G]dew.
+--END MUSIC--

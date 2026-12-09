@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 120}
+{D-DU}
+
+[G]Ol MacDonald [C]had a farm, [D7]E-I-E-I-[G]O. And
+[G]on this farm he [C]had a duck, [D7]E-I-E-I-[G]O. With a
+[G]quack-quack here and a [C]quack-quack there, [G]Here a quack, there a quack,
+[Gx2]ev'rywhere a quack quack. Ol MacDonald [C]had a farm,
+[D7]E-I-E-I-[G]O.
+--END MUSIC--

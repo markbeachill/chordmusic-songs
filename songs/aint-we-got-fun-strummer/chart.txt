@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[Ebx2]Ev'ry morning, Ev'ry evening, [Bb7x2]Ain't we got fun?
+[Bb7x2]Not much money, Oh, but honey, [Ebx2]Ain't we got fun?
+[Ab][Ab:2]The rent's unpaid [B7:2]dear, [Eb]we haven't a [Eb7]bus.
+[Gm:2]But [D7:4]smiles were made [Ddim:2]dear [D7]for people like [Gm:2]us. [Fm:2]
+[Ebx2]In the winter, in the summer, [Bb7x2]Don't we have fun?
+[Bb7x2]Times are bum and getting bummer, [Eb]Still we have [Bbm:2]fun. [Eb7:2]
+[Ab]There's nothing [G7:2]sur[Cm:2]er, the [Fm:2]rich get [D7:2]rich and the [Eb:2]poor get [Fm:2]children.
+[Eb]In the meantime, [F7]In between time, [Bb7]Ain't we got [Eb]fun?
+--END MUSIC--

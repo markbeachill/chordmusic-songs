@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 84}
+{D-DUDU}
+
+[N.C.:1]A{3/4}[Fx2]way in a manger no [Bb]crib for a [F]bed. The
+[C7x2]little Lord Jesus lay [F][F:2]down his sweet head. [C7:1]The
+[F]stars in the [F7]bright sky look [Bb]down where He [C7]lay. The
+[C7]little Lord [F]Jesus a[C7]sleep on the [F]hay.
+--END MUSIC--

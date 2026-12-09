@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[Fx2]I've been working on the railroad, [Bb]All the livelong [F]day.
+[Fx2]I've been working on the railroad, Just to [G7]pass the time a[C7]way.
+[C7]Can't you hear the whistle [F]blowing, [Bb]Rise up so early in the [A7]morn;
+[Bb]Can't you hear the captain [F]shouting, [G7:2]"Dinah [C7:2]blow your [F]horn!"
+[F]Dinah, won't you blow, [Bb:2]Dinah, won't you [G7:2]blow, [C7]Dinah, won't you blow your [F]horn, your horn?
+[F]Dinah, won't you blow, [Bb:2]Dinah, won't you [G7:2]blow, [C7]Dinah, won't you blow your [F]horn?
+[Fx3]Someone's in the kitchen with Dinah, Someone's in the kitchen I [C7]know,
+[F]Someone's in the kitchen with [Bb:2]Di[Bdim:2]nah, [C7]Strummin' on the old ban[F]jo, And singin'
+[Fx3]Fee, fie, fiddlyio, Fee, fie, fiddlyi[C7]o.
+[F]Fee, fie, [Bb:2]fiddlyi[Bdim:2]o, [C7]Strummin' on the old ban[F]jo.
+--END MUSIC--

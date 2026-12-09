@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[Fx2]Onward Christian soldiers, [C7]marching as to [F]war,
+[F]With the cross of [C7]Jesus [G7]going on be[C]fore!
+[C7]Christ, the royal [F]Master, [F7]leads against the [Bb]foe;
+[Bb:2]Forward [Gm:2]into [Bb:2]bat[Gm:2]tle, [Bb:2]see his [Gm:2]banner [C7]go!
+[F:2]Onward [Dm:2]Christian [Gm:2]sol[C7:2]diers, [Gm:2]marching [C7:2]as to [F]war,
+[F:2]With the [Gm:2]cross of [F]Jesus [Bb:2]going [C7:2]on be[F]fore!
+--END MUSIC--
