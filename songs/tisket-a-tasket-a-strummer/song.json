@@ -1,5 +1,5 @@
 {
-  "title": "Tisket, A Tasket, A",
+  "title": "A-Tisket, A-Tasket",
   "by": "Nursery Rhyme",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: TISKET, A TASKET, A.xml.",
   "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
@@ -25,5 +25,8 @@
   "sourceLicence": "CC0-1.0",
   "songId": "tisket-a-tasket-a",
   "main": true,
-  "tempoSuggested": true
+  "tempoSuggested": true,
+  "alternateTitles": [
+    "Tisket, A Tasket, A"
+  ]
 }

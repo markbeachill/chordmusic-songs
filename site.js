@@ -46,3 +46,5 @@ for (const button of document.querySelectorAll('button[data-copy]')) {
     if (status) status.textContent = done ? 'Copied' : 'Could not copy: select the sheet and copy it instead';
   });
 }
+// The Print button prints the chord sheet and chord shapes (see the print styles in site.css)
+for (const button of document.querySelectorAll('button[data-print]')) button.addEventListener('click', () => window.print());

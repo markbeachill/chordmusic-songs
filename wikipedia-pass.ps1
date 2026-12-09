@@ -24,6 +24,8 @@ if ($Weekly) {
 }
 $out = python wikipedia.py find --minutes $Minutes 2>&1
 $code = $LASTEXITCODE
+# The opening lines of each matched article, shown on the song page (only songs without one)
+python wikipedia.py extracts --minutes 3 2>&1 | Select-Object -Last 1 | ForEach-Object { Say "$_" }
 $out | Select-Object -Last 3 | ForEach-Object { Say "$_" }
 git add wikipedia.json wikipedia-review.json
 git diff --cached --quiet

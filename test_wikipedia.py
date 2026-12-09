@@ -86,3 +86,16 @@ class Leads(unittest.TestCase):
     def test_modern_song_of_same_name_is_reviewed(self):
         p = self.page('Do It Again (The Beach Boys song)', '"Do It Again" is a 1968 song by the Beach Boys.')
         self.assertEqual(judge(['Do It Again'], 'Gershwin/DeSylva', p)[0], 'review')
+
+
+class Extract(unittest.TestCase):
+    def test_short_extract(self):
+        import wikipedia as w
+        lead = ('"Oh My Darling, Clementine" is a traditional American western folk ballad usually credited to '
+                'Percy Montrose (1884). It is sometimes credited to Barker Bradford. The song is believed to be older.')
+        self.assertEqual(w.short_extract(lead), lead.rsplit(' The song', 1)[0])
+        self.assertEqual(w.short_extract('Meet Me in St. Louis, Louis is a song from 1904. It was written by Kerry Mills.'),
+                         'Meet Me in St. Louis, Louis is a song from 1904. It was written by Kerry Mills.')
+        long = w.short_extract('word ' * 100)
+        self.assertTrue(long.endswith('…') and len(long) <= 301)
+        self.assertEqual(w.short_extract(''), '')

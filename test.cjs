@@ -183,7 +183,7 @@ test('a song page shows the ChordPro text, links to ChordMusic and ends with the
   const out = path.join(temp, 'site');
   build(out, path.join(__dirname, 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
-  assert.match(page, /<details class="chordpro">[\s\S]*\{title: On Top Of Old Smoky\}/);
+  assert.match(page, /<details class="chordpro">[\s\S]*\{title: On Top of Old Smoky\}/);
   assert.match(page, /id="chordpro-text"/);
   assert.match(page, /href="https:\/\/markbeachill\.github\.io\/chordmusic\/app\/#import=https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/on-top-of-old-smoky-strummer\/on-top-of-old-smoky-strummer\.zip">Play in ChordMusic/);
   assert.ok(page.indexOf('class="credit"') > page.indexOf('<details class="chordpro">'));
@@ -208,6 +208,39 @@ test('wikipedia.json links only matched English Wikipedia articles and the page 
   build(out);
   for (const [id, entry] of Object.entries(store).filter(([, e]) => e.status === 'matched')) {
     const pageFile = path.join(out, 'songs', id, 'index.html');
-    if (fs.existsSync(pageFile)) assert.ok(fs.readFileSync(pageFile, 'utf8').includes(entry.url), id);
+    // The page escapes the address for HTML (an apostrophe becomes &#39;)
+    if (fs.existsSync(pageFile)) assert.ok(fs.readFileSync(pageFile, 'utf8').includes(entry.url.replace(/'/g, '&#39;')), id);
+    if (fs.existsSync(pageFile) && entry.extract) assert.ok(fs.readFileSync(pageFile, 'utf8').includes('CC BY-SA 4.0'), id);
   }
+});
+
+test('pages carry search and preview tags, and the build writes a sitemap and a 404 page', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-seo-'));
+  build(out, path.join(__dirname, 'songs'));
+  const song = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
+  assert.match(song, /<meta name="description" content="Oh My Darling Clementine chords for ukulele and guitar/);
+  assert.match(song, /<link rel="canonical" href="https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/oh-my-darling-clementine-strummer\/">/);
+  assert.match(song, /<meta property="og:title"/);
+  assert.match(song, /"@type":"MusicComposition"/);
+  assert.match(song, /class="app-pitch"/);
+  assert.match(song, /data-print/);
+  const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
+  assert.match(sitemap, /<loc>https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/oh-my-darling-clementine-strummer\/<\/loc>/);
+  assert.ok(fs.existsSync(path.join(out, '404.html')));
+  const index = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
+  // "The First Noel" sorts under F, before "The Flying Trapeze" and well before "This Old Man"
+  assert.ok(index.indexOf('>The First Noel<') < index.indexOf('>The Flying Trapeze<'));
+  assert.ok(index.indexOf('>The Flying Trapeze<') < index.indexOf('>Frere Jacques<'));
+});
+
+test('a title with a capital after an apostrophe, or a long arrangement label, stops the build', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-title-'));
+  const songs = path.join(temp, 'songs');
+  fs.cpSync(path.join(__dirname, 'songs', 'amazing-grace'), path.join(songs, 'amazing-grace'), { recursive: true });
+  const file = path.join(songs, 'amazing-grace', 'song.json');
+  const meta = JSON.parse(fs.readFileSync(file, 'utf8'));
+  fs.writeFileSync(file, JSON.stringify({ ...meta, title: 'Ain’T It Grand' }));
+  assert.throws(() => build(path.join(temp, 'site'), songs), /apostrophe/);
+  fs.writeFileSync(file, JSON.stringify({ ...meta, arrangementLabel: 'A very long label that reads like a whole credit line' }));
+  assert.throws(() => build(path.join(temp, 'site'), songs), /arrangementLabel/);
 });

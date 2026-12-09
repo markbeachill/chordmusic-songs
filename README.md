@@ -74,6 +74,16 @@ There are four ways, from easiest. Full steps for players are in ChordMusic's `d
 
 Changes to `catalogue-v2.json` or to the ZIP path (`songs/<id>/<id>.zip`) must keep these working: the app and the `#import=` link depend on both.
 
+## About this song (Wikipedia)
+
+`wikipedia.json` records each song's English Wikipedia article (`python wikipedia.py find`) and the article's opening sentence or two (`python wikipedia.py extracts`, at most about 300 characters). The song page shows the extract under **About this song**, names and links the article and the CC BY-SA 4.0 licence, and says that Wikipedia text is not part of the public-domain songbook. Wikipedia can't be reached from GitHub's or Claude's cloud, so both commands run on Mark's PC: the weekly scheduled pass (`wikipedia-pass.ps1 -Weekly`) looks up new songs and fills missing extracts, and pushes to `wikipedia-updates` for a pull request. To correct a wrong article, set its `title`, `url` and `extract` by hand with `"manual": true`; the lookup never changes the article of a manual entry.
+
+## Search engines and link previews
+
+Every page has a description, a canonical address, Open Graph tags (for previews in chats and social media) and schema.org data; song pages describe the song as a `MusicComposition`. The build writes `sitemap.xml` and `404.html`. GitHub Pages serves this site under `markbeachill.github.io/chordmusic-songs/`, where a `robots.txt` would be ignored, so give the sitemap to search engines directly: in Google Search Console add the URL-prefix property `https://markbeachill.github.io/chordmusic-songs/` (the home page carries the same verification tag as the ChordMusic site), then submit `sitemap.xml`. Bing Webmaster Tools can import it from Google.
+
+Titles use normal title case ("Streets of Laredo", "Ain’t We Got Fun"): the build stops if a letter after an apostrophe is a capital. Each arrangement needs a short `arrangementLabel` (30 characters at most), which the Arrangements list and the app show.
+
 ## Credits
 
 Songs still in copyright in the UK or the US are held back; `held-back.json` lists them and why, and the importers skip them. For what "public domain" means for this songbook in the UK, the US and elsewhere, and which songs are affected, see [Copyright and distribution](docs/copyright-and-distribution.md). It is a plain-English briefing, not legal advice.
