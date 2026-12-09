@@ -1,0 +1,16 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 80}
+{D-DU}
+
+[C]Land of [G7]Hope and [Cx2]Glory,
+[F]Mother [C]of the [Am]Free, [G]
+[C]How [D]shall we ex[G]tol [Em]thee,
+[Am]who are [D7]born of [G7x2]thee?
+[C]Wider [G7]still and [Cx2]wider
+[F]Shall thy [C]bounds be [Am]set; [G]
+[C]God, [D]who made thee [G]might[Em]y,
+[F]make thee [G7]mightier [C]yet! [C7]
+[F]God, [G7]who made thee [C]might[Am]y,
+[D7]make thee [G7]mightier [Cx2]yet!
+--END MUSIC--

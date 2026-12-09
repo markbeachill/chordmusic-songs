@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[N.C.:1]By the {4/4}[Cx2]light of the silvery [D7x2]moon, I want to
+[G7x2]spoon, to my honey I'll [C:2]croon [C#dim:2]love's [G7]tune. Honey
+[Cx2]moon, keep a-shining in [F:2]June. [A7:2][Dm:2]Your [A7:2]silv'ry
+[C:2]beams will [F:2]bring love [Am][Am:2]dreams. We'll be cuddling soon [A7:2][D7:2]by the [G7:2]silvery
+[C][C:3]moon.
+--END MUSIC--
