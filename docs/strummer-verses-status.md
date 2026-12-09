@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-203 Strummer arrangements (batches 9 to 21 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+208 Strummer arrangements (batches 9 to 22 added 9 Dec 2026). Every UVA song now has one except the three in `data/strummer-skip.json` (La Paloma, Funiculì, Wang Wang Blues: garbled or repeated UVA words). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -36,6 +36,8 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Londonderry Air (Danny Boy) (batch 21) | The UVA file repeats verse 1's words over verse 2 (ending "I love you me"); the Strummer chart stops after verse 1. Weatherly's verse 2 (1913) to add from a period source. |
 | Hark! The Herald Angels Sing, God Rest Ye Merry Gentlemen, O Christmas Tree, On the Banks of the Wabash, My Love Is Like a Red, Red Rose (batch 21) | Public-domain later verses exist; to add from a period source. |
 | April Showers, I've Got Rings on My Fingers, Ave Maria, Buddy Bolden's Blues (batch 21) | Chorus only, or the chart already holds the whole text (Ave Maria's Latin mended: gratia, tecum, ventris tui). |
+| What a Friend We Have in Jesus, The Star-Spangled Banner (batch 22) | Public-domain later verses exist; to add from a period source. |
+| Toot, Toot, Tootsie, M-O-T-H-E-R, Oh Promise Me (batch 22) | Chorus only, or the chart already holds the sung words. |
 | Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
 | St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |
