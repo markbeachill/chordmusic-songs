@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 96}
+{D-DUDU}
+
+[G]Nights are [G#dim]long since [Am]you went a[D7]way. I
+[G]think a[Bbdim]bout you [Am]all through the [D7]day. My
+[G]buddy, [G7]my [E7x2]buddy, no[Am]body
+[A7]quite so [Am]true. [D7]
+[G]Miss your [G#dim]voice the [Am]touch of your [D7]hand, just
+[G]long to [Bbdim]know that [Am]you under[D7]stand. My
+[G]buddy, [G7]my [E7x2]buddy, Your
+[Am]buddy [D7]misses [Gx2]you.
+--END MUSIC--
