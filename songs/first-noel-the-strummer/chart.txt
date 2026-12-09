@@ -3,10 +3,53 @@
 {tempo: 100}
 {D-DUDU}
 
+[[Verse 1]]
 [N.C.:1]The {3/4}[Dx4]first Noel the angels did say Was to
 [Bm]certain poor [D]shepherds in [A7]fields as they [D]lay, In
 [Dx4]fields where they lay keeping their sheep, On a
 [Bm]cold winter's [D]night that [A7]was so [D][D:2]deep. Noel,
+
 [D:1]No[F#m]el, No[G]el, No[D]el,
 [Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
+[[Verse 2]]
+[D:1]They {3/4}[Dx4]looked up and saw a star Shining
+[Bm]in the [D]east, beyond [A7]them far, And [D]to
+[Dx4]the earth it gave great light, And so it
+[Bm]continued [D]both day [A7]and [D][D:2]night. Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
+[[Verse 3]]
+[D:1]And {3/4}[Dx4]by the light of that same star Three
+[Bm]wise men came [D]from country [A7]far; To seek [D]for
+[Dx4]a king was their intent, And to follow
+[Bm]the star [D]wherever [A7]it [D][D:2]went. Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
+[[Verse 4]]
+[D:1]This {3/4}[Dx4]star drew nigh to the northwest, O'er
+[Bm]Bethlehem [D]it took [A7]its rest, [D]And there
+[Dx4]it did both stop and stay, Right over
+[Bm]the place [D]where [A7]Jesus [D][D:2]lay. Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
+[[Verse 5]]
+[D:1]Then {3/4}[Dx4]entered in those wise men three, Full
+[Bm]reverently [D][A7]upon their [D]knee, And
+[Dx4]offered there in his presence, Their
+[Bm]gold and myrrh [D]and [A7]frankincense. [D][D:2]Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
+[[Verse 6]]
+[D:1]Then {3/4}[Dx4]let us all with one accord
+[Bm]Sing praises [D]to our [A7]heavenly Lord, [D]That
+[Dx4]hath made heaven and earth of naught, And with
+[Bm]his blood [D]mankind [A7]hath [D][D:2]bought. Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+
 --END MUSIC--

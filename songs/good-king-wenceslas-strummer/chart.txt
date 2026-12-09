@@ -3,9 +3,39 @@
 {tempo: 100}
 {D-DU-UDU}
 
+[[Verse 1]]
 [G:2]Good King [Em:2]Wences[G:2]las looked [D:2]out, [C:2]on the [D7:2]Feast of [G]Stephen,
 [G:2]When the [Em:2]snow lay [G:2]round a[D:2]bout, [C:2]deep and [D7:2]crisp and [G]even;
 [G:2]Brightly [D7:2]shone the [B7:2]moon that [Em:2]night, [C:2]tho' the [D7:2]frost was
 [G][G:2]cruel, When a [C:2]poor man [G:2]came in [Am:2]sight,
 [G:2]gath'ring [D7:2]winter [Em:2]fu[C:2][G]el.
+
+[[Verse 2]]
+[G:2]Hither, [Em:2]page, and [G:2]stand by [D:2]me, [C:2]If thou [D7:2]know'st it, [G]telling,
+[G:2]Yonder [Em:2]peasant, who [G:2]is he? [D:2]Where [C:2]and what [D7:2]his [G]dwelling? Sire,
+[G:2]he lives [D7:2]a [B7:2]good league [Em:2]hence, [C:2]Underneath [D7:2]the
+[G][G:2]mountain, Right [C:2]against the [G:2]forest [Am:2]fence,
+[G:2]By Saint [D7:2]Agnes' [Em:2][C:2][G]fountain.
+
+[[Verse 3]]
+[G:2]Bring me [Em:2]flesh and [G:2]bring me [D:2]wine, [C:2]Bring me [D7:2]pine logs [G]hither:
+[G:2]Thou and [Em:2]I will [G:2]see him [D:2]dine, [C:2]When we [D7:2]bear them [G]thither. Page
+[G:2]and [D7:2]monarch, forth [B7:2]they went, [Em:2]Forth [C:2]they went [D7:2]together;
+[G][G:2]Through the [C:2]rude wind's [G:2]wild [Am:2]lament
+[G:2]And the [D7:2]bitter [Em:2][C:2][G]weather.
+
+[[Verse 4]]
+[G:2]Sire, the [Em:2]night is [G:2]darker [D:2]now, [C:2]And the [D7:2]wind blows [G]stronger;
+[G:2]Fails my [Em:2]heart, I [G:2]know not [D:2]how, [C:2]I can [D7:2]go no [G]longer. Mark
+[G:2]my [D7:2]footsteps, good [B7:2]my page. [Em:2]Tread [C:2]thou in [D7:2]them
+[G][G:2]boldly: Thou shalt [C:2]find the [G:2]winter's [Am:2]rage
+[G:2]Freeze thy [D7:2]blood less [Em:2][C:2][G]coldly.
+
+[[Verse 5]]
+[G:2]In his [Em:2]master's [G:2]steps he [D:2]trod, [C:2]Where the snow [D7:2]lay [G]dinted; Heat
+[G:2]was in [Em:2]the very [G:2]sod [D:2]Which [C:2]the Saint [D7:2]had printed. [G]Therefore,
+[G:2][D7:2]Christian men, [B7:2]be sure, [Em:2]Wealth [C:2]or rank [D7:2]possessing,
+[G][G:2]Ye who [C:2]now will [G:2]bless the poor, [Am:2]Shall
+[G:2]yourselves [D7:2]find [Em:2][C:2][G]blessing.
+
 --END MUSIC--

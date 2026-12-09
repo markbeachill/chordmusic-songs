@@ -3,8 +3,34 @@
 {tempo: 66}
 {D-UD-U}
 
+[[Verse 1]]
 [N.C.:1]It {6/8}[Bb:3]came up[Eb:3]on the [Bb]midnight clear, That [Eb:3]glorious [C7:3]song of [F7]old, From
 [Bb:3]angels [Eb:3]bending [Bb]near the earth to [Eb:3]touch their [F7:3]harps of [Bb]gold. "Peace
 [D7]on the earth, good [Gm]will to men From [C7]heaven's all gracious [F7]King." The
 [Bb:3]world in [Eb:3]solemn [Bb]stillness lay, To [Eb:3]hear the [F7:3]angels [Bb:5]sing.
+
+[[Verse 2]]
+[Bb:1]Still {6/8}[Bb:3]through the [Eb:3]cloven [Bb]skies they come With [Eb:3]peaceful [C7:3]wings unfurled, [F7]And
+[Bb:3]still their [Eb:3]heavenly [Bb]music floats O'er [Eb:3]all the [F7:3]weary [Bb]world; Above
+[D7]its sad and [Gm]lowly plains They [C7]bend on hovering [F7]wing,
+[Bb:3]And ever [Eb:3]o'er [Bb]its Babel sounds [Eb:3]The blessed [F7:3]angels [Bb:5]sing.
+
+[[Verse 3]]
+[Bb:1]Yet {6/8}[Bb:3]with the [Eb:3]woes of [Bb]sin and strife The [Eb:3]world has suffered [C7:3]long; [F7]Beneath
+[Bb:3]the [Eb:3]angel-strain [Bb]have rolled Two thousand [Eb:3]years [F7:3]of wrong; [Bb]And man,
+[D7]at war with man, [Gm]hears not The [C7]love-song which they [F7]bring; O
+[Bb:3]hush the [Eb:3]noise, ye [Bb]men of strife, And [Eb:3]hear the [F7:3]angels [Bb:5]sing.
+
+[[Verse 4]]
+[Bb:1]And {6/8}[Bb:3]ye, beneath [Eb:3]life's [Bb]crushing load, [Eb:3]Whose forms are [C7:3]bending [F7]low, Who
+[Bb:3]toil along [Eb:3]the [Bb]climbing way With [Eb:3]painful [F7:3]steps and [Bb]slow, Look
+[D7]now! for glad and [Gm]golden hours Come [C7]swiftly on the [F7]wing; O
+[Bb:3]rest beside [Eb:3]the [Bb]weary road And [Eb:3]hear the [F7:3]angels [Bb:5]sing.
+
+[[Verse 5]]
+[Bb:1]For {6/8}[Bb:3]lo! the [Eb:3]days are [Bb]hastening on, [Eb:3]By prophet bards [C7:3]foretold, [F7]When
+[Bb:3]with the [Eb:3]ever-circling [Bb]years Comes [Eb:3]round [F7:3]the age [Bb]of gold; When
+[D7]peace shall over [Gm]all the earth Its [C7]ancient splendors [F7]fling, And
+[Bb:3]the whole [Eb:3]world send [Bb]back the song Which [Eb:3]now the [F7:3]angels [Bb:5]sing.
+
 --END MUSIC--

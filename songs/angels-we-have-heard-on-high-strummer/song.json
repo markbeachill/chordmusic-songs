@@ -2,7 +2,7 @@
   "title": "Angels We Have Heard on High",
   "by": "French Carol",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: ANGELS WE HAVE HEARD ON HIGH.xml.",
-  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
   "links": [
     {
       "label": "Find the original MusicXML on UVA Dataverse",
@@ -11,6 +11,10 @@
     {
       "label": "UVA dataset and CC0 source terms",
       "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–4: traditional French carol, English text by James Chadwick (1862), Hymnary.org (public domain)",
+      "url": "https://hymnary.org/text/angels_we_have_heard_on_high"
     }
   ],
   "sourceFile": "ANGELS WE HAVE HEARD ON HIGH.xml",
