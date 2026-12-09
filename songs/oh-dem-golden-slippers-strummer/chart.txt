@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[N.C.:1]Oh, my {4/4}[Gx2]golden slippers are laid away, 'Cause I [Em]don't 'spect to wear 'em 'til my [Am]wedding day, And my
+[D7x2]long tailed coat, that I love so well, I will [Am:2]wear up in the [D7:2]chariot in the [G]morn. And my
+[Gx2]long white robe, that I bought last June, I'm [Em]gonna get changed 'cause it [Am]fits too soon, And the
+[D7x2]old grey horse that I used to drive, I will [Am:2]hitch him to the [D7:2]chariot in the [G]morn.
+[Gx2]Oh, dem golden slippers, [Amx2]Oh, dem golden slippers,
+[D7x2]Golden slippers I'm gonna wear Be[G:2]cause they [D7:2]look so [G]neat.
+[Gx2]Oh, dem golden slippers, [Amx2]Oh, dem golden slippers,
+[D7x2]Golden slippers I'm gonna wear To [G:2]walk the [D7:2]golden [G:3]street.
+--END MUSIC--

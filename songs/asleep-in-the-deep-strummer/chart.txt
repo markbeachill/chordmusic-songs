@@ -1,0 +1,17 @@
+--START MUSIC--
+{time: 12/8}
+{tempo: 52}
+{D-UD-UD-UD-U}
+
+[Bb:6]Stormy the night and the [Eb:6]waves roll high, [C7:6]Bravely the ship doth [Bb:6]ride;
+[Bb:6]Hark! while the lighthouse bell's [Eb:6]solemn cry [A7:6]Rings o'er the sullen [Dm:6]tide.
+[F7]There on the deck see two lovers stand, [Bb]Heart to heart beating and hand in hand, Though
+[A7]death be near, she knows no fear, [C7]While at her side is the one ever dear.
+[Bb]Loudly the bell in the [F7]old tower rings,
+[Bb]Bidding us list to the [F7]warning it brings
+[Bb7:6]Sailor be[Eb:6]ware! [G7:6]Sailor take [C:6]care! [F7:6]Danger is [Bb:6]near thee, Be[F7:6]ware!
+Be[Bb:6]ware! [Eb:6]Be[Bb:6]ware! [Cm:6]Be[D7:6]ware!
+[Cm]Many brave hearts are asleep in the deep, So be[F7:6]ware! be[Bb:6]ware!
+[Bb:6]Many brave [D7:6]hearts are a[Gm:6]sleep in the [Cm:6]deep, So be[F7:6]ware!
+[F7:6]be[Bb]ware!
+--END MUSIC--

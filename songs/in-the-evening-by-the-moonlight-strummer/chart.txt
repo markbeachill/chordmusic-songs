@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 104}
+{D-DU-UDU}
+
+[N.C.:0.5]In the {4/4}[G:2]eve'ning by the [G7:2]moonlight, you could [C:2]hear those voices [G:2]singing. In the
+[G:2]eve'ning by the [G7:2]moonlight, you could [A7:2]hear those banjoes [D7:2]ringing. How the
+[G:2]old folk would en[G7:2]joy it, They would [C:2]sit all night and [G:2]listen, As we
+[E7:2]sang in the [D7:2]eve'ning by the [G:3.5]moonlight.
+--END MUSIC--
