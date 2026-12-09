@@ -1,0 +1,31 @@
+name: Check pull request
+# The same tests and build as Publish songbook, on every pull request, without publishing
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: pin
+        run: echo "ref=$(tr -d '[:space:]' < chordmusic-version.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: markbeachill/chordmusic
+          ref: ${{ steps.pin.outputs.ref }}
+          path: chordmusic-app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --omit=dev --prefix chordmusic-app
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests
+      - run: npm test
+      - run: node tools/check.cjs
+      - run: npm run build

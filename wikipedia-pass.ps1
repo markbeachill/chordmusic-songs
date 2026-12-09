@@ -22,12 +22,12 @@ if ($Weekly) {
   git checkout -q $branch
   git pull -q --rebase origin $branch
 }
-$out = python wikipedia.py find --minutes $Minutes 2>&1
+$out = python tools\wikipedia.py find --minutes $Minutes 2>&1
 $code = $LASTEXITCODE
 # The opening lines of each matched article, shown on the song page (only songs without one)
-python wikipedia.py extracts --minutes 3 2>&1 | Select-Object -Last 1 | ForEach-Object { Say "$_" }
+python tools\wikipedia.py extracts --minutes 3 2>&1 | Select-Object -Last 1 | ForEach-Object { Say "$_" }
 $out | Select-Object -Last 3 | ForEach-Object { Say "$_" }
-git add wikipedia.json wikipedia-review.json
+git add data/wikipedia.json data/wikipedia-review.json
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
   git commit -q -m 'Wikipedia lookup: scheduled pass' -m $trailer

@@ -5,7 +5,7 @@ const path = require('node:path');
 
 try {
   const { kind, filename, text, title, kind_aliases } = JSON.parse(fs.readFileSync(0, 'utf8'));
-  const app = path.resolve(process.env.CHORDMUSIC_SOURCE || path.join(__dirname, 'chordmusic-app'));
+  const app = path.resolve(process.env.CHORDMUSIC_SOURCE || path.join(__dirname, '..', 'chordmusic-app'));
   const fromApp = (name) => require(path.join(app, 'src', name));
   const chordpro = fromApp('chordpro');
   const header = fromApp('song-header');

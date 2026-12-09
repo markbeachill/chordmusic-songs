@@ -3,9 +3,9 @@ const path = require('node:path');
 const os = require('node:os');
 const { spawnSync } = require('node:child_process');
 const { parseArgs } = require('node:util');
-const { appModules, readSong, validId, publicNotes, publishSong } = require('./build.cjs');
+const { appModules, readSong, validId, publicNotes, publishSong } = require('../build.cjs');
 
-const songRoot = path.join(__dirname, 'songs');
+const songRoot = path.join(__dirname, '..', 'songs');
 const playbackFields = ['transpose', 'key', 'tempo', 'time', 'beats_per_bar', 'capo', 'first_note', 'instrument'];
 const arrangementSections = ['playback', 'rhythm', 'diagrams', 'shapes', 'versions'];
 const clean = (text) => text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
