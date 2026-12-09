@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 88}
+{D-DU-UDU}
+
+[N.C.:1]I'll {4/4}[F:2]take you [C7:2]home again Kath[F]leen, A[C7]cross the oceans wild and [F]wide, To
+[F:2]where your [C7:2]heart has ever [F]been, Since [C:2]first you [G7:2]were my bonnie [C]bride. The
+[C7]roses all have left your [F]cheek, I've [C7]watched them fade away and [F]die; Your
+[Dm]voice is sad when e'er you [A7]speak, And [G7]tears bedim your loving [C]eyes. Oh,
+[F:2]I will [C7:2]take you back Kath[F]leen, to [C7]where your heart will feel no [F]pain, And
+[F]when the fields are fresh and [Bb:2]green, [Bdim:2]I'll [F:2]take you to [C7:2]your home a[F:3]gain.
+--END MUSIC--

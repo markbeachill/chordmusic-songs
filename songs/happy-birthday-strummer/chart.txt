@@ -1,0 +1,8 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+{D-DUDU}
+
+[N.C.:1]Happy {3/4}[G]birthday to [D7x2]you. Happy birthday to [G]you. Happy
+[G:2]birthday [G7:1]dear [C7](name) Happy [D7]birthday to [G:2]you.
+--END MUSIC--

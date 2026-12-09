@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 80}
+{D-DU}
+
+[N.C.:1.5]When Washing{2/2}[Bbx4]ton and Lee's men fall in line, We're going to
+[Bbx2]win again an[F7x2]other time; For Double
+[F7x4]U and L I yell, I yell, And for the
+[F7x2]Universit[Bb]y, I yell like [F7]hell! And we will
+[Bbx4]fight! fight! fight! for ev'ry yard; Circle the
+[Bb]ends and [Bb7]hit that [Ebx2]line right hard! And we will
+[Eb]roll those [Edim]Wahoos [Bb]on the sod! [G7]Yes, by
+[C7]God! RAH! [F7]RAH! RAH! [Bb][Bb:0.5]HEY!
+--END MUSIC--

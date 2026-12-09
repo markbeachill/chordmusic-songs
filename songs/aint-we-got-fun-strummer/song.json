@@ -1,0 +1,29 @@
+{
+  "title": "Ain’t We Got Fun",
+  "by": "Whiting/Egan & Kahn",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: AIN_T WE GOT FUN.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=AIN_T+WE+GOT+FUN"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "AIN_T WE GOT FUN.xml",
+  "settings": {
+    "song": {
+      "writer": "Whiting/Egan & Kahn",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "songId": "aint-we-got-fun",
+  "tempoSuggested": true,
+  "main": true
+}
