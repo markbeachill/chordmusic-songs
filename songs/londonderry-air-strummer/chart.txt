@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 66}
+{D-DU-UDU}
+
+[N.C.:1.5]Oh, Danny {4/4}[C:2]boy, the [C7:2]pipes, the pipes are [F]calling, from glen to
+[Em:2]glen, and [Am:2]down the mountain[Dm:2]side. [G7:2]The summer's [C:2]gone and [C7:2]all the roses
+[F:2]falling, [Fm:2]it's you, it's [Am:2]you, must [G7:2]go, and I must [C:2]bide. But [G7:2]come ye
+[C:2]back when [F:2]summer's in the [C]meadow, or when the
+[Am:2]valley's [F:2]hushed and white with [D7:2]snow. [G7:2]It's here I'll [C7:2]be in [F:2]sunshine or in
+[C:2]shadow, [Fm:2]oh Danny [C:2]boy, oh, Danny [G7:2]boy, I love you [C]so.
+--END MUSIC--

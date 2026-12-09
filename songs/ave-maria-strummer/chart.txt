@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 52}
+{D-DU-UDU}
+
+[Bb:2]Ave Ma[F7:2]ri[Gm:2]a [F7:2]gratia ple[Bb:2]na.
+Ma[Gm:2]ria gratia [A7:2]plena. Ma[F#dim:2]ria gratia ple[Gm:1]na.
+[Gm:1]A[F:6]ve ave Dominus. Dominus tecum. Bene[F7:2]dicta
+tu in muli[Bb:2]eribus, et [F7:2]benedic[Gm:2]tus, et
+[F:2]benedictus fructus ven[Cm:4]tris, ventris tui, Je[F:2]sus.
+[Bb:2]Ave Ma[F7:2]ri[Bbx2]a.
+--END MUSIC--

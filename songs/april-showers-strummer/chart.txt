@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 96}
+{D-DU-UDU}
+
+[N.C.:3]Though April {4/4}[Am]Showers [D7]may come your [G][G:2]way, They [G#dim:2]bring the
+[Am:2]flow[F:2]ers [D7]that bloom in [G][G:2]May. So [F7:2]if it's
+[E7]raining, [G7:2]have [E7:2]no re[Amx2]grets, Because it
+[Em]isn't raining [A7]rain, you know, It's [D7:2]raining [Am:2]vio[D7]lets. And where you
+[Am]see clouds [D7]up on the [Gx2]hills, You soon will
+[G7]see crowds [E7]of daffo[Am:2]dils. [F:2][Am:2]So [D#7:2]keep on
+[C]looking for a [F7]bluebird, And list[G]'ning for his [A7]song, When
+[D7:2]ever [Bbdim:2]April [Am:2]Showers [D7:2]come a[G][G:1]long.
+--END MUSIC--
