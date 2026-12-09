@@ -1,0 +1,18 @@
+name: Check links
+# Weekly: open every source link and Wikipedia link. A link that is gone (404) fails the run, so
+# GitHub emails the owner; a site that is slow or down for a day only gives a warning.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/check.cjs --online

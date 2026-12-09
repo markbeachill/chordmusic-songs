@@ -8,7 +8,8 @@ import unicodedata
 from urllib.parse import urlparse
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # the songbook folder (this script is in tools/)
+DATA = ROOT / "data"
 UVA_DOI = "https://doi.org/10.18130/V3/C4RD06"
 EDITORS = "David Berger and Chuck Israels"
 ALLOWED_HOSTS = {"doi.org", "dataverse.lib.virginia.edu"}
@@ -75,7 +76,7 @@ def prepare_entries(import_dir, songs):
             known_files.add(meta["sourceFile"].casefold())
 
     # Songs held back for copyright (held-back.json) are never added again
-    held = songs.parent / "held-back.json"
+    held = songs.parent / "data" / "held-back.json"
     if held.exists():
         for entry in read_json(held)["songs"]:
             if entry.get("sourceFile"):

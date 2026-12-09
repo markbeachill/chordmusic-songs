@@ -15,11 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The ChordMusic release the songbook is built with: chordmusic-version.txt (a monthly job
+      # proposes a newer release in a pull request)
+      - id: pin
+        run: echo "ref=$(tr -d '[:space:]' < chordmusic-version.txt)" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         with:
           repository: markbeachill/chordmusic
-          # ChordMusic 5.17.0 (main after PR #1): reads half-beat chords and 9/8, 12/8
-          ref: 719e22f46cda00649459e5270bbace8355d01a8d
+          ref: ${{ steps.pin.outputs.ref }}
           path: chordmusic-app
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -29,8 +32,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest test_import_songs test_strummer test_wikipedia
+      - run: python -m unittest discover -s tests
       - run: npm test
+      - run: node tools/check.cjs
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

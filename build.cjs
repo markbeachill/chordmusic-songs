@@ -15,7 +15,7 @@ const optional = (file) => fs.existsSync(file) ? slurp(file) : '';
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
 // wikipedia.py records one article per song. Only matched entries with a Wikipedia address show.
 const WIKIPEDIA = (() => {
-  try { return JSON.parse(fs.readFileSync(path.join(root, 'wikipedia.json'), 'utf8')); } catch { return {}; }
+  try { return JSON.parse(fs.readFileSync(path.join(root, 'data', 'wikipedia.json'), 'utf8')); } catch { return {}; }
 })();
 function wikipediaFor(song) {
   const found = WIKIPEDIA[song.songId || song.id];
@@ -178,7 +178,7 @@ const GOOGLE_VERIFICATION = 'paZbd2J5Z9wIIl70C9H2t2_ucxYog1PBxstF1Z0BeBI';
 // collections.json: themed lists of songs (Christmas, sea songs…). "beginners" is worked out from
 // the charts: easy chords, at most four of them, and a strum and tempo to play along with.
 function readCollections(songIds, strict = true) {
-  const file = path.join(root, 'collections.json');
+  const file = path.join(root, 'data', 'collections.json');
   const data = fs.existsSync(file) ? JSON.parse(slurp(file)) : { version: 1, collections: [] };
   if (data.version !== 1 || !Array.isArray(data.collections)) throw new Error('collections.json: expected version 1 and a collections list.');
   const seen = new Set();
@@ -538,8 +538,8 @@ function build(output = path.join(root, 'dist'), songRoot = path.join(root, 'son
   fs.writeFileSync(path.join(output, 'catalogue-v2.json'), json({ version: 2, songs: works,
     collections: collections.map(({ id, title, description }) => ({ id, title, description, page: 'collections/' + id + '/index.html', chordMusic: 'collections/' + id + '/' + id + '.zip' })) }));
   writeCollections(collections, works, output, app);
-  fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site.css')) + '\n' + app.html.sheetCss());
-  fs.copyFileSync(path.join(root, 'site.js'), path.join(output, 'site.js'));
+  fs.writeFileSync(path.join(output, 'site.css'), slurp(path.join(root, 'site', 'site.css')) + '\n' + app.html.sheetCss());
+  fs.copyFileSync(path.join(root, 'site', 'site.js'), path.join(output, 'site.js'));
   writeShapes(app, output);
   fs.writeFileSync(path.join(output, '.nojekyll'), '');
   return entries;

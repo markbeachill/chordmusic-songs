@@ -18,7 +18,8 @@ from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 from xml.etree import ElementTree
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # the songbook folder (this script is in tools/)
+DATA = ROOT / "data"
 DATASET = "https://doi.org/10.18130/V3/C4RD06"
 DATAVERSE = "https://dataverse.lib.virginia.edu"
 ANTHOLOGY = "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020)"
@@ -154,7 +155,7 @@ def published_uva_ids() -> set[str]:
         if filename.lower().endswith((".xml", ".musicxml")):
             published.add(Path(filename).stem.casefold())
     # Songs held back for copyright count as used, so a batch never drafts them again
-    held = ROOT / "held-back.json"
+    held = DATA / "held-back.json"
     if held.exists():
         for entry in json.loads(held.read_text(encoding="utf-8-sig"))["songs"]:
             if entry.get("sourceFile"):
@@ -388,7 +389,7 @@ def convert(candidate: Candidate, timeout: int) -> dict:
         details = musicxml_details(raw)
         inferred_warnings = details.pop("warnings")
         request.update(details)
-    result = subprocess.run(["node", str(ROOT / "import-songs.cjs")], input=json.dumps(request),
+    result = subprocess.run(["node", str(ROOT / "tools" / "import-songs.cjs")], input=json.dumps(request),
                             capture_output=True, text=True, encoding="utf-8", timeout=timeout,
                             check=False)
     if result.returncode:

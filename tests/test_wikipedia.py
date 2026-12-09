@@ -1,3 +1,6 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import unittest
 from wikipedia import judge, norm, url_of, base_songs
 

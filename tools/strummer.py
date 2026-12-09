@@ -17,9 +17,9 @@ The draft is a starting point, not the finished chart. Each batch is reviewed be
 committed: read .strummer/review.md, fix word placement and verse/chorus layout in each chart.txt,
 play the song in ChordMusic, then run npm test and npm run build.
 
-  python strummer.py list --limit 20       # songs without a Strummer arrangement, easiest first
-  python strummer.py make --next 10        # draft the next 10
-  python strummer.py make clementine-id    # draft named songs (an existing draft is kept: --force)
+  python tools/strummer.py list --limit 20       # songs without a Strummer arrangement, easiest first
+  python tools/strummer.py make --next 10        # draft the next 10
+  python tools/strummer.py make clementine-id    # draft named songs (an existing draft is kept: --force)
 """
 
 import argparse
@@ -28,7 +28,8 @@ from pathlib import Path
 import re
 import sys
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # the songbook folder (this script is in tools/)
+DATA = ROOT / "data"
 SONGS = ROOT / "songs"
 VERSES = ROOT / "strummer-verses"
 REPORT = ROOT / ".strummer"
@@ -348,7 +349,7 @@ def score(song_id):
 
 def skipped():
     """Songs left out of the queue for now, with why (strummer-skip.json)."""
-    path = ROOT / "strummer-skip.json"
+    path = DATA / "strummer-skip.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
