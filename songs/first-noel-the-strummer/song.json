@@ -2,7 +2,7 @@
   "title": "The First Noel",
   "by": "Cornish Christmas Carol",
   "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: FIRST NOEL, The.xml.",
-  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo and the later verses.",
   "links": [
     {
       "label": "Find the original MusicXML on UVA Dataverse",
@@ -11,6 +11,10 @@
     {
       "label": "UVA dataset and CC0 source terms",
       "url": "https://doi.org/10.18130/V3/C4RD06"
+    },
+    {
+      "label": "Verses 2–6: traditional English carol (Davies Gilbert, 1823; William Sandys, 1833), Hymnary.org (public domain)",
+      "url": "https://hymnary.org/text/the_first_noel_the_angel_did_say"
     }
   ],
   "sourceFile": "FIRST NOEL, The.xml",
