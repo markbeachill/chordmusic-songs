@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[F]Angels we have [C]heard on high, [F]Sweetly singing [C:2]o'er the [F:2]plains,
+[F]And the mountains [C]in reply, [F]Echoing their [C:2]joyous [F:2]strains.
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C:2]o!
+[F:2]Glo[Dm:2][Gm:2][C7:2][F:2][Bb:2][C:3]ria.
+[C:1][F][F:2]in excelsis De[C7:2][F]o!
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[Cm:2]Out a[Fm:2]mongst the [Bb7:2]flowers [Eb:4]sweet, Lingers [Fm:2]pretty [Bb7:2]Margue[Eb:2]rite,
+[Cm:2]Sowing [Ab:2]with her [C7:2]hands so [Fm:4]white, Future [Bb7:4]blossoms, fair and [Eb:2]bright.
+[Cm:2]And the [G7:4]sunbeams loving[Cm:4]ly, Kiss [Dm:4]sweet Marguerite for [G:2]me.
+[Eb]Kiss my little [Bb7:2]lady [Eb:6]sweet, Blue eyed gentle [Bb7:2]Margue[Eb:2]rite!
+--END MUSIC--

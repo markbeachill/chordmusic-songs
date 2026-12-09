@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-173 Strummer arrangements (batches 9 to 18 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+183 Strummer arrangements (batches 9 to 19 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -29,6 +29,8 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Over There, Pretty Baby, Let Me Call You Sweetheart, Memories, Ah! Sweet Mystery of Life (batch 17) | Chorus only. |
 | The First Noel, Oh Dem Golden Slippers, In the Evening by the Moonlight, In the Gloaming, Asleep in the Deep (batch 18) | Public-domain later verses exist; to add from a period source. O Little Town of Bethlehem has the anthology's verses 2 and 3. |
 | Harrigan, Ballin' the Jack, Avalon, Mary's a Grand Old Name (batch 18) | Chorus only. |
+| Angels We Have Heard on High, Loch Lomond, Balm in Gilead, Deep River, A Perfect Day (batch 19) | Public-domain later verses exist; to add from a period source. |
+| I Wish I Could Shimmy Like My Sister Kate, Parade of the Wooden Soldiers, 'Tain't Nobody's Bizness, Hearts and Flowers, A Good Man Is Hard to Find (batch 19) | Chorus only, or the chart already holds the sung words. |
 | Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
 | St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |

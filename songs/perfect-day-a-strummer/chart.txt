@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[N.C.:1]When you {4/4}[F:2]come to the [Bb:2]end of a [F:2]perfect [F7:2]day, and you
+[Bb]sit alone with your [F:2]thought. [C7:2]While the [F:2]chimes ring [Bb:2]out with a
+[C7:2]carol [Dm:2]gay for the [D7:2]joy that the [G7:2]day has [C7]brought. Do you
+[C7]think what the end of a [F]perfect day can [D7:2]mean to a [G7:2]tired
+[C7]heart? When the [F:2]sun goes [Bb:2]down with a [C7:2]flaming [Dm:2]ray, and the
+[G7:2]dear friends [C7:2]have to [F:3]part.
+--END MUSIC--
