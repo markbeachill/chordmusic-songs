@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[F][F:2]Oh, [Fdim:2]Do It Again, [F:2][E7:2][F:2]I may [A7:2]say,
+[Dm:2]"oh, oh, [A:2]oh, oh, [Dm]oh," but Do It Again. [G7:2][Dm:2][G7]My lips just
+[C7:2]ache to [F#dim:2]have you [Gm:2]take the [C7:2]kiss that's [F]waiting for you. [D7]You know if you do,
+[Dm][G7]You [Gm:2]won't re[C7:6]gret it, come and get it!
+[F][F:2]Oh, [Fdim:2]no one is near; [F:2][E7:2][F:2]I may [A7:2]cry,
+[Dm:2]"oh, oh, [A:2]oh, oh, [Dm]oh," so no one will hear. [G7:2][Dm:2][G7]Mama may
+[C7:2]scold me [F#dim:2]'cause she [Gm:2]told me [C7:2]it is [F]naughty, but then, [D7]Oh, Do It Again,
+[Dm:2][G7:2][Eb7:2]Please [C7:2]Do It Again! [Fx2]
+--END MUSIC--

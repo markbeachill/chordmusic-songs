@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[N.C.:1]I've {4/4}[Em]got an old mule and her [Am:2]name is [B:2]Sal, [Em]Fifteen years on the [B7:2]Erie Canal. [Em:2]She's a
+[Em]good old worker and a [Am:2]good old pal, [B:2][Em]Fifteen years on the [B7:2]Erie Canal. [Em:2]We've
+[G]hauled some barges [D7]in our day, [Em]Filled with lumber, [B7]coal and hay, And
+[Em]ev'ry inch of the [Am:2]way I [B:2]know, From [Em]Albany to [B7:2]Buffalo. [Em:2]
+[G][G:2]Low bridge, Ev'rybody [D7:2]down, [G:2]Low [C:2]bridge, we must be
+[D7:2]getting near a [G:4]town, You can always tell your [D7:2]neighbor, You can [G:2]always tell your [D7:2]pal, If he's
+[G:2]ever navi[Am:2]gated on the [D7:2]Erie Canal. [G:2]
+--END MUSIC--

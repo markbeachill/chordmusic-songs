@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 96}
+{D-DU}
+
+[N.C.:0.5]When {2/2}[Bbx2]you wore a tulip, a [F7]sweet yellow [Bb]tulip, and
+[Ebx2]I wore a big, red [Bb]rose, [Bb7]
+[Ebx2]When you caressed me, 'twas [Bb]then Heaven [G7]blessed me, what a
+[C7x3]blessing, no one knows. [F7]
+[Bbx2]You made life cheery, when [F7]you called me [Bb]dearie, 'twas
+[Ebx2]down where the blue grass [D7x2]grows. Your lips were
+[G7x2]sweeter than julep, when [C7x2]you wore that tulip, and
+[F7x2]I wore a big red [Bb][Bb:1.5]rose.
+--END MUSIC--
