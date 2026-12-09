@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[Fx4]Frère Jacques, Frère Jacques, Dormez-vous? Dormez-vous?
+[Fx3]Sonnez les matines! Sonnez les matines! Ding, dang, dong.
+[F]Ding, dang, dong.
+--END MUSIC--

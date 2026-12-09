@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-183 Strummer arrangements (batches 9 to 19 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+203 Strummer arrangements (batches 9 to 21 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -31,6 +31,11 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Harrigan, Ballin' the Jack, Avalon, Mary's a Grand Old Name (batch 18) | Chorus only. |
 | Angels We Have Heard on High, Loch Lomond, Balm in Gilead, Deep River, A Perfect Day (batch 19) | Public-domain later verses exist; to add from a period source. |
 | I Wish I Could Shimmy Like My Sister Kate, Parade of the Wooden Soldiers, 'Tain't Nobody's Bizness, Hearts and Flowers, A Good Man Is Hard to Find (batch 19) | Chorus only, or the chart already holds the sung words. |
+| Low Bridge (Erie Canal), O Come All Ye Faithful (Adeste Fideles), Deck the Halls, Good King Wenceslas, Abide with Me (batch 20) | Public-domain later verses exist; to add from a period source. |
+| Do It Again, I Love You Truly, When You Wore a Tulip, Mother Machree, Frère Jacques (batch 20) | Chart already holds the sung words, chorus only, or a round. |
+| Londonderry Air (Danny Boy) (batch 21) | The UVA file repeats verse 1's words over verse 2 (ending "I love you me"); the Strummer chart stops after verse 1. Weatherly's verse 2 (1913) to add from a period source. |
+| Hark! The Herald Angels Sing, God Rest Ye Merry Gentlemen, O Christmas Tree, On the Banks of the Wabash, My Love Is Like a Red, Red Rose (batch 21) | Public-domain later verses exist; to add from a period source. |
+| April Showers, I've Got Rings on My Fingers, Ave Maria, Buddy Bolden's Blues (batch 21) | Chorus only, or the chart already holds the whole text (Ave Maria's Latin mended: gratia, tecum, ventris tui). |
 | Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
 | St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |

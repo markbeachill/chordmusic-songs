@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[G:2]Good King [Em:2]Wences[G:2]las looked [D:2]out, [C:2]on the [D7:2]Feast of [G]Stephen,
+[G:2]When the [Em:2]snow lay [G:2]round a[D:2]bout, [C:2]deep and [D7:2]crisp and [G]even;
+[G:2]Brightly [D7:2]shone the [B7:2]moon that [Em:2]night, [C:2]tho' the [D7:2]frost was
+[G][G:2]cruel, When a [C:2]poor man [G:2]came in [Am:2]sight,
+[G:2]gath'ring [D7:2]winter [Em:2]fu[C:2][G]el.
+--END MUSIC--
