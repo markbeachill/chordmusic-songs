@@ -3,9 +3,26 @@
 {tempo: 100}
 {D-DU-UDU}
 
+[[Verse 1]]
 [Fx2][F:2]Hark! The herald angels sing, "Glory [Bb:2]to the [C:2]newborn [F:2]king.
 [F]Peace on earth and [Dm:2]mercy [G7:2]mild, [Am:2]God and [C:2]sinners [D7:2]recon[C:2]ciled."
 [F]Joyful all ye [C7:2]nations [F:6]rise, Join the triumph [C7:2]of the [F:2]skies,
 [Bb:2]With th'an[D7:2]gelic [Gm]host proclaim, [C:2]"Christ is [F:6]born in Bethlehem."
+
 [Bb:2]Hark! the [D7:2]herald [Gm]angels sing, [C:2]"Glory [F:2]to the [C7:2]newborn [F:2]king."
+
+[[Verse 2]]
+[Fx2][F:2]Christ, by highest heaven adored; Christ, the [Bb:2]everlasting [C:2][F:2]Lord;
+[F]Late in time behold [Dm:2]Him [G7:2]come, [Am:2]Offspring [C:2]of a [D7:2]virgin's [C:2]womb.
+[F]Veiled in flesh the [C7:2]Godhead [F:6]see; Hail the [C7:2]incarnate [F:2]Deity,
+[Bb:2]Pleased [D7:2]as man [Gm]with men to [C:2]dwell, Jesus, [F:6]our Emmanuel.
+[Bb:2]Hark! the [D7:2]herald [Gm]angels sing, [C:2]"Glory [F:2]to the [C7:2]newborn [F:2]king."
+
+[[Verse 3]]
+[Fx2][F:2]Hail the heaven-born Prince of Peace! Hail [Bb:2]the Sun of [C:2]Righteousness! [F:2]
+[F]Light and life to [Dm:2]all He [G7:2]brings, [Am:2]Risen [C:2]with healing [D7:2]in [C:2]His wings.
+[F]Mild He lays His [C7:2]glory [F:6]by, Born that man [C7:2]no more [F:2]may
+[Bb:2]die, Born [D7:2]to raise [Gm]the sons of earth, [C:2]Born to [F:6]give them second birth.
+[Bb:2]Hark! the [D7:2]herald [Gm]angels sing, [C:2]"Glory [F:2]to the [C7:2]newborn [F:2]king."
+
 --END MUSIC--
