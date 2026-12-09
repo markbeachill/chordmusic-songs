@@ -62,7 +62,7 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 @media print {
   :root { color-scheme: light; }
   html { font-size: 12pt; background: #fff; color: #000; }
-  header, footer, .actions, .app-pitch, nav, .copy, .copied, .chordpro, .credit ul, .about-song, label[for="instrument"], #instrument,
+  header, footer, .actions, .get, nav, .copy, .copied, .chordpro, .credit ul, .about-song, .instrument-pick,
   section:has(> h2 + ul), .note, .muted:not(.lead):not(.timing) { display: none !important; }
   main { padding: 0; max-width: none; }
   h1 { font-size: 18pt; margin-bottom: .2rem; }
@@ -80,7 +80,9 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 .filters .checks label { font-weight: 400; margin: 0; display: flex; gap: .4rem; align-items: center; }
 .catalogue.collections p { margin: .25rem 0 0; }
 .filters .checks input { width: auto; padding: 0; margin: 0; }
-.tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.4rem; margin: .2rem 0 .8rem; }
+.tools { margin: .6rem 0 0; }
+.tools summary { cursor: pointer; color: var(--blue); width: fit-content; }
+.tool-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.4rem; margin: .6rem 0 .2rem; }
 .tools .tool { display: inline-flex; align-items: center; gap: .4rem; }
 .tools label, .tool-label { display: inline; font-weight: 600; margin: 0; }
 .tools output { min-width: 2.2rem; text-align: center; font-variant-numeric: tabular-nums; }
@@ -88,3 +90,31 @@ ul.catalogue { list-style: none; padding: 0; margin: 0; border-top: 1px solid va
 .tools .copy { padding: .3rem .7rem; }
 .tool-note { flex-basis: 100%; margin: 0; }
 @media print { .tools { display: none !important; } }
+
+/* Song pages: one line of facts, three buttons, the chords, then the sheet */
+.arrangements { color: var(--muted); margin: -.4rem 0 .8rem; }
+.arrangements a[aria-current] { color: var(--ink); font-weight: 650; text-decoration: none; }
+.facts { margin: .2rem 0 1rem; }
+.actions { margin: 0; }
+.actions .copy { padding: .45rem .8rem; }
+.actions a.primary { background: var(--blue); border-color: var(--blue); color: var(--page); font-weight: 600; text-decoration: none; }
+.tool-note:empty { display: none; }
+.tool-note { margin: .4rem 0 0; }
+.chords-section { margin-top: 1.6rem; }
+.chords-section h2, .sheet-section h2 { margin-bottom: .5rem; }
+.instrument-pick { display: inline-flex; border: 1px solid var(--line); border-radius: .3rem; overflow: hidden; }
+.instrument-pick label { margin: 0; font-weight: 400; cursor: pointer; }
+.instrument-pick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.instrument-pick span { display: block; padding: .3rem .8rem; background: var(--panel); }
+.instrument-pick label + label span { border-left: 1px solid var(--line); }
+.instrument-pick input:checked + span { background: var(--blue); color: var(--page); font-weight: 600; }
+.instrument-pick input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: -3px; }
+.sheet-section { margin-top: 1.6rem; }
+/* The strum and time lines inside the sheet are already in the facts line: keep them small */
+.sheet .rhythm { color: var(--muted); font-size: .85em; }
+.sheet > .line-group:first-child:has(> .rhythm:only-child) { display: none; }
+.get .app-pitch { margin-top: 0; }
+.downloads { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1rem; }
+.downloads a { border: 1px solid var(--line); padding: .45rem .7rem; border-radius: .3rem; }
+.sheet > section:first-of-type { margin-top: 0; }
+.sheet > section:first-of-type > h2:first-child { margin-top: 0; }

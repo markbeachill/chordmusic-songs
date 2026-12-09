@@ -3,10 +3,11 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 
 const root = __dirname;
+// Guitar first: song pages open on guitar unless the visitor has picked another instrument
 const instruments = [
-  ['soprano', 'Ukulele (GCEA)'],
-  ['baritone', 'Baritone ukulele (DGBE)'],
-  ['guitar', 'Guitar (EADGBE)']
+  ['guitar', 'Guitar', 'Guitar (EADGBE)'],
+  ['soprano', 'Ukulele', 'Ukulele (GCEA)'],
+  ['baritone', 'Baritone', 'Baritone ukulele (DGBE)']
 ];
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
@@ -245,8 +246,10 @@ function page(title, main, prefix = '', meta = {}) {
     + '<a href="https://github.com/markbeachill/chordmusic-songs/issues">Report a problem with a song</a></p></div></footer></body></html>\n';
 }
 
+// The chords the song needs, before the sheet, for one instrument at a time (guitar unless the
+// visitor picked another: site.js remembers the choice). Small buttons pick the instrument.
 function diagrams(chordNames, app) {
-  const panel = ([id, label], index) => {
+  const panel = ([id, , label], index) => {
     const library = app.chords.getBuiltInLibrary(id);
     const figures = chordNames.map((name) => {
       const definition = app.chords.getChordDefinition(library, name);
@@ -255,9 +258,11 @@ function diagrams(chordNames, app) {
     }).join('');
     return '<div class="diagram-grid" data-instrument="' + id + '" aria-label="' + esc(label) + '"' + (index ? ' hidden' : '') + '>' + figures + '</div>';
   };
-  return '<section><h2>Chord diagrams</h2><label for="instrument">Instrument</label><select id="instrument">'
-    + instruments.map(([id, label]) => '<option value="' + id + '">' + esc(label) + '</option>').join('')
-    + '</select>' + instruments.map(panel).join('') + '</section>';
+  return '<section class="chords-section"><div class="sheet-head"><h2>Chords</h2>'
+    + '<div class="instrument-pick" role="radiogroup" aria-label="Instrument">'
+    + instruments.map(([id, short, label], index) => '<label title="' + esc(label) + '"><input type="radio" name="instrument" value="' + id + '"'
+      + (index ? '' : ' checked') + '><span>' + esc(short) + '</span></label>').join('')
+    + '</div></div>' + instruments.map(panel).join('') + '</section>';
 }
 
 function publicNotes(song) {
@@ -341,10 +346,11 @@ function publishSong(song, group, app, output) {
   PACK_FILES.set(song.id, zipFiles);
   fs.writeFileSync(path.join(dir, song.id + '.zip'), app.zip.writeZip(zipFiles, { date }));
   const src = song.links.map(({ label, url }) => '<li><a href="' + esc(url) + '">' + esc(label) + '</a></li>').join('');
-  const versions = group.arrangements.length > 1 ? '<nav aria-label="Arrangements"><h2>Arrangements</h2><ul>'
-    + group.arrangements.map((other) => '<li><a href="../' + other.id + '/index.html"'
+  // Other arrangements of the song: one line of links under the title
+  const versions = group.arrangements.length > 1 ? '<nav class="arrangements" aria-label="Arrangements">Arrangement: '
+    + group.arrangements.map((other) => '<a href="../' + other.id + '/index.html"'
     + (other.id === song.id ? ' aria-current="page"' : '') + '>'
-    + esc(other.arrangementLabel || other.arrangement) + (other === group.arrangements[0] ? ' (main)' : '') + '</a></li>').join('') + '</ul></nav>' : '';
+    + esc(other.arrangementLabel || other.arrangement) + '</a>').join(' · ') + '</nav>' : '';
   const lead = group.arrangements[0];
   const toMain = lead !== song ? '<p class="note">For playing along, start with the <a href="../' + lead.id + '/index.html">'
     + esc(lead.arrangementLabel || lead.arrangement) + ' arrangement</a>. This page is the '
@@ -366,38 +372,52 @@ function publishSong(song, group, app, output) {
     + ' are from the <a href="' + esc(song.extraVerses.book) + '">printed anthology</a>. Sing them to the same tune.</p>' : '';
   const copyText = '<script type="text/plain" id="sheet-text">' + sheetText.replace(/<\//g, '<\\/') + '</script>';
   const chordProText = '<script type="text/plain" id="chordpro-text">' + chordProFile.replace(/<\//g, '<\\/') + '</script>';
-  const chordProSection = '<section><details class="chordpro"><summary>ChordPro text</summary>'
+  const chordProSection = '<details class="chordpro"><summary>ChordPro text</summary>'
     + '<div class="sheet-head"><p class="muted">The same song as a ChordPro file, for other chord apps.</p>'
-    + '<button type="button" class="copy" data-copy="chordpro-text">Copy ChordPro</button><a href="' + song.id + '.chordpro" download>Download ChordPro</a>'
-    + '<span class="copied" role="status"></span></div><pre class="sheet">' + esc(chordProFile) + '</pre></details></section>' + chordProText;
+    + '<button type="button" class="copy" data-copy="chordpro-text">Copy ChordPro</button>'
+    + '<span class="copied" role="status"></span></div><pre class="sheet">' + esc(chordProFile) + '</pre></details>' + chordProText;
   // Beats a bar, tempo and strum from the chart; a Strummer chart's tempo is a suggestion until someone has played it
   const beatsBar = entry.time ? Number(String(entry.time).split('/')[0]) : null;
-  const timing = entry.time ? '<p class="muted timing">Time ' + esc(entry.time) + (beatsBar ? ' (' + (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') + ')' : '')
-    + (entry.tempo ? ' · Tempo ' + esc(entry.tempo) + ' bpm' + (song.tempoSuggested ? ' (suggested; adjust to taste)' : '') : '')
-    + (strumLine ? ' · Strum ' + esc(strumLine[1]) : '') + (entry.key ? ' · Key ' + esc(entry.key) : '') + '</p>' : '';
-  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + toMain
-    + '<p class="muted">' + esc(level.label) + ': ' + chordNames.map(esc).join(', ') + '</p>' + timing + versions + '<p class="actions">'
-    + '<a href="' + CHORDMUSIC_APP + '#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip">Play in ChordMusic</a>'
-    + '<a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a></p>'
-    + '<aside class="app-pitch"><p><strong>Play along with this song in ChordMusic.</strong> It plays the chords with the strum and tempo, '
-    + 'shows the chord shapes as you go, and helps you practise the changes. Free and open source for Windows, Mac, Linux and the web, '
-    + 'with no account and no adverts. <a href="' + CHORDMUSIC_HOME + '">Find out more</a>.</p>'
-    + '<p class="muted">Play in ChordMusic opens the web player with this song. In the desktop app, choose New song, then Add from the Songbook, '
-    + 'or download the ZIP and choose Import songs.</p></aside>'
-    + '<section class="sheet-section"><div class="sheet-head"><h2>Chord sheet</h2>'
-    + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button>'
-    + '<button type="button" class="copy print-button" data-print>Print</button><span class="copied" role="status"></span></div>'
-    + '<div class="tools" hidden data-key="' + esc(entry.key || '') + '">'
+  const beatsText = beatsBar ? (/\/8$/.test(entry.time) && beatsBar % 3 === 0 && beatsBar > 3 ? beatsBar / 3 + ' beats a bar, each split in three' : beatsBar + ' beats a bar') : '';
+  // One line of facts under the title: key, time, tempo, strum and how hard the chords are
+  const facts = [
+    entry.key ? 'Key ' + esc(entry.key) : '',
+    entry.time ? 'Time ' + esc(entry.time) + (beatsText ? ' (' + beatsText + ')' : '') : '',
+    entry.tempo ? esc(entry.tempo) + ' bpm' + (song.tempoSuggested ? ' (suggested)' : '') : '',
+    strumLine ? 'Strum ' + esc(strumLine[1]) : '',
+    esc(level.label)
+  ].filter(Boolean).join(' · ');
+  // The web player opens the song; ?edition= tells it guitar or ukulele (site.js follows the
+  // instrument picked under Chords)
+  const appLink = CHORDMUSIC_APP + '?edition=guitar#import=' + SONGBOOK_SITE + 'songs/' + song.id + '/' + song.id + '.zip';
+  // The page, simplest first: title, facts, three buttons, the chords, the sheet. Everything
+  // else (about the song, downloads, the ChordMusic pitch, credits) comes after the sheet.
+  const main = '<h1>' + esc(group.title) + '</h1><p class="lead">' + esc(song.by) + '</p>' + versions + toMain
+    + '<p class="facts timing">' + facts + '</p>'
+    + '<div class="actions"><a class="primary" id="play-app" href="' + esc(appLink) + '">Play in ChordMusic</a>'
+    + '<button type="button" class="copy" id="hear" aria-pressed="false" hidden>▶ Hear it</button>'
+    + '<button type="button" class="copy print-button" data-print>Print</button></div>'
+    + '<details class="tools" hidden data-key="' + esc(entry.key || '') + '"><summary>Change key, capo or tempo</summary><div class="tool-row">'
     + '<span class="tool"><span class="tool-label" id="transpose-label">Transpose</span>'
     + '<button type="button" class="copy" data-transpose="-1" aria-label="Down a semitone">−</button>'
     + '<output id="transpose" aria-labelledby="transpose-label">0</output>'
     + '<button type="button" class="copy" data-transpose="1" aria-label="Up a semitone">+</button></span>'
     + '<span class="tool"><label for="capo">Capo</label><select id="capo">' + [0, 1, 2, 3, 4, 5, 6, 7].map((n) => '<option value="' + n + '">' + (n ? 'Fret ' + n : 'None') + '</option>').join('') + '</select></span>'
-    + '<span class="tool"><button type="button" class="copy" id="hear" aria-pressed="false">▶ Hear it</button>'
-    + '<label for="hear-tempo">Tempo</label><input id="hear-tempo" type="number" min="40" max="240" step="4" value="' + esc(entry.tempo || 90) + '"></span>'
-    + '<p class="muted tool-note" id="key-note" aria-live="polite"></p></div>'
+    + '<span class="tool"><label for="hear-tempo">Hear it tempo</label><input id="hear-tempo" type="number" min="40" max="240" step="4" value="' + esc(entry.tempo || 90) + '"></span>'
+    + '</div></details><p class="muted tool-note" id="key-note" aria-live="polite"></p>'
+    + diagrams(chordNames, app)
+    + '<section class="sheet-section"><h2>Chord sheet</h2>'
     + verseNote + '<div class="sheet">' + app.html(sheetIr, { diagrams: { enable: false } }) + '</div>' + copyText + '</section>'
-    + diagrams(chordNames, app) + aboutSong(song) + chordProSection + conversion
+    + aboutSong(song)
+    + '<section class="get"><h2>Play along in ChordMusic</h2><aside class="app-pitch"><p><a href="' + CHORDMUSIC_HOME + '">ChordMusic</a> plays the chords with the strum and tempo, '
+    + 'shows the chord shapes as you go, and helps you practise the changes. Free and open source for Windows, Mac, Linux and the web, '
+    + 'with no account and no adverts.</p>'
+    + '<p class="muted">Play in ChordMusic opens the web player with this song. In the desktop app, choose New song, then Add from the Songbook, '
+    + 'or download the ZIP and choose Import songs.</p></aside>'
+    + '<p class="downloads"><a href="' + song.id + '.zip" download>Download for ChordMusic</a><a href="' + song.id + '.chordpro" download>Download ChordPro</a>'
+    + '<button type="button" class="copy" data-copy="sheet-text">Copy chord sheet</button><span class="copied" role="status"></span></p>'
+    + chordProSection + '</section>'
+    + conversion
     + '<section class="credit"><h2>Sources and credits</h2><p>' + esc(song.credit) + '</p><p>'
     + esc(song.arrangement) + '</p><ul>' + src + '</ul></section>' + data;
   const isMain = song === lead;

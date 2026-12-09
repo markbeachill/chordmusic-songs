@@ -91,7 +91,7 @@ Each song page also embeds its own arrangement record in the `application/json` 
 There are four ways, from easiest. Full steps for players are in ChordMusic's `docs/how-to/add-songs-from-the-songbook.md`.
 
 1. **In the app (ChordMusic 5.19 and later, website and desktop):** New song, then **Add from the Songbook**. The app reads `catalogue-v2.json`, searches it and imports the chosen arrangement's ZIP. It needs the internet and fetches only this site.
-2. **Play in ChordMusic** on a song page opens the web player at `app/#import=<ZIP address>` (ChordMusic 5.18 and later). Only ZIPs at `https://markbeachill.github.io/chordmusic-songs/songs/<id>/<id>.zip` are accepted.
+2. **Play in ChordMusic** on a song page opens the web player at `app/?edition=guitar#import=<ZIP address>` (ChordMusic 5.18 and later). The edition follows the instrument picked on the page (guitar unless the visitor picks Ukulele or Baritone): the player recommends that instrument to a first-time visitor and offers to switch to it otherwise. Only ZIPs at `https://markbeachill.github.io/chordmusic-songs/songs/<id>/<id>.zip` are accepted.
 3. **Download for ChordMusic** gives the ZIP: use Import songs or Add songs from files. It is the exact file, so it works offline and on phones.
 4. **ChordPro:** **Copy ChordPro** or **Download ChordPro** on the song page, then New song, Paste from a website (or Add songs from files). Beats, tempo, strum and swing come across.
 
@@ -103,7 +103,9 @@ Changes to `catalogue-v2.json` or to the ZIP path (`songs/<id>/<id>.zip`) must k
 
 ## Transpose, capo and Hear it
 
-Each song page has **Transpose** (up or down a semitone at a time), **Capo** (frets 1 to 7: the sheet and diagrams show the shapes to play with the capo on) and **Hear it**, which strums the chords in the chart's pattern at the chosen tempo on the instrument chosen under Chord diagrams. It's a rough guide to the sound, not ChordMusic's player. A link can open a song transposed: `…/index.html#transpose=2&capo=3`. Copy, Print and the downloads keep the original key. The page shows the key: `settings.song.key` in `song.json` when set, otherwise the build takes the last chord (or the first, when the song ends on a seventh). The chord shapes for every songbook chord in all twelve keys, and ChordMusic's diagram drawing, are in `shapes.js`, which a song page loads only when someone uses these tools.
+A song page reads, top to bottom: title and writer, other arrangements, one line of facts (key, time, tempo, strum, chord level), the buttons (Play in ChordMusic, Hear it, Print), the chords for one instrument (Guitar by default; Ukulele and Baritone buttons switch it, remembered on the device), the chord sheet, then About this song, Play along in ChordMusic (with the downloads, Copy and the ChordPro text) and Sources and credits.
+
+Each song page has **Transpose** (up or down a semitone at a time), **Capo** (frets 1 to 7: the sheet and diagrams show the shapes to play with the capo on) and **Hear it**, which strums the chords in the chart's pattern at the chosen tempo on the instrument picked under Chords. These tools sit behind **Change key, capo or tempo** under the buttons. It's a rough guide to the sound, not ChordMusic's player. A link can open a song transposed: `…/index.html#transpose=2&capo=3`. Copy, Print and the downloads keep the original key. The page shows the key: `settings.song.key` in `song.json` when set, otherwise the build takes the last chord (or the first, when the song ends on a seventh). The chord shapes for every songbook chord in all twelve keys, and ChordMusic's diagram drawing, are in `shapes.js`, which a song page loads only when someone uses these tools.
 
 ## About this song (Wikipedia)
 
