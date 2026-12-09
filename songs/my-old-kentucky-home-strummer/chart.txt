@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[N.C.:0.5]The {4/4}[G]sun shines bright in the [C:2]old Kentucky [G:4]home, 'Tis summer, the [A7:2]d****** are [D7]gay; The
+[G]corntop's ripe and the [C:2]meadow's in the [G:4]bloom, While the birds make [D7:2]music all the [G]day. The
+[G]young folks roll on the [C:2]little cabin [G:4]floor, All merry, all [A7:2]happy and [D7]bright; By'n'
+[G]by Hard Times comes a[C:2]knocking at the [G:2]door, Then my [D7]old Kentucky home, good[G]night.
+[Gx2]Weep no more, my lady, Oh, [C]weep no more to[G]day. We will
+[G]sing one song for the [C:2]old Kentucky [G:2]home, For the [D7]Old Kentucky home far a[G]way.
+--END MUSIC--

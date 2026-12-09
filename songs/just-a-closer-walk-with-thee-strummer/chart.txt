@@ -1,0 +1,18 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 72}
+{D-DU-UDU}
+
+[[Verse 1]]
+[Bb]Just a closer walk with [Cm:2]Thee, [F7:6]Grant it, Jesus, is my [Bb]plea,
+[Bb:2]Daily [Bb7:2]walking close to [Eb:2]Thee, [Edim:2]Let it [F7]be, dear Lord, let it [Bb]be.
+
+[[Verse 2]]
+[Bb]In this world of toil and [Cm:2]snares, [F7:6]If I falter, Lord, who [Bb]cares?
+[Bb:2]Who but [Bb7:2]Thee my burden [Eb:2]shares? [Edim:2]None but [F7]Thee, oh Lord, none but [Bb]Thee. (Refrain)
+
+[[Verse 3]]
+[Bb]When my feeble life is [Cm:2]o’er, [F7:6]Time for me will be no [Bb]more,
+[Bb:2]Guide me [Bb7:2]gently, safely [Eb:2]o’er [Edim:2]To Thy [F7]kingdom’s shore, to Thy [Bb]shore. (Refrain)
+
+--END MUSIC--
