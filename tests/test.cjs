@@ -161,7 +161,7 @@ test('an arrangement marked main is the one the song list and catalogue open', (
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /href="songs\/amazing-grace-strummer\/index\.html"/);
   const original = fs.readFileSync(path.join(out, 'songs', id, 'index.html'), 'utf8');
   assert.match(original, /start with the <a href="\.\.\/amazing-grace-strummer\/index\.html">Strummer arrangement<\/a>/);
-  assert.match(original, /Strummer \(main\)/);
+  assert.match(original, /Arrangement: <a href="\.\.\/amazing-grace-strummer\/index\.html">Strummer<\/a>/);
   assert.doesNotMatch(fs.readFileSync(path.join(out, 'songs', easy, 'index.html'), 'utf8'), /start with the/);
   meta.main = 'yes';
   fs.writeFileSync(file, JSON.stringify(meta));
@@ -185,7 +185,7 @@ test('a song page shows the ChordPro text, links to ChordMusic and ends with the
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
   assert.match(page, /<details class="chordpro">[\s\S]*\{title: On Top of Old Smoky\}/);
   assert.match(page, /id="chordpro-text"/);
-  assert.match(page, /href="https:\/\/markbeachill\.github\.io\/chordmusic\/app\/#import=https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/on-top-of-old-smoky-strummer\/on-top-of-old-smoky-strummer\.zip">Play in ChordMusic/);
+  assert.match(page, /href="https:\/\/markbeachill\.github\.io\/chordmusic\/app\/\?edition=guitar#import=https:\/\/markbeachill\.github\.io\/chordmusic-songs\/songs\/on-top-of-old-smoky-strummer\/on-top-of-old-smoky-strummer\.zip">Play in ChordMusic/);
   assert.ok(page.indexOf('class="credit"') > page.indexOf('<details class="chordpro">'));
 });
 
@@ -194,7 +194,7 @@ test('a Strummer page shows time, tempo (marked as suggested) and strum', () => 
   const out = path.join(temp, 'site');
   build(out, path.join(__dirname, '..', 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'on-top-of-old-smoky-strummer', 'index.html'), 'utf8');
-  assert.match(page, /Time 3\/4 \(3 beats a bar\) · Tempo 88 bpm \(suggested; adjust to taste\) · Strum D-DUDU/);
+  assert.match(page, /Time 3\/4 \(3 beats a bar\) · 88 bpm \(suggested\) · Strum D-DUDU · Easy chords/);
 });
 
 test('wikipedia.json links only matched English Wikipedia articles and the page shows them', (t) => {
@@ -267,7 +267,7 @@ test('song pages carry the key, the transpose and Hear it tools, and the chord s
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-tools-'));
   build(out, path.join(__dirname, '..', 'songs'));
   const page = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
-  assert.match(page, /· Key F<\/p>/);
+  assert.match(page, /<p class="facts timing">Key F · /);
   assert.match(page, /class="tools" hidden data-key="F"/);
   const play = JSON.parse(/<script type="application\/json" id="play-data">(.*?)<\/script>/.exec(page)[1]);
   assert.equal(play.tempo, 108);
@@ -276,4 +276,18 @@ test('song pages carry the key, the transpose and Hear it tools, and the chord s
   const shapes = fs.readFileSync(path.join(out, 'shapes.js'), 'utf8');
   for (const chord of ['"F"', '"Gb"', '"G"', '"F#m"', '"Bb7"']) assert.ok(shapes.includes(chord), chord);
   assert.match(shapes, /window\.SongbookDiagram = module\.exports/);
+});
+
+test('song pages open on guitar, put the chords before the sheet and the extras after it', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'songbook-layout-'));
+  build(out, path.join(__dirname, '..', 'songs'));
+  const page = fs.readFileSync(path.join(out, 'songs', 'oh-my-darling-clementine-strummer', 'index.html'), 'utf8');
+  assert.match(page, /<input type="radio" name="instrument" value="guitar" checked>/);
+  assert.match(page, /<div class="diagram-grid" data-instrument="guitar" aria-label="Guitar \(EADGBE\)">/);
+  assert.match(page, /data-instrument="soprano"[^>]* hidden>/);
+  const at = (text) => { const i = page.indexOf(text); assert.ok(i >= 0, text); return i; };
+  assert.ok(at('id="play-app"') < at('class="chords-section"'));
+  assert.ok(at('class="chords-section"') < at('class="sheet-section"'));
+  assert.ok(at('class="sheet-section"') < at('class="get"'));
+  assert.ok(at('class="get"') < at('class="credit"'));
 });

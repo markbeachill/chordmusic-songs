@@ -31,18 +31,30 @@ if (filter) {
   if (wanted && field('collection')) { field('collection').value = wanted[1]; }
   update();
 }
-const instrument = document.getElementById('instrument');
-if (instrument) {
+// The instrument for the chord shapes, Hear it and Play in ChordMusic: guitar unless the visitor
+// picked another one here (remembered on this device). Before 2026-12-09 the page saved its
+// ukulele default on every visit under another key, so that old key is not read.
+const INSTRUMENT_KEY = 'songbook-picked-instrument';
+const instrumentInputs = [...document.querySelectorAll('input[name="instrument"]')];
+const currentInstrument = () => (instrumentInputs.find((input) => input.checked) || {}).value || 'guitar';
+if (instrumentInputs.length) {
   const panels = document.querySelectorAll('[data-instrument]');
+  const playApp = document.getElementById('play-app');
   try {
-    const saved = localStorage.getItem('songbook-instrument');
-    if ([...instrument.options].some((option) => option.value === saved)) instrument.value = saved;
-  } catch { /* The selector also works when storage is unavailable. */ }
+    const saved = localStorage.getItem(INSTRUMENT_KEY);
+    const match = instrumentInputs.find((input) => input.value === saved);
+    if (match) match.checked = true;
+  } catch { /* The buttons also work when storage is unavailable. */ }
   const update = () => {
-    for (const panel of panels) panel.hidden = panel.dataset.instrument !== instrument.value;
-    try { localStorage.setItem('songbook-instrument', instrument.value); } catch { /* optional */ }
+    const id = currentInstrument();
+    for (const panel of panels) panel.hidden = panel.dataset.instrument !== id;
+    // The web player takes ?edition=guitar or ?edition=ukulele
+    if (playApp) playApp.href = playApp.href.replace(/\?edition=[a-z]+/, '?edition=' + (id === 'guitar' ? 'guitar' : 'ukulele'));
   };
-  instrument.addEventListener('change', update);
+  for (const input of instrumentInputs) input.addEventListener('change', () => {
+    try { localStorage.setItem(INSTRUMENT_KEY, currentInstrument()); } catch { /* optional */ }
+    update();
+  });
   update();
 }
 // The Copy button: copies the chord sheet as ChordMusic text (the chart and any extra verses)
@@ -86,7 +98,6 @@ if (tools) {
   };
   const chordSpans = [...document.querySelectorAll('.sheet .chord')];
   for (const span of chordSpans) span.dataset.original = span.textContent;
-  const instrumentSelect = document.getElementById('instrument');
   const grids = [...document.querySelectorAll('.diagram-grid')];
   const originalNames = [...new Set(chordSpans.map((s) => s.dataset.original).filter((n) => /^[A-G]/.test(n)))];
   const keyNote = document.getElementById('key-note');
@@ -147,11 +158,12 @@ if (tools) {
   if (fromHash('transpose') || fromHash('capo')) {
     semitones = Math.max(-11, Math.min(11, fromHash('transpose')));
     capoSelect.value = String(Math.max(0, Math.min(7, fromHash('capo'))));
+    tools.open = true;
     redraw();
   }
 
   // Hear it: plucked strings strummed in the chart's pattern, at the chosen tempo, on the
-  // instrument chosen under Chord diagrams. A rough guide to the sound of the song, not the app.
+  // instrument picked under Chords. A rough guide to the sound of the song, not the app.
   const play = JSON.parse(document.getElementById('play-data')?.textContent || 'null');
   const hear = document.getElementById('hear');
   const tempoInput = document.getElementById('hear-tempo');
@@ -184,7 +196,7 @@ if (tools) {
   const start = async () => {
     let data;
     try { data = await loadShapes(); } catch { keyNote.textContent = 'Chord shapes could not be loaded.'; return; }
-    const instrument = instrumentSelect?.value || 'soprano';
+    const instrument = currentInstrument();
     const strings = data.strings[instrument];
     const shapes = data.shapes[instrument] || {};
     const tempo = Math.max(40, Math.min(240, Number(tempoInput.value) || play.tempo));
@@ -224,6 +236,5 @@ if (tools) {
     hear.setAttribute('aria-pressed', 'true');
     timer = setTimeout(stop, (stopAt - audio.currentTime + 1) * 1000);
   };
-  if (play && hear) hear.addEventListener('click', () => (audio ? stop() : start()));
-  else if (hear) hear.parentElement.hidden = true;
+  if (play && hear) { hear.hidden = false; hear.addEventListener('click', () => (audio ? stop() : start())); }
 }
