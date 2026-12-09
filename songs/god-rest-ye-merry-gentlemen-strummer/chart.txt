@@ -1,0 +1,11 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 104}
+{D-DU-UDU}
+
+[N.C.:1]God {4/4}[Em:2]rest ye [B7:2]merry [Em:2]gentle[C:4]men, let nothing [Em:2]you dis[B]may, Re[Em:2]member
+[B7:2]Christ our [Em:2]Sav[C:4]ior was born on [Em:2]Christmas [B]Day; To
+[Am:2]save us [G:2]all from [G7:2]Satan's [B7:2]power when [Em:2]we were [Bm:2]gone a[D7]stray. O
+[Em:2]tid[C:2]ings of [G]comfort and [Em:2]joy; comfort [A7:2]and [D:2]joy; [D7:2]O
+[G]tidings of [B:2]com[B7:2]fort and [Em:3]joy.
+--END MUSIC--

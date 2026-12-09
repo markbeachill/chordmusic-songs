@@ -1,0 +1,15 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[N.C.:1]O {4/4}[F]Come, all ye [Gm:2]faith[C7:2]ful, [F]joyful and tri[C]umphant! O
+[G7]come ye, O [C:2]come [Em:2]ye to [G7]Bethle[C]hem.
+[F:2]Come [C7:4]and behold [F:2]him, [C:2]born the [G7:2]king of [C]angels; O
+[F:2]come let [C7:2]us a[F]dore him, O [C:2]come let [C7:6]us adore him, O
+[Gm:2]come let [Dm:2]us a[C:2]dore [F:2]him [C7]Christ the [Fx2]Lord! Come, all ye [Gm:2]faith[C7:2]ful, [F]joyful and tri[C]umphant! O
+[G7]come ye, O [C:2]come [Em:2]ye to [G7]Bethle[C]hem.
+[F:2]Come [C7:4]and behold [F:2]him, [C:2]born the [G7:2]king of [C]angels; O
+[F:2]come let [C7:2]us a[F]dore him, O [C:2]come let [C7:6]us adore him, O
+[Gm:2]come let [Dm:2]us a[C:2]dore [F:2]him [C7]Christ the [F]Lord!
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 66}
+{D-DU-UDU}
+
+[Eb:2]A[Bb:2]bide with [Cm:2]me! [Eb:2]Fast [Ab:2]falls the [Bb7:2]even[Eb]tide.
+[Eb:2]The [Ab:4]darkness deep[Eb:2]ens, [Fm:2]Lord, with [F7:2]me a[Bb]bide!
+[Eb:2]When [Bb:2]other [Cm:2]hel[Eb:2]pers [Ab:2]fail, and [C7:2]comforts [Fm]flee,
+[Bb7]Help of the [Eb:2]helpless, [Cm:2]oh, a[Bb7]bide with [Eb]me!
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 84}
+{D-DUDU}
+
+[N.C.:1]Sure, I {3/4}[C]love the dear [G7x2]silver that shines in your [C]hair, And the
+[F]brow that's all [C]furrowed and [D7]wrinkled with [G7]care. I
+[C]kiss the dear [G7]fingers, so [C]toil-worn for [E7]me. Oh, God
+[F]bless you and [C]keep you, [Fm]Mother Ma[C:2]chree!
+--END MUSIC--

@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 80}
+{D-DU-UDU}
+
+[N.C.:1]Oh, the {4/4}[Ab:2]moonlight's fair to[C7:2]night along the [Fm:2]Wabash, [Db:2]From the
+[Bb7]fields there comes the breath of new-mown [Eb:2]hay, [Eb7:2]Through the
+[Ab:2]sycamores the [C7:2]candle lights are [Fm:2]gleaming, [Db:2]On the
+[Ab:2]banks of the [Eb7:2]Wabash far a[Ab:3]way.
+--END MUSIC--
