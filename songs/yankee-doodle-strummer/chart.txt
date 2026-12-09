@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 80}
+{D-DU}
+
+[D7x4]Yankee Doodle went to town ariding on a pony,
+[G]Stuck a feather [C]in his hat and [D7]called it Maca[G]roni.
+[Cx2]Yankee Doodle keep it up, [Gx2]Yankee Doodle dandy,
+[Cx2]Mind the music and the step, And [D7]with the girls be [G]handy
+--END MUSIC--

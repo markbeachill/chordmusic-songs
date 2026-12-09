@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 100}
+{D-DUDU}
+
+[Bb]You [Bbdim]had a [Bb]dream, [Bdim]well,
+[Cm]I [G7]had one [C7x2]too.
+[F7]I [Eb]know mine's [C7]best, [F7]'cause it
+[Bb]was [B7]of [F7x2]you.
+[Bb]Come, [Bbdim]sweetheart, [Bb]tell [Bdim]me,
+[Cm]now [G7]is the [C7x2]time.
+[Bb]You [A7]tell me [Bb]your [G7]dream,
+[Cm]I'll [F7]tell you [Bbx2]mine.
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[Bbx3]Come all you rounders if you want to hear a story about a
+[C7:2]brave engineer. [F7:2][Bbx2]Casey Jones was the rounder's name On a
+[Bb:2]six eight [F7:4]wheeler boys he won his fame. [Bb:6]The caller called Casey at a
+[Bbx2]half past four. He kissed his wife at the [C7:2]station door. [F7:2]He
+[Bbx2][Bb:2]mounted to the cabin with his orders in his hand and he took his farewell [F7:2]trip to that
+[F7:2]promised land. [Bb:8]Casey Jones mounted to the [Eb:2]cabin,
+[Bb]Casey Jones with his [C7:2]orders in his [F7:2]hand. [Bb][Bb:2]Casey Jones
+mounted to the [Eb:2]cabin and he [Bb:2]took his farewell [F7:2]trip to that [Bb]promised land.
+--END MUSIC--

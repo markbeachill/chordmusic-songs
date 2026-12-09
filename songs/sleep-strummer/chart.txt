@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 96}
+{D-DUDU}
+
+[C]Sleep, [C#dim]Sleep, [G7x2]Sleep, How we
+[G7]love [G]to [Cx2]sleep. At the
+[C]close [Eb7]of [D7x2]day, When the
+[D7x2]joys of the [G7x2]day fade away, and the
+[C]mem[C#dim]'ries [G7x2]sweet Of the
+[G7]day [G]re[Cx2]peat, In our
+[C]dreams [C#dim]they [Dm]creep, [Fm]While we
+[G7x2]sleep, sleep, [Cx2]sleep.
+--END MUSIC--

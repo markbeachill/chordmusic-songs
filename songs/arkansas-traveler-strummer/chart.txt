@@ -1,0 +1,24 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[[Verse 1]]
+[N.C.:1]Oh, {4/4}[C:2]once upon a [F:2]time in [C]Arkansas, An [G7:2]old man [C:2]sat in his [D7:2]little cabin [G7:2]door, And
+[C:2]fiddled at a [F:2]tune that he [C][C:2]liked to hear, A jolly old [F:2]tune that he [C]played by ear. It was
+[C:2]raining [G7:2]hard, but the [C:2]fiddler didn't [G7:2]care, He [C:2]sawed a[G:2]way at the [C:2]popular [G7:2]air, Tho' his
+[C:2]rooftree [G7:2]leaked like a [C:2]waterfall, [G7:2]That [C:2]didn't seem to [F:2]bother the [C:3]man at all.
+
+[[Verse 2]]
+[C:1]A {4/4}[C:2]traveler was [F:2]riding [C]by that day, And [G7:2]stopped to [C:2]hear him [D7:2]a-practicing [G7:2]away; The
+[C:2]cabin was [F:2]a-float and [C][C:2]his feet were wet, But still the [F:2]old man didn’t [C]seem to fret. So the
+[C:2]stranger [G7:2]said, “Now the [C:2]way it seems to [G7:2]me, You’d [C:2]better [G:2]mend your [C:2]roof,” said [G7:2]he. But the
+[C:2]old man [G7:2]said as he [C:2]played away, [G7:2]“I [C:2]couldn’t mend it [F:2]now, it’s a [C:3]rainy day.”
+
+[[Verse 3]]
+[C:1]The {4/4}[C:2]traveler re[F:2]plied, “That’s [C]all quite true, But [G7:2]this, I [C:2]think, is the [D7:2]thing to [G7:2]do; Get
+[C:2]busy on a [F:2]day that is [C][C:2]fair and bright, Then patch the old [F:2]roof till it’s [C]good and tight.” But the
+[C:2]old man [G7:2]kept on a-[C:2]playing at his [G7:2]reel, And [C:2]tapped the [G:2]ground with his [C:2]leathery [G7:2]heel. “Get a-
+[C:2]long,” said [G7:2]he, “for you [C:2]give me a pain; [G7:2]My [C:2]cabin never [F:2]leaks when it [C:3]doesn’t rain.”
+
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 84}
+{D-DUDU}
+
+[Cx3]Tooralooralooral, [C7]
+[Fx2]tooraloora[F#dimx2]li.
+[C]Toora[F]loora[A7x2]looral,
+[D7x2]hush now, don't you [G7x2]cry.
+[Cx3]Tooralooralooral, [C7]
+[Fx2]tooraloora[F#dimx2]li.
+[C]Toora[F]loora[A7x2]looral, that's an
+[D7]Irish [Bb7]lulla[Cx2]by.
+--END MUSIC--

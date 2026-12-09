@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+{D-DUDU}
+
+[Emx2]Vide'o mare quant'è bello! [D7]spira tantu senti[Em]mento,
+[C]comme tu a chi tieni [B7x2]mente, ca scetato 'o fai sun[E]nà.
+[E]Guarda, guà chi stu ciar[F#m]dino; [B7]siente, siè sti ciur'a[E]rance:
+[E]nu prufumo accussi [F#m]fino [B7]dint'o core se ne [E]va...
+[E]E tu dice: "Ì parto: ad[F#m]dio!" [B7]T'alluntane da stu [C]core,
+[C]da sta terra dell'am[B7x2]more... Tieni 'o core 'e nun tur[E]nà?
+[E]Ma nun me las[F#m]sà, [B7]nun darme stu tur[E]miento!
+[Am]Torna a Surri[B7x2]ento, famme cam[Em]pà!
+--END MUSIC--
