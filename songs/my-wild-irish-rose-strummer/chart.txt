@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 96}
+{D-DUDU}
+
+[N.C.:1]My {3/4}[Bb]wild [Ebm]Irish [Bb]Rose, [Bb7]The
+[Eb]sweetest [Edim]flower that [Bbx2]grows. You may
+[F7]search every[Bb]where, but [F7]none can com[Bb]pare With my
+[C7x2]wild Irish [F7x2]Rose. My
+[Bb]wild [Ebm]Irish [Bb]Rose, [Bb7]The
+[Eb]dearest [Edim]flower that [Bbx2]grows. And some
+[F7]day for my [Bb]sake, she [F7]may let me [Bb]take The
+[C7]bloom from my [Ab7]wild Irish [Bb][Bb:2]Rose.
+--END MUSIC--

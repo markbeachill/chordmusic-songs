@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[Bb:2]Darling, [F7:2]I am growing [Bb]old, [F7]Silver threads among the [Bb]gold,
+[Bb:2]Shine up[F7:2]on my brow to[Bb]day; [F7]Life is fading fast a[Bb]way;
+[F7]But, my darling, you will [Bb]be, will be [F7:2]Always [C7:2]young and fair to [F7]me,
+[Bb:2]Yes! my [F7:2]darling, you will [Bb]be [F7]Always young and fair to [Bb]me.
+[F7]Darling, I am growing, [Bb]growing old, [F7:2]Silver [C7:2]threads among the [F7]gold,
+[Bb:2]Shine up[F7:2]on my brow to[Bb]day; [F7]Life is fading fast a[Bb]way.
+--END MUSIC--

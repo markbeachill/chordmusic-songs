@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 112}
+{D-DU}
+
+[A7x2]I've got a gal and you've got none, [D]Li'l Liza [A7]Jane.
+[A7x2]I've got a gal and you've got none, [Dx2]Li'l Liza Jane.
+[D]Oh, [G]Liza, [Dx2]Li'l Liza Jane,
+[D]Oh, [G]Liza, [A7]Li'l Liza [D]Jane,
+--END MUSIC--

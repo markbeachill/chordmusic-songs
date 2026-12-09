@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/8}
+{tempo: 66}
+{D-UD-U}
+
+[N.C.:1]When {6/8}[Gmx2]Johnny comes marching home again, Hur[Bbx2]rah, hurrah! We'll
+[Gmx2]give him a hearty welcome then, Hur[Bb]rah, hur[D7]rah! The
+[Bb]men will cheer, the [F]boys will shout, The [Gm]ladies, they will [D7]all turn out, And we'll
+[Bb:3]all [F:3]feel [D7]gay, When [Gm][Gm:5]Johnny comes marching home.
+--END MUSIC--

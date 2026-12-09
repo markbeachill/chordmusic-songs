@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-74 Strummer arrangements. Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+84 Strummer arrangements (batch 9 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -16,10 +16,12 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | All the Pretty Little Horses | The usual extra verse is from Lomax 1934, still in US copyright. |
 | A-Tisket, A-Tasket | The later verses come from the 1938 song, still in copyright. |
 | Simple Gifts, Row Row Row | One stanza only (or a round). |
+| When Johnny Comes Marching Home, Silver Threads Among the Gold, Comin' Thro' the Rye, Li'l Liza Jane (batch 9) | Have public-domain later verses, but no downloadable period text was reachable when the batch was made (Wikimedia sites are blocked from the cloud): to add from a period source. |
+| Dear Old Stockholm, School Days, Oh You Beautiful Doll, My Wild Irish Rose, The Flying Trapeze, Down by the Old Mill Stream (batch 9) | Charts hold the chorus (or the Swedish first verse) only. |
 | Aloha 'Oe, Daisy Bell, Band Played On, After the Ball, Sidewalks of New York, Listen to the Mockingbird, Merry Widow, most other Tin Pan Alley songs | Charts hold the chorus only; the verses use a different tune that is not in the chart. |
 
 ## Still open
 
 - Every tempo is a rule-based suggestion (marked `tempoSuggested` in each `song.json`, and on the page). Playing a song and removing the flag marks it as checked.
-- Held back by decision on 7 Dec 2026 (UK-rights doubt or question): She Is Ma Daisy, There'll Be Some Changes Made, I Don't Want to Play in Your Yard, Three O'Clock in the Morning, MacNamara's Band, Make Me a Pallet on the Floor. They are in `held-back.json`.
+- Held back by decision on 7 Dec 2026 (UK-rights doubt or question): She Is Ma Daisy, There'll Be Some Changes Made, I Don't Want to Play in Your Yard, Three O'Clock in the Morning, MacNamara's Band, Make Me a Pallet on the Floor. They are in `data/held-back.json`.
 - Verse sources are on the song page and in `song.json`, not in the chart text (decision: the song page is enough).
