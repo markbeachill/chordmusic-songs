@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-104 Strummer arrangements (batches 9 to 11 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+133 Strummer arrangements (batches 9 to 14 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -18,6 +18,9 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Simple Gifts, Row Row Row | One stanza only (or a round). |
 | When Johnny Comes Marching Home, Silver Threads Among the Gold, Comin' Thro' the Rye, Li'l Liza Jane (batch 9) | Have public-domain later verses, but no downloadable period text was reachable when the batch was made (Wikimedia sites are blocked from the cloud): to add from a period source. |
 | I've Been Working on the Railroad, I'll Take You Home Again Kathleen, Columbia the Gem of the Ocean (batch 10) | Public-domain later verses exist; to add from a period source. |
+| Away in a Manger, It Came Upon a Midnight Clear, Yankee Doodle, Pop Goes the Weasel (batch 12) | Public-domain later verses exist; to add from a period source. America the Beautiful and Joshua already have the anthology's printed verses (Joshua's keep the printed "(Chorus)" cues). |
+| In the Shade of the Old Apple Tree, When Hearts Are Young, Sweet Adeline, Pomp and Circumstance, You Made Me Love You, Sometimes I Feel Like a Motherless Child, You're a Grand Old Flag (batch 13) | Chorus only, or one stanza in the chart. Annie Laurie, Arkansas Traveler and I Shall Not Be Moved have the anthology's printed verses. |
+| My Old Kentucky Home, Beautiful Dreamer, By the Light of the Silvery Moon, Wait Till the Sun Shines Nellie, Put On Your Old Grey Bonnet, Glow-Worm, Charleston (batch 14) | Chorus only, or later verses to add from a period source (Kentucky Home, Beautiful Dreamer). Just a Closer Walk and Goober Peas have the anthology's printed verses (Goober Peas repeats the refrain after each). Wang Wang Blues skipped: the UVA words repeat over the second half. |
 | Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
 | St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |

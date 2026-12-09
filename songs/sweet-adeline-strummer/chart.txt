@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 88}
+{D-DU-UDU}
+
+[N.C.:3]Sweet Adel{4/4}[Bb]ine, [D7]My Adel[Eb:2]ine, [G7:2][Cm]At night, Dear
+[F7x2]Heart, For you I [Bb][Bb:2]pine. In [F7:2]all my
+[Bb]dreams [D7]Your fair face [Eb:2]beams. [G7:2][Cm:2][Edim:2]You're the
+[Bb:2]flower [G7:2]of my [C7:2]heart, Sweet [F7:2]Adel[Bb][Bb:1]ine.
+--END MUSIC--

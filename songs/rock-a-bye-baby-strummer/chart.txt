@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 84}
+{D-DUDU}
+
+[Bbx3]Rockabye baby, on the tree [F7]top,
+[F7x2]When the wind blows, the [Eb]cradle will [Bb]rock,
+[Bbx3]When the bough breaks, the cradle will [F7]fall, And
+[Bb]down will come [F7x2]baby, cradle and [Bb]all.
+--END MUSIC--

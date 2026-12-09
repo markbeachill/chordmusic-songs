@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 120}
+{D-DU-UDU}
+
+[Bb]Charleston! [D7]Charleston! [G7x2]Made in Carolina,
+[C7]Some dance, [F7]Some prance, [Gm]I'll say, [F7]There's nothing finer than the
+[Bb]Charleston, [D7]Charleston, [G7]Lord, how you can [C7]shuffle,
+[F]Ev'ry step you do, [A7]Leads to something new, [D7]Man, I'm telling you, [F7]It's a lapazoo,
+[Bb]Buck dance, [D7]Wing dance, [G7x2]Will be a back number, But the
+[C7]Charleston the new [F7]Charleston, [Gm]That dance is [F7]surely a comer.
+[Gm]Sometime, [Bb7]You'll dance it [Eb]one time, [F#7]The dance called the
+[Gm]Charleston, [F7]Made in South Caro[Bb:2]line. [Ebm:2][Bb]
+--END MUSIC--

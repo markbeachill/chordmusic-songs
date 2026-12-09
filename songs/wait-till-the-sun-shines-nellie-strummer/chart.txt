@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 100}
+{D-DU}
+
+[Bb]Wait [F#dim]'till the [Gm]sun shines, [Bb]Nellie,
+[F7x2]When the clouds go [Bbx2]drifting by,
+[Eb]We [Edim]will be [F7x2]happy, Nellie,
+[C7x2]Don't you [F7x2]sigh;
+[Bb]Down [F#dim]lover's [Gm]lane we'll [Bb]wander,
+[F7]Sweethearts, [A7]you and [D7x2]I;
+[G7x2]Wait 'till the [Cmx2]sun shines, Nellie,
+[F7x2]Bye and [Bbx2]bye.
+--END MUSIC--

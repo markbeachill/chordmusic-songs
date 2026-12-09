@@ -1,0 +1,24 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 108}
+{D-DU-UDU}
+
+[[Verse 1]]
+[Dmx2]Joshua fit the battle of Jericho, [Gm:2]Jericho, [A7:2][Dm:2]Jericho, [A7:2]
+[Dm][Dm:2]Joshua fit the battle of Jericho, [Bb:2]And the [Dm:2]walls come a[A7:2]tumblin' [Dm]down.
+[Dm]Talk about your kings of [F]Gideon, [Bb:2]Talk about your [A7:2]men of Saul, [Dm]
+[Dm][Dm:2]None like good ol' Joshua [Bb:2]And the [Dm:2]battle of [A7:2]Jericho. [Dm]
+
+[[Verse 2]]
+[Dmx2]Up to the walls of [Gm:2]Jericho, [A7:2][Dm:2][A7:2]
+[Dm][Dm:2]He marched with spear in [Bb:2]hand. [Dm:2]“Go blow [A7:2]them [Dm]
+[Dm]rams’ horns,” Joshua [F][Bb:2]cried, “Cause [A7:2]the [Dm]
+[Dm][Dm:2]battle is in [Bb:2]my [Dm:2]hand.” [A7:2](Chorus) [Dm]
+
+[[Verse 3]]
+[Dmx2]Then the lam’ ram sheep horns [Gm:2]begin [A7:2][Dm:2]to blow, [A7:2]
+[Dm][Dm:2]The trumpets begin to [Bb:2]soun’. [Dm:2]Joshua [A7:2][Dm]commanded
+[Dm]the children [F]to [Bb:2]shout, An’ [A7:2]the walls [Dm]
+[Dm][Dm:2]came tumblin’ down [Bb:2](that [Dm:2]mornin’), [A7:2](Chorus) [Dm]
+
+--END MUSIC--
