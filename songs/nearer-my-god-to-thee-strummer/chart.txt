@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 6/4}
+{tempo: 72}
+{D-UD-U}
+
+{6/4}[F:3]Near[C7:3]er, my [Bb]God, to Thee, [F]nearer to [C]Thee.
+[F:3]E'en [C7:3]though it [Bb]be a cross [C7]that raiseth [F]me,
+[F:3]Still [Bb:3]all my [F][F:3]song shall be, Near[Bb:3]er, my [F:3]God, to [C7:3]Thee,
+[F:3]Near[C7:3]er, my [Bb]God, to Thee, [C7]Nearer to [F]Thee.
+--END MUSIC--

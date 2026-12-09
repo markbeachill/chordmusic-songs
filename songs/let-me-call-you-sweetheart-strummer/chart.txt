@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 108}
+{D-DUDU}
+
+[Bbx3]Let me call you "Sweetheart," [C#dim]I'm in
+[Eb]love [G7]with [C7x2]you.
+[F7x4]Let me hear you whisper that you
+[Bdim]love [F7x3]me too.
+[Bbx3]Keep the lovelight glowing [C#dim]in your
+[Eb]eyes [G7]so [Cx2]true.
+[Cm]Let me [A7]call you [Bb7]"Sweetheart," [Eb]I'm in
+[C7]love [F7]with [Bbx2]you.
+--END MUSIC--
