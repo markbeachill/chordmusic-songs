@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[N.C.:2]Ochi {4/4}[A7x2]chyornye, ochi [Dm][Dm:2]zhguchie, [G7:2]Ochi
+[C7:2]strastny[A7:6]e i pre[Dmx2]krasnye, Kak lyu[Gm:2]blyuyu
+[C7:6]vas, kak boy[F]us' ya vas, [G7]Znat' u[C7]videl
+vas [A7]ya ne'v [Dm][Dm:2]dobryi chas
+--END MUSIC--

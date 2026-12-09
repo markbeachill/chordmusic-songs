@@ -1,6 +1,6 @@
 # Strummer verses: status (7 Dec 2026)
 
-94 Strummer arrangements (batches 9 and 10 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
+104 Strummer arrangements (batches 9 to 11 added 9 Dec 2026). Later verses come from the UVA printed anthology (`extra-verses.json`) or a sourced text in `strummer-verses/<id>.json` (source link shown under "Sources and credits" on the song page). Rules are in the README.
 
 ## Songs with sourced later verses (outside the UVA file)
 
@@ -18,6 +18,8 @@ America, Joy to the World, Old Smoky, Home on the Range, Down in the Valley, Cam
 | Simple Gifts, Row Row Row | One stanza only (or a round). |
 | When Johnny Comes Marching Home, Silver Threads Among the Gold, Comin' Thro' the Rye, Li'l Liza Jane (batch 9) | Have public-domain later verses, but no downloadable period text was reachable when the batch was made (Wikimedia sites are blocked from the cloud): to add from a period source. |
 | I've Been Working on the Railroad, I'll Take You Home Again Kathleen, Columbia the Gem of the Ocean (batch 10) | Public-domain later verses exist; to add from a period source. |
+| Casey Jones, Old Folks at Home, Alouette (batch 11) | Public-domain later verses exist; to add from a period source. |
+| St. James Infirmary, Come Back to Sorrento, Dark Eyes, I Never Knew, Poor Butterfly, Sleep, Too-Ra-Loo-Ra-Loo-Ral (batch 11) | Chorus only, or the chart's language has no sourced later verses. |
 | Ain't We Got Fun, Chicago, Has Anybody Here Seen Kelly, Ta-ra-ra Boom-de-ay, Washington and Lee Swing, Estrellita, Happy Birthday (batch 10) | Chorus only, one stanza, or a Spanish text with no verse tune in the chart. |
 | Dear Old Stockholm, School Days, Oh You Beautiful Doll, My Wild Irish Rose, The Flying Trapeze, Down by the Old Mill Stream (batch 9) | Charts hold the chorus (or the Swedish first verse) only. |
 | Aloha 'Oe, Daisy Bell, Band Played On, After the Ball, Sidewalks of New York, Listen to the Mockingbird, Merry Widow, most other Tin Pan Alley songs | Charts hold the chorus only; the verses use a different tune that is not in the chart. |
