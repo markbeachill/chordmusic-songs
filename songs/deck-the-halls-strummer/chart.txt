@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 112}
+{D-DU-UDU}
+
+[Fx2]Deck the halls with boughs of holly. [C7][C7:2]Fa la la la la la la la [F:2]la.
+[Fx2]'Tis the season to be jolly. [C7][C7:2]Fa la la la la la la la [F:2]la.
+[C7]Don we now our [F][F:2]gay apparel. Fa la la [Dm:2]la la la [G7:2]la la [C:2]la.
+[Fx2]Troll the ancient Yuletide carol. [Bb:2]Fa la la la [F:2]la la [C7:2]la la [F:2]la.
+--END MUSIC--

@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 104}
+{D-DU-UDU}
+
+[N.C.:1]A good {4/4}[A7x2]man is hard to find, You always [D7]get the other
+[D7]kind, Just [G7x2]when you think that he is your pal, You
+[Cx2]look for him and find him fooling 'round some other gal, Then you
+[A7x2]rave, you even crave To see him [D7]laying in his
+[D7]grave; So, if your [C:2]man is [D#dim:2]nice, take [C:2]my ad[G7:2]vice, and
+[Cx3]hug him in the morning, Kiss him ev'ry night, Give him plenty lovin',
+[C]Treat him right, For a [D7]good man nowa[G7]days is hard to
+[C][C:3]find.
+--END MUSIC--

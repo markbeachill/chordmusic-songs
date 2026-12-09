@@ -1,0 +1,32 @@
+{
+  "title": "The First Noel",
+  "by": "Cornish Christmas Carol",
+  "credit": "David Berger and Chuck Israels, The Public Domain Song Anthology (University of Virginia, 2020). Source file: FIRST NOEL, The.xml.",
+  "arrangement": "Simplified for strumming from the UVA Anthology chart: about one chord a bar, a strum pattern, a starting tempo.",
+  "links": [
+    {
+      "label": "Find the original MusicXML on UVA Dataverse",
+      "url": "https://dataverse.lib.virginia.edu/dataset.xhtml?persistentId=doi%3A10.18130%2FV3%2FC4RD06&fileTag=XML&q=FIRST+NOEL%2C+The"
+    },
+    {
+      "label": "UVA dataset and CC0 source terms",
+      "url": "https://doi.org/10.18130/V3/C4RD06"
+    }
+  ],
+  "sourceFile": "FIRST NOEL, The.xml",
+  "settings": {
+    "song": {
+      "writer": "Cornish Christmas Carol",
+      "licence": "public-domain"
+    }
+  },
+  "arranger": "David Berger and Chuck Israels",
+  "arrangementLabel": "Strummer",
+  "sourceLicence": "CC0-1.0",
+  "alternateTitles": [
+    "First Noel, The"
+  ],
+  "songId": "first-noel-the",
+  "tempoSuggested": true,
+  "main": true
+}

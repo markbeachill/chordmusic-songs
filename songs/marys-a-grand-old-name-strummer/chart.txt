@@ -1,0 +1,10 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[N.C.:1.25]For it is {4/4}[F:2]Ma[D7:2]ry, [G7]Mary, [C7]plain as any name can [F][F:2]be; But with proprie[Abdim:2]ty,
+so[C7x2]ciety will say Ma[F]rie; But it was
+[F:2]Ma[D7:2]ry, [G7]Mary, [C7]long before the fashions [F]came, And there is
+[F:2]something [D7:4]there that sounds so [Gm:2]square, It's a [G7:2]grand [C7:2]old [F]name.
+--END MUSIC--

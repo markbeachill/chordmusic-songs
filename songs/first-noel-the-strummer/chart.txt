@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 100}
+{D-DUDU}
+
+[N.C.:1]The {3/4}[Dx4]first Noel the angels did say Was to
+[Bm]certain poor [D]shepherds in [A7]fields as they [D]lay, In
+[Dx4]fields where they lay keeping their sheep, On a
+[Bm]cold winter's [D]night that [A7]was so [D][D:2]deep. Noel,
+[D:1]No[F#m]el, No[G]el, No[D]el,
+[Bm]Born is the [D]King of [A7]Isra[D:2]el.
+--END MUSIC--

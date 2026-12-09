@@ -1,0 +1,19 @@
+--START MUSIC--
+{time: 2/2}
+{tempo: 100}
+{D-DU}
+
+[N.C.:0.5]The {2/2}[C]toy shop door is [G7]locked up tight, and [C]ev'rything is [G7]quiet for the night, When
+[C]suddenly the [G]clock strikes twelve, the [D7]fun's be[G7]gun. The [C]toy shop door is [G7]locked up tight, and [C]ev'rything is [G7]quiet for the night, When
+[C]suddenly the [G]clock strikes twelve, the [D7]fun's be[G7]gun.
+[Cx3]Hear them all cheering, Now they are nearing, There's the captain
+[G7x4]stiff as starch, Bayonets flashing, Music is crashing, As the Wooden
+[Cx4]soldiers march; Sabres a-clinking,
+soldiers a-winking, At each pretty [Emx3]little maid.[B7:1]
+Here they come! Here they come! Here they come! Here they come! Wooden [B7:1]soldiers on pa[G7:1]rade.
+[G7:1][Cx3]Hear them all cheering, Now they are nearing, There's the captain
+[G7x4]stiff as starch, Bayonets flashing, Music is crashing, As the Wooden
+[Cx3]soldiers march; Sabres a-clinking,
+soldiers a-winking, [C]Toyman pulls the [Dm]window shade, [F#dim]There's no sign the
+[C]Wood brigade was [F]ever out upon pa[C]rade.
+--END MUSIC--
