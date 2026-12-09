@@ -1,0 +1,24 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 76}
+{D-DU-UDU}
+
+[[Verse 1]]
+[N.C.:1]Max{4/4}[C]wellton's braes are [F]bonnie, where [C:2]early [D7:2]fa's the [G7]dew, And 'twas
+[C]there that Annie [F]Laurie gave [C:2]me her [G7:2]promise [C]true. Gave
+[C:2]me her [G7:2]promise [C]true, which [Am:2]ne'er for[Dm:2]got will [E]be, And for
+[Am:2]bonnie [F:2]Annie [C:2]Laurie, [A7:2]I'd [G7]lay me doon and [C]dee.
+
+[[Verse 2]]
+[C:1]Her {4/4}[C]brow is like the [F]snaw-drift, Her [C:2]neck is [D7:2]like the [G7]swan, Her face
+[C]it is the [F]fairest, That [C:2]e’er the [G7:2]sun shone [C]on. That
+[C:2]e’er the [G7:2]sun shone [C]on, And [Am:2]dark blue [Dm:2]is her [E]e’e, And for
+[Am:2]bonnie [F:2]Annie [C:2]Laurie, [A7:2]I’d [G7]lay me doon and [C]dee.
+
+[[Verse 3]]
+[C:1]Like {4/4}[C]dew on th’ gowans [F]lying, Is the [C:2]fa’ o’ her [D7:2]fairy [G7]feet, And
+[C]like winds in [F]simmer sighing, Her [C:2]voice is [G7:2]low and [C]sweet. Her
+[C:2]voice is [G7:2]low and [C]sweet, And [Am:2]she’s a’ [Dm:2]the world [E]to me, And for
+[Am:2]bonnie [F:2]Annie [C:2]Laurie, [A7:2]I’d [G7]lay me doon and [C]dee.
+
+--END MUSIC--

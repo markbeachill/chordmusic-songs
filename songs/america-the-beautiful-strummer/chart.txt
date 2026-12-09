@@ -1,0 +1,30 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 88}
+{D-DU-UDU}
+
+[[Verse 1]]
+[N.C.:1]O {4/4}[C]beautiful for [G]spacious skies, For [G7]amber waves of [C:2]grain, [G7:2]For
+[C]purple mountain [G]majesties A[D7]bove the fruited [G:2]plain. [G7:2]A[C]merica!
+A[G7x2]merica! God shed his grace on [C:2]thee, [C7:2]And
+[F]crown thy good with [C]brotherhood From [F:2]sea to [G7:2]shining [C:3]sea.
+
+[[Verse 2]]
+[C:1]Oh, {4/4}[C]beautiful for [G]pilgrim feet, Whose [G7]stern, impassioned stress [C:2]A [G7:2]
+[C]thoroughfare of [G]freedom beat Across [D7]the wilderness! [G:2][G7:2][C]America!
+[G7x2]America! God mend thine ev’ry [C:2]flaw, [C7:2]Confirm
+[F]thy soul in [C]self-control, Thy [F:2]liberty [G7:2]in [C:3]law.
+
+[[Verse 3]]
+[C:1]Oh, {4/4}[C]beautiful for [G]heroes proved In [G7]liberating strife, [C:2]Who [G7:2]more
+[C]than self their [G]country loved, And [D7]mercy more than life! [G:2][G7:2][C]America!
+[G7x2]America! May God thy gold refine, [C:2][C7:2]Till
+[F]all success be [C]nobleness, And [F:2]ev’ry [G7:2]gain divine. [C:3]
+
+[[Verse 4]]
+[C:1]Oh, {4/4}[C]beautiful for [G]patriot dream That [G7]sees beyond the years Thine [C:2][G7:2]
+[C]alabaster cities [G]gleam, Undimmed [D7]by human tears! [G:2][G7:2][C]America!
+[G7x2]America! God shed his grace on thee, [C:2][C7:2]And
+[F]crown thy good with [C]brotherhood From [F:2]sea to [G7:2]shining [C:3]sea.
+
+--END MUSIC--

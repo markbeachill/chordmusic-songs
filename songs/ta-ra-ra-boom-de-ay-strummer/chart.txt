@@ -1,0 +1,14 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 104}
+{D-DU}
+
+[N.C.:0.5]A {2/4}[Fx4]bright and stylish girl you see, Belle of good society;
+[F]Not too strict, but [C7x2]rather free, Yet as right as [F]right can be!
+[Fx4]Never forward, never bold, Not too shy, and not too cold,
+[F]But the very [C7x2]thing, I'm told, that in your arms you'd [F]like to fold!
+[Fx4]Tarara Boomdeay, Tarara Boomdeay,
+[F]Tarara [C7x2]Boomdeay, Tarara [F]Boomdeay,
+[Fx4]Tarara Boomdeay, Tarara Boomdeay,
+[F]Tarara [C7x2]Boomdeay, Tarara [F]Boomdeay!
+--END MUSIC--

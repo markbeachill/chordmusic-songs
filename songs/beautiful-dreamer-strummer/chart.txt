@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 9/8}
+{tempo: 56}
+{D-UD-UD-U}
+
+[D]Beautiful Dreamer [Em]wake unto me,
+[A7]Starlight and dewdrop are waiting for [D]Thee,
+[D]Sounds of the rude world [Em]heard in the day, [A7]Lulled by the moonlight have all passed a[D:3]way!
+[D:6][A7]Beautiful Dreamer [D]queen of my song. [G]List while I woo Thee, with
+[A7]soft melody; [D]Gone are the cares of [E7]life's busy throng,
+[A7]Beautiful Dreamer awake unto [D]me! [A7]Beautiful Dreamer awake unto [D]me!
+--END MUSIC--

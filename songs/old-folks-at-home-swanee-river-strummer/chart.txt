@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 84}
+{D-DU-UDU}
+
+[D][D:2]Way down upon the Swanee [G:2]River, [D]Far, far a[A7]way,
+[D][D:2]There's where my heart is turning [G:2]ever, [D:2]There's where the [A7:2]old folks [D]stay.
+[D][D:2]All up and down the whole cre[G:2]ation, [D]Sadly I [A7]roam,
+[D][D:2]Still longing for the old plan[G:2]tation, [D:2]And for the [A7:2]old folks at [D]home.
+[A7]All the world is [D:2]sad and [D7:2]dreary, [G]Ev'rywhere I [D:2]roam; [A7:2]
+[D]Oh! brother, how my [G]heart grows weary [D:2]Far from the [A7:2]old folks at [D]home.
+--END MUSIC--
