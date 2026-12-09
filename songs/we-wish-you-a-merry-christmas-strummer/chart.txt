@@ -1,0 +1,12 @@
+--START MUSIC--
+{time: 3/4}
+{tempo: 120}
+{D-DUDU}
+
+[N.C.:1]We {3/4}[G]wish you a merry [C:2]Christmas, [E7:1]We [A7]wish you a merry [D]Christmas, We
+[B7]wish you a merry [Em:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [Gx2]Year! We
+wish you a merry [C:2]Christmas, [E7:1]We [A7]wish you a merry [D]Christmas, We
+[B7]wish you a merry [Em:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [G]Year! Good
+[G]tidings we [Bm]bring to [A7]you and your [D]kin; We
+[B7]wish you a merry [Em:2]Christmas, [E7:1]And a [Am:2]happy [D7:1]New [G:2]Year!
+--END MUSIC--

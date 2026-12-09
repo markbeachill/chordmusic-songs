@@ -1,0 +1,9 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[D][D:2]Hail to the Chief, who in triumph ad[A:2]vances, Honoured [D]and blessed be the
+[A]evergreen pine! [D][D:2]Long may the tree in his banner that [A:2]glances,
+[Dx2]Flourish, the shelter and brace of our line!
+--END MUSIC--

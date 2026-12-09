@@ -1,0 +1,19 @@
+--START MUSIC--
+{time: 2/4}
+{tempo: 72}
+{D-DU}
+
+[Ab]Come, oh, songs! [Eb7]come, oh, dreams! [Fm]Soft the gates of [Bb7]day close,
+[Eb7]Sleep, my birds, [Cm]sleep, streams! [Eb7]Sleep, my wild [Ab]rose!
+[Ab]Pool and bud, [Eb7]hill and deep, [Fm]You who wore my [Bb7]robes, sleep!
+[Ab]Droop, East! [Cm]die, West! [Eb7]Let my land [Ab]rest.
+[Eb7]Woods, I [Db]woke your boughs! [Edim]Hills, I woke your [Ab]elfthrongs!
+[Ab]Land, [Ddim]All thy hopes and [Ab]woes [Ddim]Rang from me in
+[Eb7x4]songs!
+[Ab]Come, oh, songs! [Eb7]come, oh, dreams! [Fm]In our house is [Bb7]deep rest,
+[Eb7]Through the pines [Cm]gleams, gleams, [Eb7]Bright the gold [Ab]West,
+[Eb]There the [Db]flutes shall cry, [Abx2]There the viols weep,
+[Ab]Laugh, my [Bbm]dreams, and sigh! [C]Sing, and vigil [Ab]keep,
+[Abx2]A[Bb7]wake, [Eb7]wild
+[Abx2]rose.
+--END MUSIC--

@@ -1,0 +1,13 @@
+--START MUSIC--
+{time: 4/4}
+{tempo: 100}
+{D-DU-UDU}
+
+[N.C.:1.25]Allons, en{4/4}[Bb:2]fants de [F:2]la pa[Bb]trie! Le jour de [Eb:2]gloire est [F7:2]arri[Bb]vé. Contre
+[Bb][Bb:2]nous de la tyrannie, [F:2]l'éten[F7]dard sanglant est le[Bbx2]vé, l'étendard
+sanglant est le[F]vé. Entendez[Cm:2]vous [Adim:2]dans les cam[Bb:2]pagnes, [Bb7:2]Mu[Eb:2]gir
+ces fé[Ebm:2]roces sol[F7]dats? Ils [Bbm:2]viennent, [Gb:2]jusque dans nos [F7]bras, Égor[Eb7:2]ger
+nos [Gb7:2]fils, nos com[F]pagnes! Aux [Bb]armes, Citoy[F]ens! For[Bb]mez
+vos batail[F]lons: Mar[Bb]chons, mar[Bb7]chons,
+[Eb]qu'un sang im[C7]pur a[F7]breuve nos sil[Bb]lons.
+--END MUSIC--
